@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T07:46:53Z",
+  "generated_at": "2026-12-02T14:28:52Z",
   "status": "ready",
   "source": "TMDb",
   "note": "Recent original films only; physical DVD/Blu-ray/UHD release dates in selected countries. Individual disc formats and stock are not verified.",
@@ -17,27 +17,6 @@
   },
   "movies": [
     {
-      "id": 1291595,
-      "title": "Insidious: Out of the Further",
-      "year": "2026",
-      "first_release_date": "2026-08-18",
-      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
-      "original_language": "en",
-      "poster_path": "/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
-      "backdrop_path": "/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
-      "genre_names": [
-        "Horror",
-        "Thriller"
-      ],
-      "popularity": 38.0,
-      "vote_average": 7.6,
-      "vote_count": 1135,
-      "physical_dates": {
-        "US": "2026-12-01"
-      },
-      "trailer_key": "gXjurDkYnEM"
-    },
-    {
       "id": 1204680,
       "title": "Coyote vs. Acme",
       "year": "2026",
@@ -52,14 +31,35 @@
         "Family",
         "Animation"
       ],
-      "popularity": 36.8,
+      "popularity": 34.88,
       "vote_average": 8.2,
-      "vote_count": 1598,
+      "vote_count": 1602,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-12-01"
       },
       "trailer_key": "kMsiD1Nky5I"
+    },
+    {
+      "id": 1291595,
+      "title": "Insidious: Out of the Further",
+      "year": "2026",
+      "first_release_date": "2026-08-18",
+      "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "original_language": "en",
+      "poster_path": "/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+      "backdrop_path": "/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+      "genre_names": [
+        "Horror",
+        "Thriller"
+      ],
+      "popularity": 32.5,
+      "vote_average": 7.6,
+      "vote_count": 1139,
+      "physical_dates": {
+        "US": "2026-12-01"
+      },
+      "trailer_key": "gXjurDkYnEM"
     },
     {
       "id": 1384216,
@@ -75,9 +75,9 @@
         "Thriller",
         "Science Fiction"
       ],
-      "popularity": 35.94,
+      "popularity": 32.14,
       "vote_average": 7.2,
-      "vote_count": 1098,
+      "vote_count": 1107,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -97,9 +97,9 @@
         "Fantasy",
         "Adventure"
       ],
-      "popularity": 33.24,
+      "popularity": 28.67,
       "vote_average": 8.0,
-      "vote_count": 321,
+      "vote_count": 322,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -117,7 +117,7 @@
       "genre_names": [
         "Drama"
       ],
-      "popularity": 3.6,
+      "popularity": 3.15,
       "vote_average": 6.7,
       "vote_count": 7,
       "physical_dates": {
@@ -139,7 +139,7 @@
         "Action",
         "Science Fiction"
       ],
-      "popularity": 1.59,
+      "popularity": 1.86,
       "vote_average": 8.6,
       "vote_count": 9,
       "physical_dates": {
@@ -160,9 +160,9 @@
         "Romance",
         "Comedy"
       ],
-      "popularity": 9.04,
+      "popularity": 8.98,
       "vote_average": 6.5,
-      "vote_count": 288,
+      "vote_count": 289,
       "physical_dates": {
         "GB": "2026-11-30",
         "US": "2026-10-20"
@@ -181,7 +181,7 @@
       "genre_names": [
         "Horror"
       ],
-      "popularity": 1.92,
+      "popularity": 1.73,
       "vote_average": 5.2,
       "vote_count": 6,
       "physical_dates": {
@@ -204,9 +204,9 @@
         "Thriller",
         "Science Fiction"
       ],
-      "popularity": 4.74,
+      "popularity": 4.6,
       "vote_average": 5.4,
-      "vote_count": 125,
+      "vote_count": 127,
       "physical_dates": {
         "US": "2026-11-24"
       },
@@ -226,7 +226,7 @@
         "Thriller",
         "Action"
       ],
-      "popularity": 1.36,
+      "popularity": 1.38,
       "vote_average": 6.1,
       "vote_count": 15,
       "physical_dates": {
@@ -247,7 +247,7 @@
         "Horror",
         "Mystery"
       ],
-      "popularity": 4.76,
+      "popularity": 4.34,
       "vote_average": 5.9,
       "vote_count": 137,
       "physical_dates": {
@@ -268,9 +268,9 @@
         "Drama",
         "Comedy"
       ],
-      "popularity": 3.65,
+      "popularity": 3.61,
       "vote_average": 7.1,
-      "vote_count": 28,
+      "vote_count": 29,
       "physical_dates": {
         "GB": "2026-11-19"
       },
@@ -290,9 +290,9 @@
         "Action",
         "Fantasy"
       ],
-      "popularity": 235.02,
+      "popularity": 211.93,
       "vote_average": 8.0,
-      "vote_count": 5691,
+      "vote_count": 5725,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -310,7 +310,7 @@
       "genre_names": [
         "Documentary"
       ],
-      "popularity": 2.09,
+      "popularity": 1.99,
       "vote_average": 0.0,
       "vote_count": 0,
       "physical_dates": {
@@ -331,7 +331,7 @@
         "Horror",
         "Romance"
       ],
-      "popularity": 9.96,
+      "popularity": 8.78,
       "vote_average": 6.8,
       "vote_count": 678,
       "physical_dates": {
@@ -351,34 +351,13 @@
       "genre_names": [
         "Drama"
       ],
-      "popularity": 2.8,
+      "popularity": 3.6,
       "vote_average": 6.6,
-      "vote_count": 57,
+      "vote_count": 58,
       "physical_dates": {
         "US": "2026-11-10"
       },
       "trailer_key": "JeWg8wUlQVo"
-    },
-    {
-      "id": 1438207,
-      "title": "Ever After",
-      "year": "2025",
-      "first_release_date": "2025-10-31",
-      "overview": "A group of girlfriends arrive at a forest lodge to celebrate, but things take a horrific turn as they realize that the forest is home to bloodthirsty lunatics who perceive themselves to be characters from classic fairy tales.",
-      "original_language": "en",
-      "poster_path": "/yFbxKeNrOH2K4XnutCCq5cm318T.jpg",
-      "backdrop_path": "/zFT6pxNBYVQCMrmJpdx52VUliPJ.jpg",
-      "genre_names": [
-        "Horror",
-        "Fantasy"
-      ],
-      "popularity": 1.56,
-      "vote_average": 4.2,
-      "vote_count": 5,
-      "physical_dates": {
-        "US": "2026-11-10"
-      },
-      "trailer_key": "Yp4ZW6luyV4"
     },
     {
       "id": 803796,
@@ -395,9 +374,9 @@
         "Comedy",
         "Animation"
       ],
-      "popularity": 22.69,
+      "popularity": 21.21,
       "vote_average": 8.0,
-      "vote_count": 3400,
+      "vote_count": 3403,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-11-03"
@@ -418,9 +397,9 @@
         "Crime",
         "Thriller"
       ],
-      "popularity": 8.6,
+      "popularity": 8.87,
       "vote_average": 7.2,
-      "vote_count": 832,
+      "vote_count": 835,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-07-14"
@@ -441,9 +420,9 @@
         "Mystery",
         "Thriller"
       ],
-      "popularity": 41.84,
+      "popularity": 37.31,
       "vote_average": 7.0,
-      "vote_count": 2638,
+      "vote_count": 2647,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -464,9 +443,9 @@
         "Fantasy",
         "Action"
       ],
-      "popularity": 36.56,
+      "popularity": 33.45,
       "vote_average": 9.0,
-      "vote_count": 1487,
+      "vote_count": 1488,
       "physical_dates": {
         "GB": "2026-11-02",
         "US": "2026-11-03"
@@ -487,9 +466,9 @@
         "Drama",
         "History"
       ],
-      "popularity": 12.53,
+      "popularity": 11.6,
       "vote_average": 7.7,
-      "vote_count": 445,
+      "vote_count": 446,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -510,7 +489,7 @@
         "Comedy",
         "TV Movie"
       ],
-      "popularity": 1.98,
+      "popularity": 1.87,
       "vote_average": 8.2,
       "vote_count": 10,
       "physical_dates": {
@@ -531,7 +510,7 @@
         "Action",
         "Horror"
       ],
-      "popularity": 1.92,
+      "popularity": 1.91,
       "vote_average": 6.4,
       "vote_count": 17,
       "physical_dates": {
@@ -553,9 +532,9 @@
         "Fantasy",
         "Horror"
       ],
-      "popularity": 13.3,
+      "popularity": 13.76,
       "vote_average": 7.6,
-      "vote_count": 4123,
+      "vote_count": 4125,
       "physical_dates": {
         "GB": "2026-10-26",
         "US": "2026-10-27"
@@ -576,7 +555,7 @@
         "Comedy",
         "Thriller"
       ],
-      "popularity": 13.08,
+      "popularity": 12.83,
       "vote_average": 5.3,
       "vote_count": 370,
       "physical_dates": {
@@ -598,7 +577,7 @@
         "Horror",
         "Mystery"
       ],
-      "popularity": 6.01,
+      "popularity": 5.69,
       "vote_average": 6.0,
       "vote_count": 766,
       "physical_dates": {
@@ -619,7 +598,7 @@
         "Horror",
         "Crime"
       ],
-      "popularity": 3.76,
+      "popularity": 3.27,
       "vote_average": 5.6,
       "vote_count": 167,
       "physical_dates": {
@@ -642,9 +621,9 @@
         "Fantasy",
         "Science Fiction"
       ],
-      "popularity": 18.42,
+      "popularity": 16.54,
       "vote_average": 7.1,
-      "vote_count": 2391,
+      "vote_count": 2396,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -664,9 +643,9 @@
         "Comedy",
         "Thriller"
       ],
-      "popularity": 7.19,
+      "popularity": 6.8,
       "vote_average": 6.4,
-      "vote_count": 712,
+      "vote_count": 713,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -685,9 +664,9 @@
         "Drama",
         "History"
       ],
-      "popularity": 3.42,
+      "popularity": 3.68,
       "vote_average": 6.7,
-      "vote_count": 55,
+      "vote_count": 56,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -706,7 +685,7 @@
         "Romance",
         "Comedy"
       ],
-      "popularity": 3.57,
+      "popularity": 3.97,
       "vote_average": 7.0,
       "vote_count": 115,
       "physical_dates": {
@@ -726,7 +705,7 @@
       "genre_names": [
         "Horror"
       ],
-      "popularity": 19.64,
+      "popularity": 18.45,
       "vote_average": 7.5,
       "vote_count": 1996,
       "physical_dates": {
@@ -750,9 +729,9 @@
         "Comedy",
         "Adventure"
       ],
-      "popularity": 30.17,
+      "popularity": 27.41,
       "vote_average": 7.4,
-      "vote_count": 1106,
+      "vote_count": 1111,
       "physical_dates": {
         "US": "2026-10-06"
       },
@@ -772,9 +751,9 @@
         "Comedy",
         "Documentary"
       ],
-      "popularity": 6.81,
+      "popularity": 6.27,
       "vote_average": 7.3,
-      "vote_count": 310,
+      "vote_count": 311,
       "physical_dates": {
         "US": "2026-10-06"
       },
@@ -794,9 +773,9 @@
         "Drama",
         "Romance"
       ],
-      "popularity": 16.53,
+      "popularity": 16.57,
       "vote_average": 7.2,
-      "vote_count": 1027,
+      "vote_count": 1030,
       "physical_dates": {
         "GB": "2026-10-05"
       },
@@ -817,9 +796,9 @@
         "Comedy",
         "Adventure"
       ],
-      "popularity": 46.71,
+      "popularity": 41.12,
       "vote_average": 8.2,
-      "vote_count": 2942,
+      "vote_count": 2947,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -837,34 +816,13 @@
       "genre_names": [
         "Comedy"
       ],
-      "popularity": 20.14,
+      "popularity": 18.71,
       "vote_average": 6.3,
-      "vote_count": 2172,
+      "vote_count": 2174,
       "physical_dates": {
         "US": "2026-09-22"
       },
       "trailer_key": "cGgWAHXuTKc"
-    },
-    {
-      "id": 1607127,
-      "title": "One Last Shot",
-      "year": "2026",
-      "first_release_date": "2026-09-22",
-      "overview": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
-      "original_language": "en",
-      "poster_path": "/niQ4NBh2jqAf1hDZP5m6ReWFAb7.jpg",
-      "backdrop_path": "/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg",
-      "genre_names": [
-        "Action",
-        "Thriller"
-      ],
-      "popularity": 9.46,
-      "vote_average": 7.3,
-      "vote_count": 174,
-      "physical_dates": {
-        "US": "2026-09-22"
-      },
-      "trailer_key": "8PAy3i9uU0A"
     },
     {
       "id": 1397485,
@@ -879,13 +837,34 @@
         "Romance",
         "Drama"
       ],
-      "popularity": 8.17,
-      "vote_average": 7.5,
-      "vote_count": 97,
+      "popularity": 8.2,
+      "vote_average": 7.6,
+      "vote_count": 98,
       "physical_dates": {
         "US": "2026-09-22"
       },
       "trailer_key": "ZC1kEknG2ro"
+    },
+    {
+      "id": 1607127,
+      "title": "One Last Shot",
+      "year": "2026",
+      "first_release_date": "2026-09-22",
+      "overview": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+      "original_language": "en",
+      "poster_path": "/niQ4NBh2jqAf1hDZP5m6ReWFAb7.jpg",
+      "backdrop_path": "/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg",
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "popularity": 7.59,
+      "vote_average": 7.3,
+      "vote_count": 174,
+      "physical_dates": {
+        "US": "2026-09-22"
+      },
+      "trailer_key": "8PAy3i9uU0A"
     },
     {
       "id": 1308767,
@@ -901,7 +880,7 @@
         "War",
         "Drama"
       ],
-      "popularity": 4.87,
+      "popularity": 4.33,
       "vote_average": 7.7,
       "vote_count": 144,
       "physical_dates": {
@@ -921,7 +900,7 @@
       "genre_names": [
         "Comedy"
       ],
-      "popularity": 4.65,
+      "popularity": 4.27,
       "vote_average": 6.3,
       "vote_count": 80,
       "physical_dates": {
@@ -943,7 +922,7 @@
         "Science Fiction",
         "Crime"
       ],
-      "popularity": 4.56,
+      "popularity": 4.19,
       "vote_average": 6.3,
       "vote_count": 139,
       "physical_dates": {
@@ -965,7 +944,7 @@
         "Drama",
         "Crime"
       ],
-      "popularity": 6.54,
+      "popularity": 6.53,
       "vote_average": 7.1,
       "vote_count": 977,
       "physical_dates": {
@@ -987,9 +966,9 @@
         "Science Fiction",
         "Adventure"
       ],
-      "popularity": 5.14,
+      "popularity": 5.7,
       "vote_average": 7.6,
-      "vote_count": 164,
+      "vote_count": 165,
       "physical_dates": {
         "GB": "2026-09-21",
         "US": "2026-03-24"
@@ -1009,7 +988,7 @@
         "Documentary",
         "History"
       ],
-      "popularity": 12.37,
+      "popularity": 17.25,
       "vote_average": 7.8,
       "vote_count": 10,
       "physical_dates": {
@@ -1029,7 +1008,7 @@
       "genre_names": [
         "Action"
       ],
-      "popularity": 5.1,
+      "popularity": 4.23,
       "vote_average": 7.2,
       "vote_count": 58,
       "physical_dates": {
@@ -1050,7 +1029,7 @@
         "Action",
         "Comedy"
       ],
-      "popularity": 4.38,
+      "popularity": 4.02,
       "vote_average": 5.0,
       "vote_count": 71,
       "physical_dates": {
@@ -1072,7 +1051,7 @@
         "Drama",
         "Thriller"
       ],
-      "popularity": 4.73,
+      "popularity": 4.42,
       "vote_average": 6.5,
       "vote_count": 278,
       "physical_dates": {
@@ -1096,9 +1075,9 @@
         "Family",
         "Fantasy"
       ],
-      "popularity": 30.41,
+      "popularity": 27.59,
       "vote_average": 7.5,
-      "vote_count": 1428,
+      "vote_count": 1431,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1118,9 +1097,9 @@
         "Adventure",
         "Science Fiction"
       ],
-      "popularity": 23.18,
+      "popularity": 23.14,
       "vote_average": 6.6,
-      "vote_count": 2780,
+      "vote_count": 2784,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1141,7 +1120,7 @@
         "Adventure",
         "Drama"
       ],
-      "popularity": 20.02,
+      "popularity": 18.69,
       "vote_average": 9.1,
       "vote_count": 518,
       "physical_dates": {
@@ -1163,9 +1142,9 @@
         "Thriller",
         "War"
       ],
-      "popularity": 4.49,
-      "vote_average": 6.5,
-      "vote_count": 46,
+      "popularity": 4.99,
+      "vote_average": 6.4,
+      "vote_count": 47,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1184,9 +1163,9 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 65.86,
+      "popularity": 62.71,
       "vote_average": 8.2,
-      "vote_count": 6806,
+      "vote_count": 6818,
       "physical_dates": {
         "GB": "2026-09-07",
         "US": "2026-07-14"
@@ -1207,9 +1186,9 @@
         "Fantasy",
         "Mystery"
       ],
-      "popularity": 14.38,
+      "popularity": 11.83,
       "vote_average": 6.3,
-      "vote_count": 185,
+      "vote_count": 186,
       "physical_dates": {
         "GB": "2026-09-07"
       },
@@ -1228,7 +1207,7 @@
         "Action",
         "Thriller"
       ],
-      "popularity": 7.02,
+      "popularity": 5.62,
       "vote_average": 7.4,
       "vote_count": 108,
       "physical_dates": {
@@ -1249,7 +1228,7 @@
         "Mystery",
         "Thriller"
       ],
-      "popularity": 0.92,
+      "popularity": 0.99,
       "vote_average": 6.2,
       "vote_count": 24,
       "physical_dates": {
@@ -1270,9 +1249,9 @@
         "Science Fiction",
         "Thriller"
       ],
-      "popularity": 35.25,
+      "popularity": 33.81,
       "vote_average": 7.4,
-      "vote_count": 4111,
+      "vote_count": 4117,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1292,9 +1271,9 @@
         "Adventure",
         "Science Fiction"
       ],
-      "popularity": 22.55,
+      "popularity": 22.22,
       "vote_average": 7.4,
-      "vote_count": 2054,
+      "vote_count": 2059,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1314,13 +1293,35 @@
         "Mystery",
         "Family"
       ],
-      "popularity": 15.28,
+      "popularity": 15.17,
       "vote_average": 7.9,
-      "vote_count": 1976,
+      "vote_count": 1978,
       "physical_dates": {
         "US": "2026-08-25"
       },
       "trailer_key": "826SRt1CFbg"
+    },
+    {
+      "id": 1196573,
+      "title": "She Rides Shotgun",
+      "year": "2025",
+      "first_release_date": "2025-07-31",
+      "overview": "Newly released from prison and marked for death by unrelenting enemies, Nate must now protect his estranged 11-year-old daughter, Polly, at all costs. With scant resources and no one to trust, Nate and Polly forge a bond under fire as he shows her how to fight and survive—and she teaches him the true meaning of unconditional love.",
+      "original_language": "en",
+      "poster_path": "/nvqW8mOm818QDio3GKKmPLK8kXj.jpg",
+      "backdrop_path": "/ytCi1wg6YHpYcFRWCO2jpzN31Kf.jpg",
+      "genre_names": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
+      "popularity": 3.81,
+      "vote_average": 7.0,
+      "vote_count": 364,
+      "physical_dates": {
+        "US": "2026-08-25"
+      },
+      "trailer_key": "U9OkHjOnQPg"
     },
     {
       "id": 1329471,
@@ -1337,35 +1338,13 @@
         "Romance",
         "Thriller"
       ],
-      "popularity": 3.91,
+      "popularity": 3.57,
       "vote_average": 6.7,
       "vote_count": 117,
       "physical_dates": {
         "US": "2026-08-25"
       },
       "trailer_key": "fNdC6SJ-TxY"
-    },
-    {
-      "id": 1196573,
-      "title": "She Rides Shotgun",
-      "year": "2025",
-      "first_release_date": "2025-07-31",
-      "overview": "Newly released from prison and marked for death by unrelenting enemies, Nate must now protect his estranged 11-year-old daughter, Polly, at all costs. With scant resources and no one to trust, Nate and Polly forge a bond under fire as he shows her how to fight and survive—and she teaches him the true meaning of unconditional love.",
-      "original_language": "en",
-      "poster_path": "/nvqW8mOm818QDio3GKKmPLK8kXj.jpg",
-      "backdrop_path": "/ytCi1wg6YHpYcFRWCO2jpzN31Kf.jpg",
-      "genre_names": [
-        "Action",
-        "Thriller",
-        "Crime"
-      ],
-      "popularity": 3.83,
-      "vote_average": 7.0,
-      "vote_count": 364,
-      "physical_dates": {
-        "US": "2026-08-25"
-      },
-      "trailer_key": "U9OkHjOnQPg"
     },
     {
       "id": 1020414,
@@ -1381,7 +1360,7 @@
         "Thriller",
         "Fantasy"
       ],
-      "popularity": 3.47,
+      "popularity": 3.12,
       "vote_average": 5.7,
       "vote_count": 254,
       "physical_dates": {
@@ -1402,7 +1381,7 @@
         "Drama",
         "Mystery"
       ],
-      "popularity": 1.9,
+      "popularity": 1.99,
       "vote_average": 6.6,
       "vote_count": 65,
       "physical_dates": {
@@ -1424,9 +1403,9 @@
         "Mystery",
         "Fantasy"
       ],
-      "popularity": 3.42,
-      "vote_average": 6.1,
-      "vote_count": 49,
+      "popularity": 2.94,
+      "vote_average": 6.0,
+      "vote_count": 50,
       "physical_dates": {
         "GB": "2026-08-24"
       },
@@ -1444,9 +1423,9 @@
       "genre_names": [
         "Drama"
       ],
-      "popularity": 9.38,
+      "popularity": 9.44,
       "vote_average": 7.5,
-      "vote_count": 1211,
+      "vote_count": 1212,
       "physical_dates": {
         "GB": "2026-08-17",
         "US": "2026-05-26"
@@ -1466,7 +1445,7 @@
         "Horror",
         "Fantasy"
       ],
-      "popularity": 2.17,
+      "popularity": 2.22,
       "vote_average": 6.5,
       "vote_count": 62,
       "physical_dates": {
@@ -1482,14 +1461,14 @@
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "original_language": "en",
       "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
       "genre_names": [
         "Science Fiction",
         "Adventure"
       ],
-      "popularity": 59.81,
+      "popularity": 60.54,
       "vote_average": 8.6,
-      "vote_count": 9089,
+      "vote_count": 9101,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1508,9 +1487,9 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 12.64,
+      "popularity": 12.34,
       "vote_average": 6.8,
-      "vote_count": 1105,
+      "vote_count": 1110,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1529,9 +1508,9 @@
         "Music",
         "Drama"
       ],
-      "popularity": 33.24,
+      "popularity": 30.07,
       "vote_average": 8.6,
-      "vote_count": 4815,
+      "vote_count": 4818,
       "physical_dates": {
         "GB": "2026-08-10",
         "US": "2026-07-14"
@@ -1551,9 +1530,9 @@
         "Comedy",
         "Drama"
       ],
-      "popularity": 18.96,
+      "popularity": 17.66,
       "vote_average": 7.0,
-      "vote_count": 2608,
+      "vote_count": 2611,
       "physical_dates": {
         "GB": "2026-08-03",
         "US": "2026-07-28"
@@ -1574,9 +1553,9 @@
         "Fantasy",
         "Adventure"
       ],
-      "popularity": 16.77,
+      "popularity": 16.26,
       "vote_average": 7.7,
-      "vote_count": 2829,
+      "vote_count": 2831,
       "physical_dates": {
         "US": "2026-07-28"
       },
@@ -1595,9 +1574,9 @@
         "Horror",
         "Mystery"
       ],
-      "popularity": 13.4,
+      "popularity": 12.91,
       "vote_average": 7.8,
-      "vote_count": 2896,
+      "vote_count": 2899,
       "physical_dates": {
         "US": "2026-07-14"
       },
@@ -1617,9 +1596,9 @@
         "Comedy",
         "Drama"
       ],
-      "popularity": 14.64,
+      "popularity": 15.39,
       "vote_average": 6.9,
-      "vote_count": 2141,
+      "vote_count": 2146,
       "physical_dates": {
         "GB": "2026-07-13",
         "US": "2026-07-07"
@@ -1640,35 +1619,13 @@
         "Drama",
         "Comedy"
       ],
-      "popularity": 4.2,
+      "popularity": 3.73,
       "vote_average": 6.5,
       "vote_count": 368,
       "physical_dates": {
         "ES": "2026-07-13"
       },
       "trailer_key": "Gl8n5I-IIHU"
-    },
-    {
-      "id": 1110034,
-      "title": "Kraken",
-      "year": "2026",
-      "first_release_date": "2026-01-23",
-      "overview": "A marine biologist is doing research on a fish farm when she encounters several strange occurrences. Along with the brutal deaths of two teenagers, all signs point to the deep fjord; can there be more to the depths than the eye can see?",
-      "original_language": "no",
-      "poster_path": "/u8x0jvVCEpRyN8q5ORyJZzBZ2Ho.jpg",
-      "backdrop_path": "/oV472EbPedkc5QzqolGc7sCgCnn.jpg",
-      "genre_names": [
-        "Horror",
-        "Action",
-        "Thriller"
-      ],
-      "popularity": 8.73,
-      "vote_average": 6.1,
-      "vote_count": 416,
-      "physical_dates": {
-        "GB": "2026-07-06"
-      },
-      "trailer_key": "EUTatY1-oBI"
     },
     {
       "id": 1292695,
@@ -1684,7 +1641,7 @@
         "Comedy",
         "Horror"
       ],
-      "popularity": 7.45,
+      "popularity": 6.89,
       "vote_average": 6.9,
       "vote_count": 1257,
       "physical_dates": {
@@ -1692,6 +1649,28 @@
         "US": "2026-06-30"
       },
       "trailer_key": "s0PGrtw0X1Q"
+    },
+    {
+      "id": 1110034,
+      "title": "Kraken",
+      "year": "2026",
+      "first_release_date": "2026-01-23",
+      "overview": "A marine biologist is doing research on a fish farm when she encounters several strange occurrences. Along with the brutal deaths of two teenagers, all signs point to the deep fjord; can there be more to the depths than the eye can see?",
+      "original_language": "no",
+      "poster_path": "/u8x0jvVCEpRyN8q5ORyJZzBZ2Ho.jpg",
+      "backdrop_path": "/oV472EbPedkc5QzqolGc7sCgCnn.jpg",
+      "genre_names": [
+        "Horror",
+        "Action",
+        "Thriller"
+      ],
+      "popularity": 6.22,
+      "vote_average": 6.1,
+      "vote_count": 416,
+      "physical_dates": {
+        "GB": "2026-07-06"
+      },
+      "trailer_key": "EUTatY1-oBI"
     },
     {
       "id": 1171145,
@@ -1706,9 +1685,9 @@
         "Crime",
         "Thriller"
       ],
-      "popularity": 13.45,
+      "popularity": 13.27,
       "vote_average": 7.0,
-      "vote_count": 1511,
+      "vote_count": 1514,
       "physical_dates": {
         "US": "2026-06-30"
       },
@@ -1729,7 +1708,7 @@
         "Crime",
         "Mystery"
       ],
-      "popularity": 5.44,
+      "popularity": 4.58,
       "vote_average": 7.1,
       "vote_count": 733,
       "physical_dates": {
@@ -1751,7 +1730,7 @@
         "Adventure",
         "Drama"
       ],
-      "popularity": 3.7,
+      "popularity": 3.87,
       "vote_average": 6.2,
       "vote_count": 46,
       "physical_dates": {
@@ -1772,7 +1751,7 @@
         "Horror",
         "Comedy"
       ],
-      "popularity": 11.38,
+      "popularity": 10.41,
       "vote_average": 7.5,
       "vote_count": 1837,
       "physical_dates": {
@@ -1794,7 +1773,7 @@
         "Drama",
         "Crime"
       ],
-      "popularity": 2.76,
+      "popularity": 2.67,
       "vote_average": 5.7,
       "vote_count": 244,
       "physical_dates": {
@@ -1818,9 +1797,9 @@
         "Fantasy",
         "Animation"
       ],
-      "popularity": 29.58,
+      "popularity": 26.9,
       "vote_average": 8.2,
-      "vote_count": 4020,
+      "vote_count": 4022,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -1840,9 +1819,9 @@
         "Mystery",
         "Crime"
       ],
-      "popularity": 15.2,
+      "popularity": 15.39,
       "vote_average": 6.2,
-      "vote_count": 1463,
+      "vote_count": 1466,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -1861,7 +1840,7 @@
         "Romance",
         "Comedy"
       ],
-      "popularity": 3.91,
+      "popularity": 4.76,
       "vote_average": 7.3,
       "vote_count": 127,
       "physical_dates": {
@@ -1883,7 +1862,7 @@
         "TV Movie",
         "Action"
       ],
-      "popularity": 3.25,
+      "popularity": 2.65,
       "vote_average": 6.0,
       "vote_count": 109,
       "physical_dates": {
@@ -1905,9 +1884,9 @@
         "Thriller",
         "Crime"
       ],
-      "popularity": 8.42,
+      "popularity": 8.81,
       "vote_average": 6.8,
-      "vote_count": 898,
+      "vote_count": 902,
       "physical_dates": {
         "GB": "2026-06-08"
       },
@@ -1926,7 +1905,7 @@
         "Crime",
         "Action"
       ],
-      "popularity": 3.84,
+      "popularity": 4.07,
       "vote_average": 6.8,
       "vote_count": 8,
       "physical_dates": {
@@ -1950,9 +1929,9 @@
         "Family",
         "Science Fiction"
       ],
-      "popularity": 23.88,
+      "popularity": 23.44,
       "vote_average": 8.1,
-      "vote_count": 2561,
+      "vote_count": 2566,
       "physical_dates": {
         "US": "2026-06-02"
       },
@@ -1972,9 +1951,9 @@
         "Adventure",
         "Fantasy"
       ],
-      "popularity": 35.14,
+      "popularity": 32.23,
       "vote_average": 7.6,
-      "vote_count": 4760,
+      "vote_count": 4763,
       "physical_dates": {
         "GB": "2026-06-01",
         "US": "2026-05-19"
@@ -1994,7 +1973,7 @@
         "History",
         "Drama"
       ],
-      "popularity": 3.88,
+      "popularity": 3.65,
       "vote_average": 6.7,
       "vote_count": 366,
       "physical_dates": {
@@ -2016,7 +1995,7 @@
         "Action",
         "Thriller"
       ],
-      "popularity": 2.18,
+      "popularity": 1.78,
       "vote_average": 6.2,
       "vote_count": 95,
       "physical_dates": {
@@ -2036,9 +2015,9 @@
       "genre_names": [
         "Drama"
       ],
-      "popularity": 4.89,
+      "popularity": 4.73,
       "vote_average": 6.3,
-      "vote_count": 475,
+      "vote_count": 476,
       "physical_dates": {
         "US": "2026-05-26"
       },
@@ -2058,7 +2037,7 @@
         "Drama",
         "Thriller"
       ],
-      "popularity": 4.28,
+      "popularity": 3.97,
       "vote_average": 7.4,
       "vote_count": 158,
       "physical_dates": {
@@ -2100,7 +2079,7 @@
         "Adventure",
         "Horror"
       ],
-      "popularity": 13.11,
+      "popularity": 9.13,
       "vote_average": 3.7,
       "vote_count": 25,
       "physical_dates": {
@@ -2122,7 +2101,7 @@
         "Thriller",
         "Drama"
       ],
-      "popularity": 3.28,
+      "popularity": 3.04,
       "vote_average": 6.2,
       "vote_count": 108,
       "physical_dates": {
@@ -2144,9 +2123,9 @@
         "Comedy",
         "Family"
       ],
-      "popularity": 14.72,
+      "popularity": 14.08,
       "vote_average": 8.0,
-      "vote_count": 1177,
+      "vote_count": 1180,
       "physical_dates": {
         "US": "2026-05-05"
       },
@@ -2165,7 +2144,7 @@
         "Romance",
         "Drama"
       ],
-      "popularity": 11.71,
+      "popularity": 10.79,
       "vote_average": 6.6,
       "vote_count": 1470,
       "physical_dates": {
@@ -2187,9 +2166,9 @@
         "Thriller",
         "Comedy"
       ],
-      "popularity": 11.27,
+      "popularity": 12.09,
       "vote_average": 7.0,
-      "vote_count": 2550,
+      "vote_count": 2553,
       "physical_dates": {
         "GB": "2026-05-04",
         "US": "2026-04-21"
@@ -2210,7 +2189,7 @@
         "Science Fiction",
         "Horror"
       ],
-      "popularity": 6.19,
+      "popularity": 6.01,
       "vote_average": 5.5,
       "vote_count": 25,
       "physical_dates": {
@@ -2232,7 +2211,7 @@
         "Comedy",
         "Thriller"
       ],
-      "popularity": 3.19,
+      "popularity": 3.04,
       "vote_average": 6.2,
       "vote_count": 105,
       "physical_dates": {
@@ -2253,7 +2232,7 @@
         "Crime",
         "Drama"
       ],
-      "popularity": 6.01,
+      "popularity": 6.17,
       "vote_average": 5.5,
       "vote_count": 580,
       "physical_dates": {
@@ -2275,7 +2254,7 @@
         "Mystery",
         "Drama"
       ],
-      "popularity": 1.59,
+      "popularity": 1.47,
       "vote_average": 5.5,
       "vote_count": 109,
       "physical_dates": {
@@ -2297,7 +2276,7 @@
         "Crime",
         "Thriller"
       ],
-      "popularity": 18.18,
+      "popularity": 17.19,
       "vote_average": 7.7,
       "vote_count": 2072,
       "physical_dates": {
@@ -2320,9 +2299,9 @@
         "Adventure",
         "Comedy"
       ],
-      "popularity": 14.13,
+      "popularity": 13.31,
       "vote_average": 7.1,
-      "vote_count": 1260,
+      "vote_count": 1262,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2342,9 +2321,9 @@
         "Thriller",
         "Science Fiction"
       ],
-      "popularity": 11.11,
+      "popularity": 11.02,
       "vote_average": 7.1,
-      "vote_count": 1972,
+      "vote_count": 1973,
       "physical_dates": {
         "GB": "2026-04-20",
         "US": "2026-04-21"
@@ -2364,7 +2343,7 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 6.58,
+      "popularity": 6.12,
       "vote_average": 6.4,
       "vote_count": 986,
       "physical_dates": {
@@ -2387,7 +2366,7 @@
         "Family",
         "Adventure"
       ],
-      "popularity": 2.03,
+      "popularity": 1.83,
       "vote_average": 6.8,
       "vote_count": 6,
       "physical_dates": {
@@ -2407,9 +2386,9 @@
       "genre_names": [
         "Drama"
       ],
-      "popularity": 6.09,
+      "popularity": 5.99,
       "vote_average": 6.1,
-      "vote_count": 704,
+      "vote_count": 706,
       "physical_dates": {
         "GB": "2026-04-20"
       },
@@ -2428,7 +2407,7 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 2.74,
+      "popularity": 2.62,
       "vote_average": 5.7,
       "vote_count": 223,
       "physical_dates": {
@@ -2452,9 +2431,9 @@
         "Crime",
         "Mystery"
       ],
-      "popularity": 12.51,
+      "popularity": 12.28,
       "vote_average": 7.1,
-      "vote_count": 1853,
+      "vote_count": 1855,
       "physical_dates": {
         "US": "2026-04-07"
       },
@@ -2473,7 +2452,7 @@
         "Action",
         "Thriller"
       ],
-      "popularity": 4.62,
+      "popularity": 4.17,
       "vote_average": 6.8,
       "vote_count": 109,
       "physical_dates": {
@@ -2494,9 +2473,9 @@
         "Drama",
         "Thriller"
       ],
-      "popularity": 12.55,
+      "popularity": 12.47,
       "vote_average": 7.4,
-      "vote_count": 2464,
+      "vote_count": 2466,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -2518,9 +2497,9 @@
         "Comedy",
         "Fantasy"
       ],
-      "popularity": 8.62,
+      "popularity": 8.27,
       "vote_average": 6.8,
-      "vote_count": 371,
+      "vote_count": 373,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -2540,7 +2519,7 @@
         "Thriller",
         "Horror"
       ],
-      "popularity": 2.17,
+      "popularity": 1.93,
       "vote_average": 6.1,
       "vote_count": 293,
       "physical_dates": {
@@ -2562,7 +2541,7 @@
         "Drama",
         "Thriller"
       ],
-      "popularity": 9.9,
+      "popularity": 8.93,
       "vote_average": 7.3,
       "vote_count": 508,
       "physical_dates": {
@@ -2583,7 +2562,7 @@
         "Horror",
         "Mystery"
       ],
-      "popularity": 11.67,
+      "popularity": 11.21,
       "vote_average": 5.3,
       "vote_count": 948,
       "physical_dates": {
@@ -2605,9 +2584,9 @@
         "Comedy",
         "Horror"
       ],
-      "popularity": 9.47,
+      "popularity": 9.45,
       "vote_average": 5.8,
-      "vote_count": 1566,
+      "vote_count": 1568,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -2627,7 +2606,7 @@
         "Drama",
         "Family"
       ],
-      "popularity": 3.47,
+      "popularity": 3.21,
       "vote_average": 7.9,
       "vote_count": 233,
       "physical_dates": {
@@ -2650,7 +2629,7 @@
         "Adventure",
         "Action"
       ],
-      "popularity": 1.67,
+      "popularity": 1.34,
       "vote_average": 4.8,
       "vote_count": 82,
       "physical_dates": {
@@ -2674,9 +2653,9 @@
         "Mystery",
         "Family"
       ],
-      "popularity": 32.23,
+      "popularity": 31.68,
       "vote_average": 7.7,
-      "vote_count": 3730,
+      "vote_count": 3733,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -2696,9 +2675,9 @@
         "Thriller",
         "Science Fiction"
       ],
-      "popularity": 10.64,
+      "popularity": 10.91,
       "vote_average": 6.7,
-      "vote_count": 2150,
+      "vote_count": 2152,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -2712,14 +2691,14 @@
       "overview": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
       "original_language": "en",
       "poster_path": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-      "backdrop_path": "/73BClq9FOcrWrutnpiqhCNEWEwJ.jpg",
+      "backdrop_path": "/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
       "genre_names": [
         "Drama",
         "Romance"
       ],
-      "popularity": 9.06,
+      "popularity": 10.16,
       "vote_average": 7.7,
-      "vote_count": 1798,
+      "vote_count": 1801,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -2738,7 +2717,7 @@
         "Comedy",
         "Drama"
       ],
-      "popularity": 2.85,
+      "popularity": 2.96,
       "vote_average": 5.5,
       "vote_count": 157,
       "physical_dates": {
@@ -2759,7 +2738,7 @@
         "Comedy",
         "Music"
       ],
-      "popularity": 1.98,
+      "popularity": 2.15,
       "vote_average": 6.9,
       "vote_count": 26,
       "physical_dates": {
@@ -2780,9 +2759,9 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 4.55,
+      "popularity": 4.27,
       "vote_average": 6.5,
-      "vote_count": 223,
+      "vote_count": 224,
       "physical_dates": {
         "GB": "2026-03-02",
         "US": "2026-02-17"
@@ -2803,7 +2782,7 @@
         "Comedy",
         "Drama"
       ],
-      "popularity": 8.84,
+      "popularity": 8.21,
       "vote_average": 7.3,
       "vote_count": 1405,
       "physical_dates": {
@@ -2824,9 +2803,9 @@
         "Thriller",
         "Mystery"
       ],
-      "popularity": 1.82,
-      "vote_average": 6.1,
-      "vote_count": 33,
+      "popularity": 1.64,
+      "vote_average": 6.0,
+      "vote_count": 34,
       "physical_dates": {
         "GB": "2026-02-23"
       },
@@ -2846,9 +2825,9 @@
         "Science Fiction",
         "Adventure"
       ],
-      "popularity": 15.9,
+      "popularity": 15.52,
       "vote_average": 7.8,
-      "vote_count": 3951,
+      "vote_count": 3953,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -2867,7 +2846,7 @@
         "Romance",
         "Drama"
       ],
-      "popularity": 7.5,
+      "popularity": 7.3,
       "vote_average": 7.0,
       "vote_count": 623,
       "physical_dates": {
@@ -2889,9 +2868,9 @@
         "War",
         "Thriller"
       ],
-      "popularity": 6.65,
+      "popularity": 6.95,
       "vote_average": 7.3,
-      "vote_count": 974,
+      "vote_count": 976,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -2910,7 +2889,7 @@
         "Comedy",
         "Drama"
       ],
-      "popularity": 6.01,
+      "popularity": 5.57,
       "vote_average": 7.7,
       "vote_count": 1118,
       "physical_dates": {
@@ -2932,9 +2911,9 @@
         "Action",
         "Adventure"
       ],
-      "popularity": 2.05,
+      "popularity": 2.08,
       "vote_average": 5.9,
-      "vote_count": 91,
+      "vote_count": 92,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -2953,9 +2932,9 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 10.03,
+      "popularity": 9.48,
       "vote_average": 6.6,
-      "vote_count": 1270,
+      "vote_count": 1271,
       "physical_dates": {
         "US": "2026-02-16"
       },
@@ -2973,9 +2952,9 @@
       "genre_names": [
         "Horror"
       ],
-      "popularity": 5.22,
+      "popularity": 5.54,
       "vote_average": 6.6,
-      "vote_count": 810,
+      "vote_count": 812,
       "physical_dates": {
         "GB": "2026-02-16"
       },
@@ -2994,7 +2973,7 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 5.15,
+      "popularity": 4.37,
       "vote_average": 6.1,
       "vote_count": 444,
       "physical_dates": {
@@ -3014,7 +2993,7 @@
       "genre_names": [
         "Horror"
       ],
-      "popularity": 0.99,
+      "popularity": 0.84,
       "vote_average": 5.7,
       "vote_count": 57,
       "physical_dates": {
@@ -3036,9 +3015,9 @@
         "Thriller",
         "Comedy"
       ],
-      "popularity": 13.35,
+      "popularity": 12.21,
       "vote_average": 7.3,
-      "vote_count": 2662,
+      "vote_count": 2667,
       "physical_dates": {
         "GB": "2026-02-09",
         "US": "2025-12-23"
@@ -3058,7 +3037,7 @@
         "Horror",
         "Mystery"
       ],
-      "popularity": 3.27,
+      "popularity": 3.5,
       "vote_average": 5.7,
       "vote_count": 388,
       "physical_dates": {
@@ -3080,7 +3059,7 @@
         "Drama",
         "Thriller"
       ],
-      "popularity": 0.9,
+      "popularity": 0.99,
       "vote_average": 5.1,
       "vote_count": 19,
       "physical_dates": {
@@ -3103,9 +3082,9 @@
         "Crime",
         "Thriller"
       ],
-      "popularity": 3.66,
-      "vote_average": 6.6,
-      "vote_count": 46,
+      "popularity": 3.25,
+      "vote_average": 6.5,
+      "vote_count": 48,
       "physical_dates": {
         "GB": "2026-02-07"
       },
@@ -3125,7 +3104,7 @@
         "Thriller",
         "Drama"
       ],
-      "popularity": 2.28,
+      "popularity": 2.04,
       "vote_average": 4.5,
       "vote_count": 10,
       "physical_dates": {
@@ -3147,7 +3126,7 @@
         "Thriller",
         "Drama"
       ],
-      "popularity": 1.54,
+      "popularity": 1.53,
       "vote_average": 6.6,
       "vote_count": 20,
       "physical_dates": {
@@ -3169,9 +3148,9 @@
         "Crime",
         "Comedy"
       ],
-      "popularity": 26.12,
+      "popularity": 23.57,
       "vote_average": 7.3,
-      "vote_count": 4605,
+      "vote_count": 4608,
       "physical_dates": {
         "GB": "2026-01-26",
         "US": "2026-01-20"
@@ -3191,7 +3170,7 @@
         "Action",
         "Thriller"
       ],
-      "popularity": 3.35,
+      "popularity": 3.73,
       "vote_average": 4.8,
       "vote_count": 134,
       "physical_dates": {
@@ -3213,7 +3192,7 @@
         "Thriller",
         "Crime"
       ],
-      "popularity": 1.66,
+      "popularity": 1.64,
       "vote_average": 4.4,
       "vote_count": 78,
       "physical_dates": {
@@ -3233,11 +3212,11 @@
       "genre_names": [
         "Fantasy",
         "Adventure",
-        "Romance"
+        "Drama"
       ],
-      "popularity": 10.47,
+      "popularity": 10.8,
       "vote_average": 6.6,
-      "vote_count": 1252,
+      "vote_count": 1254,
       "physical_dates": {
         "US": "2026-01-20"
       },
@@ -3258,7 +3237,7 @@
         "Action",
         "War"
       ],
-      "popularity": 9.8,
+      "popularity": 7.73,
       "vote_average": 6.5,
       "vote_count": 596,
       "physical_dates": {
@@ -3280,7 +3259,7 @@
         "Adventure",
         "Action"
       ],
-      "popularity": 9.97,
+      "popularity": 9.58,
       "vote_average": 6.4,
       "vote_count": 1756,
       "physical_dates": {
@@ -3302,7 +3281,7 @@
         "Mystery",
         "Thriller"
       ],
-      "popularity": 5.46,
+      "popularity": 5.48,
       "vote_average": 5.6,
       "vote_count": 485,
       "physical_dates": {
@@ -3324,7 +3303,7 @@
         "Science Fiction",
         "Comedy"
       ],
-      "popularity": 4.97,
+      "popularity": 5.2,
       "vote_average": 6.2,
       "vote_count": 383,
       "physical_dates": {
@@ -3345,7 +3324,7 @@
         "Horror",
         "Mystery"
       ],
-      "popularity": 2.9,
+      "popularity": 2.36,
       "vote_average": 5.7,
       "vote_count": 339,
       "physical_dates": {
@@ -3367,7 +3346,7 @@
         "Horror",
         "Comedy"
       ],
-      "popularity": 1.82,
+      "popularity": 1.83,
       "vote_average": 5.5,
       "vote_count": 91,
       "physical_dates": {
@@ -3389,9 +3368,9 @@
         "Thriller",
         "Horror"
       ],
-      "popularity": 9.93,
+      "popularity": 10.38,
       "vote_average": 6.8,
-      "vote_count": 2188,
+      "vote_count": 2193,
       "physical_dates": {
         "US": "2025-12-23"
       },
@@ -3410,7 +3389,7 @@
         "Horror",
         "Thriller"
       ],
-      "popularity": 6.84,
+      "popularity": 6.58,
       "vote_average": 6.6,
       "vote_count": 1438,
       "physical_dates": {
@@ -3432,7 +3411,7 @@
         "Fantasy",
         "Drama"
       ],
-      "popularity": 3.95,
+      "popularity": 3.94,
       "vote_average": 6.2,
       "vote_count": 460,
       "physical_dates": {
@@ -3454,9 +3433,9 @@
         "Fantasy",
         "Romance"
       ],
-      "popularity": 11.9,
+      "popularity": 11.66,
       "vote_average": 7.3,
-      "vote_count": 1621,
+      "vote_count": 1623,
       "physical_dates": {
         "GB": "2025-12-22"
       },
@@ -3496,9 +3475,9 @@
         "Thriller",
         "Action"
       ],
-      "popularity": 4.05,
+      "popularity": 4.13,
       "vote_average": 6.5,
-      "vote_count": 525,
+      "vote_count": 526,
       "physical_dates": {
         "US": "2025-12-09"
       },
@@ -3520,7 +3499,7 @@
         "Mystery",
         "Drama"
       ],
-      "popularity": 1.35,
+      "popularity": 1.14,
       "vote_average": 5.6,
       "vote_count": 58,
       "physical_dates": {
@@ -3542,35 +3521,13 @@
         "Thriller",
         "Crime"
       ],
-      "popularity": 1.54,
+      "popularity": 1.39,
       "vote_average": 6.9,
       "vote_count": 162,
       "physical_dates": {
         "GB": "2025-12-08"
       },
       "trailer_key": "7ogVp-d-CdE"
-    },
-    {
-      "id": 798580,
-      "title": "The Creeps",
-      "year": "2025",
-      "first_release_date": "2025-04-11",
-      "overview": "When a mysterious gateway between dimensions unleashes a horde of nasty little creatures into Vuokatti Ski Resort, Zach and his friends’ dream holiday takes a turn for the terrifying. What was supposed to be an epic party—filled with sex, drugs, rock ’n’ roll, and Hollywood legend Christopher Lambert—spirals into pure chaos as the Creeps run wild. Now, Zach must rise to the occasion, battle the pint-sized terrors, and prove that being a hero isn’t so different from the ‘80s movies he worships.",
-      "original_language": "fi",
-      "poster_path": "/9LU1uvxf0BZxfPGX0oInpYxZX0.jpg",
-      "backdrop_path": "/A7I7Hy7CJtK7QlL6Y2I0UnnYo6J.jpg",
-      "genre_names": [
-        "Horror",
-        "Comedy",
-        "Action"
-      ],
-      "popularity": 1.08,
-      "vote_average": 4.5,
-      "vote_count": 21,
-      "physical_dates": {
-        "GB": "2025-12-01"
-      },
-      "trailer_key": "mUVqIOVwywM"
     }
   ]
 }
