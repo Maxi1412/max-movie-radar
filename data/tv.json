@@ -1,345 +1,13 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-05T14:30:39Z",
+  "generated_at": "2026-12-05T23:20:05Z",
   "source": "TMDb",
   "date_type": "episode_original_air_date",
   "note": "Dates are original episode airdates, NOT DVD, Blu-ray, or regional streaming availability confirmations.",
   "lookback_days": 540,
   "upcoming_days": 90,
   "shows": [
-    {
-      "id": 65334,
-      "name": "Miraculous: Tales of Ladybug & Cat Noir",
-      "original_name": "Miraculous, les aventures de Ladybug et Chat Noir",
-      "first_air_date": "2015-10-19",
-      "status": "Returning Series",
-      "overview": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes Ladybug and Cat Noir. But neither hero knows the other's true identity — or that they're classmates!",
-      "poster_path": "/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
-      "backdrop_path": "/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
-      "original_language": "fr",
-      "genres": [
-        "Action & Adventure",
-        "Animation",
-        "Kids"
-      ],
-      "networks": [
-        "TF1"
-      ],
-      "popularity": 116.42,
-      "vote_average": 8.1,
-      "last_air_date": "2026-12-05",
-      "next_air_date": "2026-12-13",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 5759127,
-          "season_number": 6,
-          "episode_number": 1,
-          "key": "s06e01",
-          "name": "The Illustrhater",
-          "air_date": "2025-03-23",
-          "overview": "Ladybug and her team face a villain full of imagination."
-        },
-        {
-          "id": 5759128,
-          "season_number": 6,
-          "episode_number": 2,
-          "key": "s06e02",
-          "name": "Sublimation",
-          "air_date": "2025-03-23",
-          "overview": "Adrien has made a new friend whom Marinette is determined to befriend too. But Marinette has no clue how to become friends with someone who doesn't need to be helped."
-        },
-        {
-          "id": 5759130,
-          "season_number": 6,
-          "episode_number": 3,
-          "key": "s06e03",
-          "name": "Werepapas",
-          "air_date": "2025-03-30",
-          "overview": "When Adrien gets nervous about meeting his grandparents, Marinette gatecrashes the lunch to support him... unaware that a family war is about to break out."
-        },
-        {
-          "id": 5759129,
-          "season_number": 6,
-          "episode_number": 4,
-          "key": "s06e04",
-          "name": "Daddycop",
-          "air_date": "2025-04-06",
-          "overview": "To celebrate her hundredth kiss with Adrien, Marinette has planned a romantic evening - forgetting that she'd already planned a movie night with her girl friends at the same time!"
-        },
-        {
-          "id": 5759136,
-          "season_number": 6,
-          "episode_number": 5,
-          "key": "s06e05",
-          "name": "Revelator",
-          "air_date": "2025-04-13",
-          "overview": "Marinette and Adrien are now the most famous couple in Paris. As such, they catch the attention of an unscrupulous influencer who will do anything to generate buzz..."
-        },
-        {
-          "id": 5759126,
-          "season_number": 6,
-          "episode_number": 6,
-          "key": "s06e06",
-          "name": "Climatiqueen",
-          "air_date": "2025-04-20",
-          "overview": "Ladybug and Cat Noir face a villain determined to steal their thunder. Will the superheroes weather the storm?"
-        },
-        {
-          "id": 5759132,
-          "season_number": 6,
-          "episode_number": 7,
-          "key": "s06e07",
-          "name": "El Toro de Piedra",
-          "air_date": "2025-04-27",
-          "overview": "While Ivan faces a difficult family situation, Marinette finds a letter addressed to Adrien...from his father."
-        },
-        {
-          "id": 5759140,
-          "season_number": 6,
-          "episode_number": 8,
-          "key": "s06e08",
-          "name": "The Ruler",
-          "air_date": "2025-05-04",
-          "overview": "While trying desperately to hide her seasonal cold from Adrien, Marinette tries to help Nathaniel assert himself so he can illustrate the comic Marc wrote for him."
-        },
-        {
-          "id": 5759134,
-          "season_number": 6,
-          "episode_number": 9,
-          "key": "s06e09",
-          "name": "Mister Agreste",
-          "air_date": "2025-09-28",
-          "overview": "Marinette finds it increasingly difficult to keep a secret from Adrien... and the arrival of a supervillain who looks just like her old enemy won't help!"
-        },
-        {
-          "id": 5759131,
-          "season_number": 6,
-          "episode_number": 10,
-          "key": "s06e10",
-          "name": "Sleeping Syren",
-          "air_date": "2025-10-05",
-          "overview": "When Ondine worries that she still hasn’t had a first kiss with Kim and wonders about his true feelings, Marinette decides to help her… in her own way."
-        },
-        {
-          "id": 5759137,
-          "season_number": 6,
-          "episode_number": 11,
-          "key": "s06e11",
-          "name": "Wreckless Driver",
-          "air_date": "2025-10-12",
-          "overview": "Marinette wishes she could come up with a magic solution to help a phobic friend, but not all problems can be fixed with a Miraculous Ladybug!"
-        },
-        {
-          "id": 5759135,
-          "season_number": 6,
-          "episode_number": 12,
-          "key": "s06e12",
-          "name": "The Dark Castle",
-          "air_date": "2025-10-19",
-          "overview": "To allow Alix to celebrate her birthday with her friends and family, Marinette gets the Rabbit Miraculous back and becomes the Keeper of Time for a few hours."
-        },
-        {
-          "id": 5759138,
-          "season_number": 6,
-          "episode_number": 13,
-          "key": "s06e13",
-          "name": "Yaksi Gozen",
-          "air_date": "2025-10-26",
-          "overview": "While Adrien wonders how to be as surprising as Marinette, Kagami and Félix wonder how to avoid unpleasant surprises. But a supervillain will upset the plans of the four teenagers."
-        },
-        {
-          "id": 5759141,
-          "season_number": 6,
-          "episode_number": 14,
-          "key": "s06e14",
-          "name": "Noe",
-          "air_date": "2025-11-02",
-          "overview": "A film is being developed, with a script that discredits Ladybug and Cat Noir. If the people of Paris came to see this web of lies as the truth, this film could change everything."
-        },
-        {
-          "id": 5759139,
-          "season_number": 6,
-          "episode_number": 15,
-          "key": "s06e15",
-          "name": "Grendiaper",
-          "air_date": "2025-11-16",
-          "overview": "While Zoé searches for a way to stop the malicious people she encounters from doing harm, Ladybug and her team find themselves facing a series of strange events in Paris. In addition to confronting a particularly vengeful supervil"
-        },
-        {
-          "id": 5759133,
-          "season_number": 6,
-          "episode_number": 16,
-          "key": "s06e16",
-          "name": "Vampigami",
-          "air_date": "2025-11-23",
-          "overview": "Fearing he'd stop loving her if she didn't go to the movies with him, Marinette forces herself to go with Adrien to a special showing of a horror film. Marinette's worst phobia. chills, anxiety, and terror guaranteed! Boo!"
-        },
-        {
-          "id": 5759142,
-          "season_number": 6,
-          "episode_number": 17,
-          "key": "s06e17",
-          "name": "A Fairy Good Night",
-          "air_date": "2026-03-29",
-          "overview": "Max's mom is leaving for a space mission soon. When Marinette hears the news, she comes up with an idea to help Max cope well with the separation."
-        },
-        {
-          "id": 5759145,
-          "season_number": 6,
-          "episode_number": 18,
-          "key": "s06e18",
-          "name": "Heartfixer",
-          "air_date": "2026-04-05",
-          "overview": "Supervillains threaten Marinette and Adrien's relationship."
-        },
-        {
-          "id": 5759147,
-          "season_number": 6,
-          "episode_number": 19,
-          "key": "s06e19",
-          "name": "Lady Chaos",
-          "air_date": "2026-04-12",
-          "overview": "When Adrien decides to make a documentary about his father, Gabriel Agreste, Marinette does her best to protect her secrets."
-        },
-        {
-          "id": 5759148,
-          "season_number": 6,
-          "episode_number": 20,
-          "key": "s06e20",
-          "name": "Sadnansi",
-          "air_date": "2026-04-19",
-          "overview": "Marinette is convinced Nora and her coworker, Twig, have feelings for each other but are too afraid to confess, risking their chance at love."
-        },
-        {
-          "id": 5759144,
-          "season_number": 6,
-          "episode_number": 21,
-          "key": "s06e21",
-          "name": "Riginarazione",
-          "air_date": "2026-04-26",
-          "overview": "As her grandparents' 75th birthday approaches, Marinette learns news that will turn her life and her family's upside down. What will she discover? Will this unexpected revelation truly change her life forever?"
-        },
-        {
-          "id": 5759146,
-          "season_number": 6,
-          "episode_number": 22,
-          "key": "s06e22",
-          "name": "The Chained Titans",
-          "air_date": "2026-05-03",
-          "overview": "Nino suggests to Alya to replace Carapace and Rena Rouge in order to protect Marinette and Adrien. But the arrival of two supervillains complicates everything: how can Marinette and Adrien be both their friends' replacements and L"
-        },
-        {
-          "id": 5759143,
-          "season_number": 6,
-          "episode_number": 23,
-          "key": "s06e23",
-          "name": "The Dirtifiers",
-          "air_date": "2026-09-27",
-          "overview": "After a sleepover full of surprises, Marinette and her friends worry when Kagami suddenly disappears. As they search for her, two supervillains arrive and interrupt them."
-        },
-        {
-          "id": 5759149,
-          "season_number": 6,
-          "episode_number": 24,
-          "key": "s06e24",
-          "name": "Queen of the Dreadzone",
-          "air_date": "2026-09-27",
-          "overview": "When Marinette learns that Chloe is back in Paris, she fears the worst... Sabrina, on the other hand, is convinced that Chloe has changed and become a good person. Who is right?"
-        },
-        {
-          "id": 5759150,
-          "season_number": 6,
-          "episode_number": 25,
-          "key": "s06e25",
-          "name": "Secret Protocol",
-          "air_date": "2026-10-04",
-          "overview": "Marinette organizes a surprise for Sabine's birthday. But it's her who's going to experience a day full of surprises... not all of them pleasant."
-        },
-        {
-          "id": 5759151,
-          "season_number": 6,
-          "episode_number": 26,
-          "key": "s06e26",
-          "name": "Nemesis",
-          "air_date": "2026-10-11",
-          "overview": "As Marinette feels Alya getting closer and closer to her secrets, Ladybug comes up with a plan to flush out the new Butterfly holder."
-        },
-        {
-          "id": 7946676,
-          "season_number": 7,
-          "episode_number": 1,
-          "key": "s07e01",
-          "name": "Replay Value (The Right Time - Part 1)",
-          "air_date": "2026-11-01",
-          "overview": "Marinette and Adrien each try to find the right moment to confess something important to one another while Marinette sets out to stop their classmate Aglaé from getting akumatized. Behind the scenes, Chrysalis teams up with a memo"
-        },
-        {
-          "id": 7946678,
-          "season_number": 7,
-          "episode_number": 2,
-          "key": "s07e02",
-          "name": "Chrysalis (The Right Time - Part 2)",
-          "air_date": "2026-11-01",
-          "overview": "Ladybug and Cat Noir piece together dangerous new clues about the Butterfly Miraculous holder's deceptive tactics while dealing with the immediate fallout of Replay Value's powers. Meanwhile, Marinette makes a heartbreaking choice"
-        },
-        {
-          "id": 7949577,
-          "season_number": 7,
-          "episode_number": 3,
-          "key": "s07e03",
-          "name": "Dislove",
-          "air_date": "2026-11-08",
-          "overview": "Marinette and Adrien must face one of the worst moments of their lives when a supervillain removes love from the hearts of the people of Paris. Could becoming Ladybug and Cat Noir help Marinette and Adrien find a solution to their"
-        },
-        {
-          "id": 7949578,
-          "season_number": 7,
-          "episode_number": 4,
-          "key": "s07e04",
-          "name": "Manageman",
-          "air_date": "2026-11-15",
-          "overview": "Marinette tries to relieve the heavy emotional burden of her secrets through a risky plan with Alya just as a villain traps Paris in endless, overcomplicated meetings. Meanwhile, Chrysalis takes advantage of the chaos to make a bo"
-        },
-        {
-          "id": 7949579,
-          "season_number": 7,
-          "episode_number": 5,
-          "key": "s07e05",
-          "name": "Marinette Dupain-Cheng",
-          "air_date": "2026-11-22",
-          "overview": "Marinette must adapt to a tough situation; Adrien figures out something worrying; the Miraculers pursue a new lead."
-        },
-        {
-          "id": 7949580,
-          "season_number": 7,
-          "episode_number": 6,
-          "key": "s07e06",
-          "name": "Glaciator Extreme",
-          "air_date": "2026-11-29",
-          "overview": "André, the ice cream man, fears that he has lost his talent; can Ladybug and Cat Noir help him regain confidence?"
-        },
-        {
-          "id": 8040481,
-          "season_number": 7,
-          "episode_number": 7,
-          "key": "s07e07",
-          "name": "Camilo",
-          "air_date": "2026-12-05",
-          "overview": "For Parents' Day in Paris, Marinette makes special jewelry for Tom and Sabine while Nathalie tries to keep Adrien from feeling sad without his parents."
-        },
-        {
-          "id": 8040482,
-          "season_number": 7,
-          "episode_number": 8,
-          "key": "s07e08",
-          "name": "La Piedra del Toro",
-          "air_date": "2026-12-13",
-          "overview": ""
-        }
-      ]
-    },
     {
       "id": 14951,
       "name": "Nature",
@@ -1600,6 +1268,33 @@
       "franchise": "",
       "episodes": [
         {
+          "id": 7848621,
+          "season_number": 8,
+          "episode_number": 210,
+          "key": "s08e210",
+          "name": "Episode 210",
+          "air_date": "2026-09-29",
+          "overview": ""
+        },
+        {
+          "id": 7848622,
+          "season_number": 8,
+          "episode_number": 211,
+          "key": "s08e211",
+          "name": "Episode 211",
+          "air_date": "2026-09-30",
+          "overview": ""
+        },
+        {
+          "id": 7848632,
+          "season_number": 8,
+          "episode_number": 212,
+          "key": "s08e212",
+          "name": "Episode 212",
+          "air_date": "2026-10-01",
+          "overview": ""
+        },
+        {
           "id": 7848636,
           "season_number": 8,
           "episode_number": 213,
@@ -2029,33 +1724,6 @@
           "key": "s08e260",
           "name": "Episode 260",
           "air_date": "2026-12-08",
-          "overview": ""
-        },
-        {
-          "id": 8211764,
-          "season_number": 8,
-          "episode_number": 261,
-          "key": "s08e261",
-          "name": "Episode 261",
-          "air_date": "2026-12-09",
-          "overview": ""
-        },
-        {
-          "id": 8211798,
-          "season_number": 8,
-          "episode_number": 262,
-          "key": "s08e262",
-          "name": "Episode 262",
-          "air_date": "2026-12-10",
-          "overview": ""
-        },
-        {
-          "id": 8211819,
-          "season_number": 8,
-          "episode_number": 263,
-          "key": "s08e263",
-          "name": "Episode 263",
-          "air_date": "2026-12-11",
           "overview": ""
         },
         {
@@ -2828,51 +2496,6 @@
       "franchise": "",
       "episodes": [
         {
-          "id": 7787394,
-          "season_number": 40,
-          "episode_number": 14,
-          "key": "s40e14",
-          "name": "Friday, September 25, 2026",
-          "air_date": "2026-09-25",
-          "overview": "Darcy reminds Dylan that she doesn’t need Katie’s approval. Zende’s frustrations come to a head."
-        },
-        {
-          "id": 7836408,
-          "season_number": 40,
-          "episode_number": 15,
-          "key": "s40e15",
-          "name": "Monday, September 28, 2026",
-          "air_date": "2026-09-28",
-          "overview": "Will defends his feelings for Dylan; Katie puts her next move into motion."
-        },
-        {
-          "id": 7836409,
-          "season_number": 40,
-          "episode_number": 16,
-          "key": "s40e16",
-          "name": "Tuesday, September 29, 2026",
-          "air_date": "2026-09-29",
-          "overview": "Ridge encourages Brooke to reach out to Hope; Zende receives surprising encouragement."
-        },
-        {
-          "id": 7836410,
-          "season_number": 40,
-          "episode_number": 17,
-          "key": "s40e17",
-          "name": "Wednesday, September 30, 2026",
-          "air_date": "2026-09-30",
-          "overview": "Zende is frustrated with being sidelined; Carter tries to get through to Steffy."
-        },
-        {
-          "id": 7836411,
-          "season_number": 40,
-          "episode_number": 18,
-          "key": "s40e18",
-          "name": "Thursday, October 1, 2026",
-          "air_date": "2026-10-01",
-          "overview": "Will cautions Dylan about Katie's demands; Daphne shares baby news with Ridge and Brooke."
-        },
-        {
           "id": 7836412,
           "season_number": 40,
           "episode_number": 19,
@@ -3273,7 +2896,7 @@
           "season_number": 40,
           "episode_number": 63,
           "key": "s40e63",
-          "name": "December 7, 2026",
+          "name": "Monday, December 7, 2026",
           "air_date": "2026-12-07",
           "overview": "Steffy desperately tries to explain her actions; Electra learns the truth about Dylan; Finn makes a vow to Taylor."
         },
@@ -3282,7 +2905,7 @@
           "season_number": 40,
           "episode_number": 64,
           "key": "s40e64",
-          "name": "December 8, 2026",
+          "name": "Tuesday, December 8, 2026",
           "air_date": "2026-12-08",
           "overview": "Carter’s guilt threatens to expose everything to Ridge; Li fears what will happen if a Steffy’s secret comes out; Steffy prepares to reveal everything to Finn."
         },
@@ -3291,7 +2914,7 @@
           "season_number": 40,
           "episode_number": 65,
           "key": "s40e65",
-          "name": "December 9, 2026",
+          "name": "Wednesday, December 9, 2026",
           "air_date": "2026-12-09",
           "overview": "Li is on a mission; Carter begins to unravel."
         },
@@ -3300,7 +2923,7 @@
           "season_number": 40,
           "episode_number": 66,
           "key": "s40e66",
-          "name": "December 10, 2026",
+          "name": "Thursday, December 10, 2026",
           "air_date": "2026-12-10",
           "overview": "Ridge suspects that something is amiss; Sheila makes a confession."
         },
@@ -3309,9 +2932,54 @@
           "season_number": 40,
           "episode_number": 67,
           "key": "s40e67",
-          "name": "December 11, 2026",
+          "name": "Friday, December 11, 2026",
           "air_date": "2026-12-11",
           "overview": "Sheila yearns to be close to Finn; Li delivers a warning."
+        },
+        {
+          "id": 8218399,
+          "season_number": 40,
+          "episode_number": 68,
+          "key": "s40e68",
+          "name": "Monday, December 14, 2026",
+          "air_date": "2026-12-14",
+          "overview": ""
+        },
+        {
+          "id": 8218400,
+          "season_number": 40,
+          "episode_number": 69,
+          "key": "s40e69",
+          "name": "Tuesday, December 15, 2026",
+          "air_date": "2026-12-15",
+          "overview": ""
+        },
+        {
+          "id": 8218401,
+          "season_number": 40,
+          "episode_number": 70,
+          "key": "s40e70",
+          "name": "Wednesday, December 16, 2026",
+          "air_date": "2026-12-16",
+          "overview": ""
+        },
+        {
+          "id": 8218402,
+          "season_number": 40,
+          "episode_number": 71,
+          "key": "s40e71",
+          "name": "Thursday, December 17, 2026",
+          "air_date": "2026-12-17",
+          "overview": ""
+        },
+        {
+          "id": 8218403,
+          "season_number": 40,
+          "episode_number": 72,
+          "key": "s40e72",
+          "name": "Friday, December 18, 2026",
+          "air_date": "2026-12-18",
+          "overview": ""
         }
       ]
     },
@@ -4336,6 +4004,519 @@
           "key": "s29e79",
           "name": "Episode 5049",
           "air_date": "2026-12-18",
+          "overview": ""
+        }
+      ]
+    },
+    {
+      "id": 73362,
+      "name": "The Ladies' Paradise",
+      "original_name": "Il paradiso delle signore",
+      "first_air_date": "2015-12-08",
+      "status": "Returning Series",
+      "overview": "Follow Teresa Iorio, a young woman who leaves her rural Sicilian hometown for Milan to find work--and much more--at a newly opened department store: The Ladies' Paradise.",
+      "poster_path": "/1XKjPCtprWqjKhTiyYORVwgWePA.jpg",
+      "backdrop_path": "/7v3bO3pNnyLHLlwETtmyQxKV2Ba.jpg",
+      "original_language": "it",
+      "genres": [
+        "Comedy",
+        "Soap",
+        "Drama"
+      ],
+      "networks": [
+        "Rai 1",
+        "RaiPlay"
+      ],
+      "popularity": 108.58,
+      "vote_average": 7.7,
+      "last_air_date": "2026-12-04",
+      "next_air_date": "2026-12-07",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 7833009,
+          "season_number": 11,
+          "episode_number": 15,
+          "key": "s11e15",
+          "name": "Episode 15",
+          "air_date": "2026-09-25",
+          "overview": ""
+        },
+        {
+          "id": 7833010,
+          "season_number": 11,
+          "episode_number": 16,
+          "key": "s11e16",
+          "name": "Episode 16",
+          "air_date": "2026-09-28",
+          "overview": ""
+        },
+        {
+          "id": 7833011,
+          "season_number": 11,
+          "episode_number": 17,
+          "key": "s11e17",
+          "name": "Episode 17",
+          "air_date": "2026-09-29",
+          "overview": ""
+        },
+        {
+          "id": 7833012,
+          "season_number": 11,
+          "episode_number": 18,
+          "key": "s11e18",
+          "name": "Episode 18",
+          "air_date": "2026-09-30",
+          "overview": ""
+        },
+        {
+          "id": 7833013,
+          "season_number": 11,
+          "episode_number": 19,
+          "key": "s11e19",
+          "name": "Episode 19",
+          "air_date": "2026-10-01",
+          "overview": ""
+        },
+        {
+          "id": 7833014,
+          "season_number": 11,
+          "episode_number": 20,
+          "key": "s11e20",
+          "name": "Episode 20",
+          "air_date": "2026-10-02",
+          "overview": ""
+        },
+        {
+          "id": 7833015,
+          "season_number": 11,
+          "episode_number": 21,
+          "key": "s11e21",
+          "name": "Episode 21",
+          "air_date": "2026-10-05",
+          "overview": ""
+        },
+        {
+          "id": 8081056,
+          "season_number": 11,
+          "episode_number": 22,
+          "key": "s11e22",
+          "name": "Episode 22",
+          "air_date": "2026-10-06",
+          "overview": ""
+        },
+        {
+          "id": 8081057,
+          "season_number": 11,
+          "episode_number": 23,
+          "key": "s11e23",
+          "name": "Episode 23",
+          "air_date": "2026-10-07",
+          "overview": ""
+        },
+        {
+          "id": 8081058,
+          "season_number": 11,
+          "episode_number": 24,
+          "key": "s11e24",
+          "name": "Episode 24",
+          "air_date": "2026-10-08",
+          "overview": ""
+        },
+        {
+          "id": 8081059,
+          "season_number": 11,
+          "episode_number": 25,
+          "key": "s11e25",
+          "name": "Episode 25",
+          "air_date": "2026-10-09",
+          "overview": ""
+        },
+        {
+          "id": 8081060,
+          "season_number": 11,
+          "episode_number": 26,
+          "key": "s11e26",
+          "name": "Episode 26",
+          "air_date": "2026-10-12",
+          "overview": ""
+        },
+        {
+          "id": 8081061,
+          "season_number": 11,
+          "episode_number": 27,
+          "key": "s11e27",
+          "name": "Episode 27",
+          "air_date": "2026-10-13",
+          "overview": ""
+        },
+        {
+          "id": 8081062,
+          "season_number": 11,
+          "episode_number": 28,
+          "key": "s11e28",
+          "name": "Episode 28",
+          "air_date": "2026-10-14",
+          "overview": ""
+        },
+        {
+          "id": 8081063,
+          "season_number": 11,
+          "episode_number": 29,
+          "key": "s11e29",
+          "name": "Episode 29",
+          "air_date": "2026-10-15",
+          "overview": ""
+        },
+        {
+          "id": 8081064,
+          "season_number": 11,
+          "episode_number": 30,
+          "key": "s11e30",
+          "name": "Episode 30",
+          "air_date": "2026-10-16",
+          "overview": ""
+        },
+        {
+          "id": 8081065,
+          "season_number": 11,
+          "episode_number": 31,
+          "key": "s11e31",
+          "name": "Episode 31",
+          "air_date": "2026-10-19",
+          "overview": ""
+        },
+        {
+          "id": 8081066,
+          "season_number": 11,
+          "episode_number": 32,
+          "key": "s11e32",
+          "name": "Episode 32",
+          "air_date": "2026-10-20",
+          "overview": ""
+        },
+        {
+          "id": 8081067,
+          "season_number": 11,
+          "episode_number": 33,
+          "key": "s11e33",
+          "name": "Episode 33",
+          "air_date": "2026-10-21",
+          "overview": ""
+        },
+        {
+          "id": 8081068,
+          "season_number": 11,
+          "episode_number": 34,
+          "key": "s11e34",
+          "name": "Episode 34",
+          "air_date": "2026-10-22",
+          "overview": ""
+        },
+        {
+          "id": 8081069,
+          "season_number": 11,
+          "episode_number": 35,
+          "key": "s11e35",
+          "name": "Episode 35",
+          "air_date": "2026-10-23",
+          "overview": ""
+        },
+        {
+          "id": 8081070,
+          "season_number": 11,
+          "episode_number": 36,
+          "key": "s11e36",
+          "name": "Episode 36",
+          "air_date": "2026-10-26",
+          "overview": ""
+        },
+        {
+          "id": 8081071,
+          "season_number": 11,
+          "episode_number": 37,
+          "key": "s11e37",
+          "name": "Episode 37",
+          "air_date": "2026-10-27",
+          "overview": ""
+        },
+        {
+          "id": 8081072,
+          "season_number": 11,
+          "episode_number": 38,
+          "key": "s11e38",
+          "name": "Episode 38",
+          "air_date": "2026-10-28",
+          "overview": ""
+        },
+        {
+          "id": 8081073,
+          "season_number": 11,
+          "episode_number": 39,
+          "key": "s11e39",
+          "name": "Episode 39",
+          "air_date": "2026-10-29",
+          "overview": ""
+        },
+        {
+          "id": 8081074,
+          "season_number": 11,
+          "episode_number": 40,
+          "key": "s11e40",
+          "name": "Episode 40",
+          "air_date": "2026-10-30",
+          "overview": ""
+        },
+        {
+          "id": 8081075,
+          "season_number": 11,
+          "episode_number": 41,
+          "key": "s11e41",
+          "name": "Episode 41",
+          "air_date": "2026-11-02",
+          "overview": ""
+        },
+        {
+          "id": 8081076,
+          "season_number": 11,
+          "episode_number": 42,
+          "key": "s11e42",
+          "name": "Episode 42",
+          "air_date": "2026-11-03",
+          "overview": ""
+        },
+        {
+          "id": 8081077,
+          "season_number": 11,
+          "episode_number": 43,
+          "key": "s11e43",
+          "name": "Episode 43",
+          "air_date": "2026-11-04",
+          "overview": ""
+        },
+        {
+          "id": 8081078,
+          "season_number": 11,
+          "episode_number": 44,
+          "key": "s11e44",
+          "name": "Episode 44",
+          "air_date": "2026-11-05",
+          "overview": ""
+        },
+        {
+          "id": 8081079,
+          "season_number": 11,
+          "episode_number": 45,
+          "key": "s11e45",
+          "name": "Episode 45",
+          "air_date": "2026-11-06",
+          "overview": ""
+        },
+        {
+          "id": 8114211,
+          "season_number": 11,
+          "episode_number": 46,
+          "key": "s11e46",
+          "name": "Episode 46",
+          "air_date": "2026-11-10",
+          "overview": ""
+        },
+        {
+          "id": 8114212,
+          "season_number": 11,
+          "episode_number": 47,
+          "key": "s11e47",
+          "name": "Episode 47",
+          "air_date": "2026-11-11",
+          "overview": ""
+        },
+        {
+          "id": 8114213,
+          "season_number": 11,
+          "episode_number": 48,
+          "key": "s11e48",
+          "name": "Episode 48",
+          "air_date": "2026-11-12",
+          "overview": ""
+        },
+        {
+          "id": 8114214,
+          "season_number": 11,
+          "episode_number": 49,
+          "key": "s11e49",
+          "name": "Episode 49",
+          "air_date": "2026-11-13",
+          "overview": ""
+        },
+        {
+          "id": 8130981,
+          "season_number": 11,
+          "episode_number": 50,
+          "key": "s11e50",
+          "name": "Episode 50",
+          "air_date": "2026-11-16",
+          "overview": ""
+        },
+        {
+          "id": 8130982,
+          "season_number": 11,
+          "episode_number": 51,
+          "key": "s11e51",
+          "name": "Episode 51",
+          "air_date": "2026-11-17",
+          "overview": ""
+        },
+        {
+          "id": 8130983,
+          "season_number": 11,
+          "episode_number": 52,
+          "key": "s11e52",
+          "name": "Episode 52",
+          "air_date": "2026-11-18",
+          "overview": ""
+        },
+        {
+          "id": 8130984,
+          "season_number": 11,
+          "episode_number": 53,
+          "key": "s11e53",
+          "name": "Episode 53",
+          "air_date": "2026-11-19",
+          "overview": ""
+        },
+        {
+          "id": 8130985,
+          "season_number": 11,
+          "episode_number": 54,
+          "key": "s11e54",
+          "name": "Episode 54",
+          "air_date": "2026-11-20",
+          "overview": ""
+        },
+        {
+          "id": 8155885,
+          "season_number": 11,
+          "episode_number": 55,
+          "key": "s11e55",
+          "name": "Episode 55",
+          "air_date": "2026-11-23",
+          "overview": ""
+        },
+        {
+          "id": 8155886,
+          "season_number": 11,
+          "episode_number": 56,
+          "key": "s11e56",
+          "name": "Episode 56",
+          "air_date": "2026-11-24",
+          "overview": ""
+        },
+        {
+          "id": 8179626,
+          "season_number": 11,
+          "episode_number": 57,
+          "key": "s11e57",
+          "name": "Episode 57",
+          "air_date": "2026-11-25",
+          "overview": ""
+        },
+        {
+          "id": 8179627,
+          "season_number": 11,
+          "episode_number": 58,
+          "key": "s11e58",
+          "name": "Episode 58",
+          "air_date": "2026-11-26",
+          "overview": ""
+        },
+        {
+          "id": 8179630,
+          "season_number": 11,
+          "episode_number": 59,
+          "key": "s11e59",
+          "name": "Episode 59",
+          "air_date": "2026-11-27",
+          "overview": ""
+        },
+        {
+          "id": 8179631,
+          "season_number": 11,
+          "episode_number": 60,
+          "key": "s11e60",
+          "name": "Episode 60",
+          "air_date": "2026-11-30",
+          "overview": ""
+        },
+        {
+          "id": 8192060,
+          "season_number": 11,
+          "episode_number": 61,
+          "key": "s11e61",
+          "name": "Episode 61",
+          "air_date": "2026-12-01",
+          "overview": ""
+        },
+        {
+          "id": 8192061,
+          "season_number": 11,
+          "episode_number": 62,
+          "key": "s11e62",
+          "name": "Episode 62",
+          "air_date": "2026-12-02",
+          "overview": ""
+        },
+        {
+          "id": 8192063,
+          "season_number": 11,
+          "episode_number": 63,
+          "key": "s11e63",
+          "name": "Episode 63",
+          "air_date": "2026-12-03",
+          "overview": ""
+        },
+        {
+          "id": 8192064,
+          "season_number": 11,
+          "episode_number": 64,
+          "key": "s11e64",
+          "name": "Episode 64",
+          "air_date": "2026-12-04",
+          "overview": ""
+        },
+        {
+          "id": 8219271,
+          "season_number": 11,
+          "episode_number": 65,
+          "key": "s11e65",
+          "name": "Episode 65",
+          "air_date": "2026-12-07",
+          "overview": ""
+        },
+        {
+          "id": 8219272,
+          "season_number": 11,
+          "episode_number": 66,
+          "key": "s11e66",
+          "name": "Episode 66",
+          "air_date": "2026-12-08",
+          "overview": ""
+        },
+        {
+          "id": 8219273,
+          "season_number": 11,
+          "episode_number": 67,
+          "key": "s11e67",
+          "name": "Episode 67",
+          "air_date": "2026-12-09",
+          "overview": ""
+        },
+        {
+          "id": 8219274,
+          "season_number": 11,
+          "episode_number": 68,
+          "key": "s11e68",
+          "name": "Episode 68",
+          "air_date": "2026-12-10",
           "overview": ""
         }
       ]
@@ -6677,13 +6858,218 @@
       ]
     },
     {
+      "id": 256711,
+      "name": "The Rainmaker",
+      "original_name": "The Rainmaker",
+      "first_air_date": "2025-08-15",
+      "status": "Returning Series",
+      "overview": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
+      "poster_path": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+      "backdrop_path": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
+      "original_language": "en",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "networks": [
+        "USA Network"
+      ],
+      "popularity": 29.98,
+      "vote_average": 7.8,
+      "last_air_date": "2026-12-04",
+      "next_air_date": "2026-12-11",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 5411642,
+          "season_number": 1,
+          "episode_number": 1,
+          "key": "s01e01",
+          "name": "Episode 1",
+          "air_date": "2025-08-15",
+          "overview": "Fresh out of law school, Rudy Baylor confronts Leo F. Drummond in a medical malpractice case."
+        },
+        {
+          "id": 6454009,
+          "season_number": 1,
+          "episode_number": 2,
+          "key": "s01e02",
+          "name": "Episode 2",
+          "air_date": "2025-08-22",
+          "overview": "Rudy and Deck have a tense encounter with a witness and make a crucial discovery about their client."
+        },
+        {
+          "id": 6437346,
+          "season_number": 1,
+          "episode_number": 3,
+          "key": "s01e03",
+          "name": "Episode 3",
+          "air_date": "2025-08-29",
+          "overview": "As Rudy and Deck search for a missing nurse, their investigation suggests a dark conspiracy at play."
+        },
+        {
+          "id": 6458451,
+          "season_number": 1,
+          "episode_number": 4,
+          "key": "s01e04",
+          "name": "Episode 4",
+          "air_date": "2025-09-05",
+          "overview": "When Sarah reveals a detail about the case, Rudy must choose between his client and his girlfriend."
+        },
+        {
+          "id": 6458452,
+          "season_number": 1,
+          "episode_number": 5,
+          "key": "s01e05",
+          "name": "Episode 5",
+          "air_date": "2025-09-12",
+          "overview": "Worried about Melvin's threat, Rudy defies Bruiser and risks his job and future as Dot's attorney."
+        },
+        {
+          "id": 6493443,
+          "season_number": 1,
+          "episode_number": 6,
+          "key": "s01e06",
+          "name": "Episode 6",
+          "air_date": "2025-09-19",
+          "overview": "Rudy continues to defend his client. Sarah faces new temptations in London with Leo and Brad."
+        },
+        {
+          "id": 6493444,
+          "season_number": 1,
+          "episode_number": 7,
+          "key": "s01e07",
+          "name": "Episode 7",
+          "air_date": "2025-09-26",
+          "overview": "When Rudy gets arrested for murder, Bruiser agrees to represent him."
+        },
+        {
+          "id": 6493445,
+          "season_number": 1,
+          "episode_number": 8,
+          "key": "s01e08",
+          "name": "Episode 8",
+          "air_date": "2025-10-03",
+          "overview": "Rudy and Deck tail Melvin Pritcher, igniting a thrilling chain of events."
+        },
+        {
+          "id": 6493446,
+          "season_number": 1,
+          "episode_number": 9,
+          "key": "s01e09",
+          "name": "Episode 9",
+          "air_date": "2025-10-10",
+          "overview": "Rudy must decide whether to make an argument he can win or to expose the truth."
+        },
+        {
+          "id": 6493447,
+          "season_number": 1,
+          "episode_number": 10,
+          "key": "s01e10",
+          "name": "Episode 10",
+          "air_date": "2025-10-17",
+          "overview": "Up against Sarah, Rudy wonders if she's still the woman he once knew and loved."
+        },
+        {
+          "id": 7514812,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "Dear Uncle Rudy",
+          "air_date": "2026-10-16",
+          "overview": "Rudy faces newfound attention as Deck fixates on a letter sent from juvenile detention."
+        },
+        {
+          "id": 7514811,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "Cards Up",
+          "air_date": "2026-10-23",
+          "overview": "Rudy takes Victor's case to court while Bruiser and Sarah face troubles of their own."
+        },
+        {
+          "id": 7514814,
+          "season_number": 2,
+          "episode_number": 3,
+          "key": "s02e03",
+          "name": "Chokepoint",
+          "air_date": "2026-10-30",
+          "overview": "Rudy and Deck search for evidence in their high-stakes case as Sarah meets an old colleague."
+        },
+        {
+          "id": 7514813,
+          "season_number": 2,
+          "episode_number": 4,
+          "key": "s02e04",
+          "name": "Numerosity",
+          "air_date": "2026-11-06",
+          "overview": "A class action takes shape as Amanda tests Sarah's loyalty and Bruiser helps Tom's star pitcher."
+        },
+        {
+          "id": 7592119,
+          "season_number": 2,
+          "episode_number": 5,
+          "key": "s02e05",
+          "name": "The Coral Sea",
+          "air_date": "2026-11-13",
+          "overview": "A charter boat, two men who don't fish, and a witness who won't testify—Victor lands in trouble at Medford, forcing Rudy to certify the class. Meanwhile, someone breaks into Bruiser's house."
+        },
+        {
+          "id": 7592118,
+          "season_number": 2,
+          "episode_number": 6,
+          "key": "s02e06",
+          "name": "Morvatrivlet",
+          "air_date": "2026-11-20",
+          "overview": "Rudy and Deck chase a crucial link in their lawsuit but are distracted by Bruiser's disappearance."
+        },
+        {
+          "id": 7956214,
+          "season_number": 2,
+          "episode_number": 7,
+          "key": "s02e07",
+          "name": "The High Court",
+          "air_date": "2026-11-27",
+          "overview": "Victor faces new trouble at Medford, pressuring Rudy to get the class certified."
+        },
+        {
+          "id": 8188251,
+          "season_number": 2,
+          "episode_number": 8,
+          "key": "s02e08",
+          "name": "What You Know",
+          "air_date": "2026-12-04",
+          "overview": "Danger follows Sarah and Megan who approach unlikely allies. Mounting debts put pressure on Tom."
+        },
+        {
+          "id": 8188252,
+          "season_number": 2,
+          "episode_number": 9,
+          "key": "s02e09",
+          "name": "What You Have",
+          "air_date": "2026-12-11",
+          "overview": "The trial begins as Rudy, Deck and Bruiser race to find evidence before an explosive stand-off."
+        },
+        {
+          "id": 8188899,
+          "season_number": 2,
+          "episode_number": 10,
+          "key": "s02e10",
+          "name": "Who You Are",
+          "air_date": "2026-12-18",
+          "overview": "Without their most important piece of evidence, time is running out for Rudy, Bruiser, and Deck. While Victor fears for his future, Sarah is pressured to make a deal that jeopardizes Rudy's case. Ultimately, Rudy has to go all in "
+        }
+      ]
+    },
+    {
       "id": 340516,
       "name": "The December Breeze",
       "original_name": "En diciembre llegaban las brisas",
       "first_air_date": "2026-12-04",
       "status": "Returning Series",
       "overview": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
-      "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "poster_path": "/zQja6C0VzMnzJdjgKCVBMe0PAuK.jpg",
       "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
       "original_language": "es",
       "genres": [
@@ -9109,653 +9495,6 @@
       ]
     },
     {
-      "id": 55546,
-      "name": "De Slimste Mens ter Wereld",
-      "original_name": "De Slimste Mens ter Wereld",
-      "first_air_date": "2003-09-01",
-      "status": "Returning Series",
-      "overview": "Do we still sing the praises of folly like Erasmus, or is it trendy again to be smart? And if so, who is the smartest? Who can talk about the medals won at the Olympic Games in London, but at the same time knows who Captain Haddock is? Who knows whether Lacan was a hair growth product or a psychoanalyst and can also program their own digital television? Who has déjà vu when leafing through the Encyclopedia Britannica and when reading the interviews with the new Miss Waregem Koerse?  Who, oh who, is the smartest person in Flanders, Belgium, Europe, and by extension, the world? That is determined by a fierce battle between three fellow human beings. Every day, someone is eliminated, someone who may not be the smartest, but who is perhaps cher",
-      "poster_path": "/7UdVk8oKB3TbBDGRlB0dSzVyf8F.jpg",
-      "backdrop_path": "/ekn5C01gRQYwPC69LU7XlXk1EXA.jpg",
-      "original_language": "nl",
-      "genres": [
-        "Family",
-        "Comedy"
-      ],
-      "networks": [
-        "VRT 1",
-        "Play"
-      ],
-      "popularity": 64.03,
-      "vote_average": 7.7,
-      "last_air_date": "2026-12-03",
-      "next_air_date": "2026-12-07",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 6544586,
-          "season_number": 23,
-          "episode_number": 31,
-          "key": "s23e31",
-          "name": "Episode 31",
-          "air_date": "2025-12-03",
-          "overview": "Tonight, the 28-year-old Antwerp rapper Miss Angel, who in real life goes by the name Angela Agyei, makes her entrance. Alex Agnew and Bockie De Repper are at the jury's desk."
-        },
-        {
-          "id": 6544587,
-          "season_number": 23,
-          "episode_number": 32,
-          "key": "s23e32",
-          "name": "Episode 32",
-          "air_date": "2025-12-04",
-          "overview": "Roel Steeno is the final candidate of the week. This 51-year-old actor and comedian has been the regular audience-warmer of 'De Slimste Mens' for years. Now he's taking his own shot. The jury consists of Bart Cannaerts and Jennife"
-        },
-        {
-          "id": 6544588,
-          "season_number": 23,
-          "episode_number": 33,
-          "key": "s23e33",
-          "name": "Finale week",
-          "air_date": "2025-12-08",
-          "overview": "The final weeks are starting. The eight best candidates of this season return to the game and compete for the final victory. Tonight, comedian Michael Van Peel (4 episodes - 1 win) and 'frituur' owner Dorien Nuyts (5 episodes - 1 "
-        },
-        {
-          "id": 6544589,
-          "season_number": 23,
-          "episode_number": 34,
-          "key": "s23e34",
-          "name": "Finale week",
-          "air_date": "2025-12-09",
-          "overview": "Tonight, sports journalist Ruben Van Gucht returns to the game. He survived five episodes and won one. The jury consists of James Cooke and Guga Baúl."
-        },
-        {
-          "id": 6544590,
-          "season_number": 23,
-          "episode_number": 35,
-          "key": "s23e35",
-          "name": "Finale week",
-          "air_date": "2025-12-10",
-          "overview": "Comedian and VTM presenter Jens Dendoncker is making his return to the studio. He lasted five episodes and won two of them. The serving jury members are Philippe Geubels and Francis van Broekhuizen."
-        },
-        {
-          "id": 6544591,
-          "season_number": 23,
-          "episode_number": 36,
-          "key": "s23e36",
-          "name": "Finale week",
-          "air_date": "2025-12-11",
-          "overview": "In the concluding episode of the first final week, Erik once again welcomes 27-year-old MNM radio presenter Imane Boudadi (5 episodes, 2 wins). Bart Cannaerts and Daan Alferink make up the jury."
-        },
-        {
-          "id": 6544592,
-          "season_number": 23,
-          "episode_number": 37,
-          "key": "s23e37",
-          "name": "Finale week",
-          "air_date": "2025-12-15",
-          "overview": "Contestant: Gover Meit. On the jury: Jeroom and Jade Mintjens."
-        },
-        {
-          "id": 6544593,
-          "season_number": 23,
-          "episode_number": 38,
-          "key": "s23e38",
-          "name": "Finale week",
-          "air_date": "2025-12-16",
-          "overview": "Contestant: Jan Jaap van der Wal. On the jury: Anastasya Chernook and Lieven Scheire."
-        },
-        {
-          "id": 6544594,
-          "season_number": 23,
-          "episode_number": 39,
-          "key": "s23e39",
-          "name": "Finale week",
-          "air_date": "2025-12-17",
-          "overview": "Contestant: Nona Van Braeckel. On the jury: Philippe Geubels and Alex Agnew."
-        },
-        {
-          "id": 6544595,
-          "season_number": 23,
-          "episode_number": 40,
-          "key": "s23e40",
-          "name": "De finale dag",
-          "air_date": "2025-12-18",
-          "overview": "Contestant: Felix Heremans. In the jury: Bart Cannaerts and Soundos El Ahmadi."
-        },
-        {
-          "id": 7866581,
-          "season_number": 24,
-          "episode_number": 1,
-          "key": "s24e01",
-          "name": "Episode 1",
-          "air_date": "2026-10-05",
-          "overview": ""
-        },
-        {
-          "id": 7866582,
-          "season_number": 24,
-          "episode_number": 2,
-          "key": "s24e02",
-          "name": "Episode 2",
-          "air_date": "2026-10-06",
-          "overview": ""
-        },
-        {
-          "id": 7866584,
-          "season_number": 24,
-          "episode_number": 3,
-          "key": "s24e03",
-          "name": "Episode 3",
-          "air_date": "2026-10-07",
-          "overview": ""
-        },
-        {
-          "id": 7866585,
-          "season_number": 24,
-          "episode_number": 4,
-          "key": "s24e04",
-          "name": "Episode 4",
-          "air_date": "2026-10-08",
-          "overview": ""
-        },
-        {
-          "id": 7866586,
-          "season_number": 24,
-          "episode_number": 5,
-          "key": "s24e05",
-          "name": "Episode 5",
-          "air_date": "2026-10-12",
-          "overview": ""
-        },
-        {
-          "id": 7866587,
-          "season_number": 24,
-          "episode_number": 6,
-          "key": "s24e06",
-          "name": "Episode 6",
-          "air_date": "2026-10-13",
-          "overview": ""
-        },
-        {
-          "id": 7866588,
-          "season_number": 24,
-          "episode_number": 7,
-          "key": "s24e07",
-          "name": "Episode 7",
-          "air_date": "2026-10-14",
-          "overview": ""
-        },
-        {
-          "id": 7866589,
-          "season_number": 24,
-          "episode_number": 8,
-          "key": "s24e08",
-          "name": "Episode 8",
-          "air_date": "2026-10-15",
-          "overview": ""
-        },
-        {
-          "id": 7866590,
-          "season_number": 24,
-          "episode_number": 9,
-          "key": "s24e09",
-          "name": "Episode 9",
-          "air_date": "2026-10-19",
-          "overview": ""
-        },
-        {
-          "id": 7866591,
-          "season_number": 24,
-          "episode_number": 10,
-          "key": "s24e10",
-          "name": "Episode 10",
-          "air_date": "2026-10-20",
-          "overview": ""
-        },
-        {
-          "id": 7866592,
-          "season_number": 24,
-          "episode_number": 11,
-          "key": "s24e11",
-          "name": "Episode 11",
-          "air_date": "2026-10-21",
-          "overview": ""
-        },
-        {
-          "id": 7866593,
-          "season_number": 24,
-          "episode_number": 12,
-          "key": "s24e12",
-          "name": "Episode 12",
-          "air_date": "2026-10-22",
-          "overview": ""
-        },
-        {
-          "id": 7866594,
-          "season_number": 24,
-          "episode_number": 13,
-          "key": "s24e13",
-          "name": "Episode 13",
-          "air_date": "2026-10-26",
-          "overview": ""
-        },
-        {
-          "id": 7866595,
-          "season_number": 24,
-          "episode_number": 14,
-          "key": "s24e14",
-          "name": "Episode 14",
-          "air_date": "2026-10-27",
-          "overview": ""
-        },
-        {
-          "id": 7866596,
-          "season_number": 24,
-          "episode_number": 15,
-          "key": "s24e15",
-          "name": "Episode 15",
-          "air_date": "2026-10-28",
-          "overview": ""
-        },
-        {
-          "id": 7866597,
-          "season_number": 24,
-          "episode_number": 16,
-          "key": "s24e16",
-          "name": "Episode 16",
-          "air_date": "2026-10-29",
-          "overview": ""
-        },
-        {
-          "id": 7866598,
-          "season_number": 24,
-          "episode_number": 17,
-          "key": "s24e17",
-          "name": "Episode 17",
-          "air_date": "2026-11-02",
-          "overview": ""
-        },
-        {
-          "id": 7866599,
-          "season_number": 24,
-          "episode_number": 18,
-          "key": "s24e18",
-          "name": "Episode 18",
-          "air_date": "2026-11-03",
-          "overview": ""
-        },
-        {
-          "id": 7866600,
-          "season_number": 24,
-          "episode_number": 19,
-          "key": "s24e19",
-          "name": "Episode 19",
-          "air_date": "2026-11-04",
-          "overview": ""
-        },
-        {
-          "id": 7866601,
-          "season_number": 24,
-          "episode_number": 20,
-          "key": "s24e20",
-          "name": "Episode 20",
-          "air_date": "2026-11-05",
-          "overview": ""
-        },
-        {
-          "id": 7866602,
-          "season_number": 24,
-          "episode_number": 21,
-          "key": "s24e21",
-          "name": "Episode 21",
-          "air_date": "2026-11-09",
-          "overview": ""
-        },
-        {
-          "id": 7866603,
-          "season_number": 24,
-          "episode_number": 22,
-          "key": "s24e22",
-          "name": "Episode 22",
-          "air_date": "2026-11-10",
-          "overview": ""
-        },
-        {
-          "id": 7866604,
-          "season_number": 24,
-          "episode_number": 23,
-          "key": "s24e23",
-          "name": "Episode 23",
-          "air_date": "2026-11-11",
-          "overview": ""
-        },
-        {
-          "id": 7866605,
-          "season_number": 24,
-          "episode_number": 24,
-          "key": "s24e24",
-          "name": "Episode 24",
-          "air_date": "2026-11-12",
-          "overview": ""
-        },
-        {
-          "id": 7866606,
-          "season_number": 24,
-          "episode_number": 25,
-          "key": "s24e25",
-          "name": "Episode 25",
-          "air_date": "2026-11-16",
-          "overview": ""
-        },
-        {
-          "id": 7866607,
-          "season_number": 24,
-          "episode_number": 26,
-          "key": "s24e26",
-          "name": "Episode 26",
-          "air_date": "2026-11-17",
-          "overview": ""
-        },
-        {
-          "id": 7866608,
-          "season_number": 24,
-          "episode_number": 27,
-          "key": "s24e27",
-          "name": "Episode 27",
-          "air_date": "2026-11-18",
-          "overview": ""
-        },
-        {
-          "id": 7866609,
-          "season_number": 24,
-          "episode_number": 28,
-          "key": "s24e28",
-          "name": "Episode 28",
-          "air_date": "2026-11-19",
-          "overview": ""
-        },
-        {
-          "id": 7866610,
-          "season_number": 24,
-          "episode_number": 29,
-          "key": "s24e29",
-          "name": "Episode 29",
-          "air_date": "2026-11-23",
-          "overview": ""
-        },
-        {
-          "id": 7866611,
-          "season_number": 24,
-          "episode_number": 30,
-          "key": "s24e30",
-          "name": "Episode 30",
-          "air_date": "2026-11-24",
-          "overview": ""
-        },
-        {
-          "id": 7866612,
-          "season_number": 24,
-          "episode_number": 31,
-          "key": "s24e31",
-          "name": "Episode 31",
-          "air_date": "2026-11-25",
-          "overview": ""
-        },
-        {
-          "id": 7866613,
-          "season_number": 24,
-          "episode_number": 32,
-          "key": "s24e32",
-          "name": "Episode 32",
-          "air_date": "2026-11-26",
-          "overview": ""
-        },
-        {
-          "id": 7866614,
-          "season_number": 24,
-          "episode_number": 33,
-          "key": "s24e33",
-          "name": "Episode 33",
-          "air_date": "2026-11-30",
-          "overview": ""
-        },
-        {
-          "id": 7866615,
-          "season_number": 24,
-          "episode_number": 34,
-          "key": "s24e34",
-          "name": "Episode 34",
-          "air_date": "2026-12-01",
-          "overview": ""
-        },
-        {
-          "id": 7866616,
-          "season_number": 24,
-          "episode_number": 35,
-          "key": "s24e35",
-          "name": "Episode 35",
-          "air_date": "2026-12-02",
-          "overview": ""
-        },
-        {
-          "id": 7866617,
-          "season_number": 24,
-          "episode_number": 36,
-          "key": "s24e36",
-          "name": "Episode 36",
-          "air_date": "2026-12-03",
-          "overview": ""
-        },
-        {
-          "id": 7866618,
-          "season_number": 24,
-          "episode_number": 37,
-          "key": "s24e37",
-          "name": "Episode 37",
-          "air_date": "2026-12-07",
-          "overview": ""
-        },
-        {
-          "id": 7866619,
-          "season_number": 24,
-          "episode_number": 38,
-          "key": "s24e38",
-          "name": "Episode 38",
-          "air_date": "2026-12-08",
-          "overview": ""
-        },
-        {
-          "id": 7866620,
-          "season_number": 24,
-          "episode_number": 39,
-          "key": "s24e39",
-          "name": "Episode 39",
-          "air_date": "2026-12-09",
-          "overview": ""
-        },
-        {
-          "id": 7866621,
-          "season_number": 24,
-          "episode_number": 40,
-          "key": "s24e40",
-          "name": "Episode 40",
-          "air_date": "2026-12-10",
-          "overview": ""
-        },
-        {
-          "id": 8216725,
-          "season_number": 24,
-          "episode_number": 41,
-          "key": "s24e41",
-          "name": "Episode 41",
-          "air_date": "2026-12-14",
-          "overview": ""
-        },
-        {
-          "id": 8216726,
-          "season_number": 24,
-          "episode_number": 42,
-          "key": "s24e42",
-          "name": "Episode 42",
-          "air_date": "2026-12-15",
-          "overview": ""
-        },
-        {
-          "id": 8216727,
-          "season_number": 24,
-          "episode_number": 43,
-          "key": "s24e43",
-          "name": "Episode 43",
-          "air_date": "2026-12-16",
-          "overview": ""
-        },
-        {
-          "id": 8216728,
-          "season_number": 24,
-          "episode_number": 44,
-          "key": "s24e44",
-          "name": "Episode 44",
-          "air_date": "2026-12-17",
-          "overview": ""
-        }
-      ]
-    },
-    {
-      "id": 46923,
-      "name": "Shetland",
-      "original_name": "Shetland",
-      "first_air_date": "2013-03-10",
-      "status": "Returning Series",
-      "overview": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing.",
-      "poster_path": "/rKnxmir8m5I3RdSTdZr3jaQaCZi.jpg",
-      "backdrop_path": "/AdlDrgoNCDu3naYjZMwmiklBHnV.jpg",
-      "original_language": "en",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "networks": [
-        "BBC One",
-        "BBC Four"
-      ],
-      "popularity": 60.18,
-      "vote_average": 7.5,
-      "last_air_date": "2026-12-03",
-      "next_air_date": "2026-12-10",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 6623435,
-          "season_number": 10,
-          "episode_number": 1,
-          "key": "s10e01",
-          "name": "Episode 1",
-          "air_date": "2025-11-05",
-          "overview": "Calder and Tosh travel to the remote village of Lunniswick to investigate the brutal murder of an elderly woman. She has been out in the elements for several days."
-        },
-        {
-          "id": 6650823,
-          "season_number": 10,
-          "episode_number": 2,
-          "key": "s10e02",
-          "name": "Episode 2",
-          "air_date": "2025-11-12",
-          "overview": "In the aftermath of the fire, Tosh and Calder struggle to get answers from an unreliable suspect. A historic grudge from Eadie’s time as a social worker comes to light."
-        },
-        {
-          "id": 6669729,
-          "season_number": 10,
-          "episode_number": 3,
-          "key": "s10e03",
-          "name": "Episode 3",
-          "air_date": "2025-11-19",
-          "overview": "Events in Lunniswick turn violent as holidaymakers Chris and Hayley risk it all to clear their debts. A paranoid Stevie wants Amy all to herself."
-        },
-        {
-          "id": 6669730,
-          "season_number": 10,
-          "episode_number": 4,
-          "key": "s10e04",
-          "name": "Episode 4",
-          "air_date": "2025-11-26",
-          "overview": "While Calder pressures Louden for help and Tosh investigates Robert Tulloch, Stevie’s battle to keep her sister turns desperate."
-        },
-        {
-          "id": 6707218,
-          "season_number": 10,
-          "episode_number": 5,
-          "key": "s10e05",
-          "name": "Episode 5",
-          "air_date": "2025-12-03",
-          "overview": "Tosh finally confronts Billy about his relationship with Robert Tulloch. Fuelled by guilt over Louden, Calder goes after the people responsible."
-        },
-        {
-          "id": 6707219,
-          "season_number": 10,
-          "episode_number": 6,
-          "key": "s10e06",
-          "name": "Episode 6",
-          "air_date": "2025-12-10",
-          "overview": "As Calder and Tosh close in on the motive for Eadie’s murder, the pool of suspects narrows."
-        },
-        {
-          "id": 8026424,
-          "season_number": 11,
-          "episode_number": 1,
-          "key": "s11e01",
-          "name": "Episode 1",
-          "air_date": "2026-11-12",
-          "overview": "When human remains are found in a car dredged from the sea, Calder and Tosh must find the troubled owner who fled the Isles nine years ago."
-        },
-        {
-          "id": 8059966,
-          "season_number": 11,
-          "episode_number": 2,
-          "key": "s11e02",
-          "name": "Episode 2",
-          "air_date": "2026-11-19",
-          "overview": "With the identity of the body confirmed, Calder digs into the theft from the surgery. But everything is put on hold when the team realises Tosh is missing."
-        },
-        {
-          "id": 8099104,
-          "season_number": 11,
-          "episode_number": 3,
-          "key": "s11e03",
-          "name": "Episode 3",
-          "air_date": "2026-11-26",
-          "overview": "Graeme’s life is turned upside down. The team digs into Paddy Rose, who blames Linden for his father’s death. Jonah turns against his mother."
-        },
-        {
-          "id": 8124913,
-          "season_number": 11,
-          "episode_number": 4,
-          "key": "s11e04",
-          "name": "Episode 4",
-          "air_date": "2026-12-03",
-          "overview": "Calder must test Paddy’s theory that Linden harmed his patients. Sandy reels from the attack on Donald. Graeme’s world is upended by an accusation from Peter."
-        },
-        {
-          "id": 8172712,
-          "season_number": 11,
-          "episode_number": 5,
-          "key": "s11e05",
-          "name": "Episode 5",
-          "air_date": "2026-12-10",
-          "overview": "Sandy rushes to find Donald, while Calder visits Yell to get the truth from Ronnie. Graeme takes matters into his own hands to protect Emily."
-        },
-        {
-          "id": 8172713,
-          "season_number": 11,
-          "episode_number": 6,
-          "key": "s11e06",
-          "name": "Episode 6",
-          "air_date": "2026-12-17",
-          "overview": "A confession from Emily throws new light on Linden’s last day. A panicking Jonah seeks help from an unlikely source. Calder uncovers the chain of events that led to the murder."
-        }
-      ]
-    },
-    {
       "id": 288672,
       "name": "Pride and Prejudice",
       "original_name": "Pride and Prejudice",
@@ -9772,7 +9511,7 @@
         "Netflix"
       ],
       "popularity": 58.0,
-      "vote_average": 6.1,
+      "vote_average": 5.8,
       "last_air_date": "2026-12-03",
       "next_air_date": "",
       "franchise": "",
@@ -12075,6 +11814,210 @@
       ]
     },
     {
+      "id": 208921,
+      "name": "Rivals",
+      "original_name": "Rivals",
+      "first_air_date": "2024-10-18",
+      "status": "Returning Series",
+      "overview": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+      "poster_path": "/3p9t1KDo5iXAn1zsSPn8sdtakWs.jpg",
+      "backdrop_path": "/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
+      "original_language": "en",
+      "genres": [
+        "Drama"
+      ],
+      "networks": [
+        "Disney+"
+      ],
+      "popularity": 57.74,
+      "vote_average": 7.5,
+      "last_air_date": "2026-12-02",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 3912585,
+          "season_number": 1,
+          "episode_number": 1,
+          "key": "s01e01",
+          "name": "Episode 1",
+          "air_date": "2024-10-18",
+          "overview": "To ensure the success of his TV company, Corinium, Tony Baddingham hires brilliant interviewer Declan O'Hara and ambitious American producer Cameron Cook. As the O'Haras move to the countryside, Declan has a rude awakening on his "
+        },
+        {
+          "id": 3912587,
+          "season_number": 1,
+          "episode_number": 2,
+          "key": "s01e02",
+          "name": "Episode 2",
+          "air_date": "2024-10-18",
+          "overview": "Declan feels the pressure to deliver a new hit show for Tony and his company, Corinium, with producer Cameron on hand to help despite their fractious relationship. Keen to recruit businessman Freddie Jones, Tony agrees to attend a"
+        },
+        {
+          "id": 3912588,
+          "season_number": 1,
+          "episode_number": 3,
+          "key": "s01e03",
+          "name": "Episode 3",
+          "air_date": "2024-10-18",
+          "overview": "It is Christmas time and everyone is celebrating except Declan, who worries about Maud's extravagant party plans for their son's twenty-first birthday on New Year's Eve. Taggie is eager to reunite with an old flame and works to ma"
+        },
+        {
+          "id": 3912589,
+          "season_number": 1,
+          "episode_number": 4,
+          "key": "s01e04",
+          "name": "Episode 4",
+          "air_date": "2024-10-18",
+          "overview": "Keen to punish Rupert, Declan prepares to interview and obliterate him live on television. Meanwhile, Tony invites Freddie to his prestigious pheasant shoot, eager to recruit him to the Corinium board. With a little nudge from Rup"
+        },
+        {
+          "id": 5542576,
+          "season_number": 1,
+          "episode_number": 5,
+          "key": "s01e05",
+          "name": "Episode 5",
+          "air_date": "2024-10-18",
+          "overview": "It is a busy week at Corinium Studios. Preparations are underway for the first beauty pageant and a historic interview with Prime Minister Margaret Thatcher. Declan's ego is growing with each successful show, but he strives for jo"
+        },
+        {
+          "id": 5542577,
+          "season_number": 1,
+          "episode_number": 6,
+          "key": "s01e06",
+          "name": "Episode 6",
+          "air_date": "2024-10-18",
+          "overview": "Cameron attends an awards ceremony in Spain alone, and is surprised to bump into Rupert staying at the same hotel. Out of Rutshire and away from prying eyes, could this be the start of something new, and what could it mean for Ton"
+        },
+        {
+          "id": 5542578,
+          "season_number": 1,
+          "episode_number": 7,
+          "key": "s01e07",
+          "name": "Episode 7",
+          "air_date": "2024-10-18",
+          "overview": "When Tony learns that Rupert, Declan, and Freddie have formed Venturer to challenge his bid for the television franchise, he is furious. Things look up when Corinium is nominated for another prestigious award, and his relationship"
+        },
+        {
+          "id": 5542579,
+          "season_number": 1,
+          "episode_number": 8,
+          "key": "s01e08",
+          "name": "Episode 8",
+          "air_date": "2024-10-18",
+          "overview": "Paranoid, Tony demands loyalty, but can he trust those closest to him? Corinium and Venturer prepare for a gladiatorial public meeting to decide if Rupert, Declan, and Freddie can contend for the franchise against Tony. Both teams"
+        },
+        {
+          "id": 6920032,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "Episode 1",
+          "air_date": "2026-05-15",
+          "overview": "Following the events of the previous season, Rupert shelters Cameron whilst Tony, having survived his injury, seeks justice. A polo match takes place with both Corinium and Venturer filming for broadcast. Despite pressure from Ton"
+        },
+        {
+          "id": 6920033,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "Episode 2",
+          "air_date": "2026-05-15",
+          "overview": "Rupert launches his General Election campaign and struggles to balance public ambition and tensions at home. Sarah's career hangs in the balance when Tony pressures her while Venturer is pressured by Corinium."
+        },
+        {
+          "id": 6920034,
+          "season_number": 2,
+          "episode_number": 3,
+          "key": "s02e03",
+          "name": "Episode 3",
+          "air_date": "2026-05-15",
+          "overview": "A scandalous Corinium exposé sends shockwaves through Rutshire and Westminster and Rupert faces mounting pressure on election day over the future of his political career. Declan and Venturer reel from the fallout. As Venturer’s fu"
+        },
+        {
+          "id": 6920036,
+          "season_number": 2,
+          "episode_number": 4,
+          "key": "s02e04",
+          "name": "Episode 4",
+          "air_date": "2026-05-22",
+          "overview": "Maud returns to Rutshire, igniting fury from Declan as Tony draws her into Corinium. Rupert tries to find a way forward, only for old sins to resurface. Venturer land a lucky break, but as A Midsummer Night’s Dream descends into c"
+        },
+        {
+          "id": 7217463,
+          "season_number": 2,
+          "episode_number": 5,
+          "key": "s02e05",
+          "name": "Episode 5",
+          "air_date": "2026-05-29",
+          "overview": "In Ireland, Declan clashes with Cameron as his marriage unravels. Back home, Rupert turns disgrace into opportunity, securing a prime time slot for Venturer. While Monica withdraws, Tony doubles down on his desire for power and co"
+        },
+        {
+          "id": 7217465,
+          "season_number": 2,
+          "episode_number": 6,
+          "key": "s02e06",
+          "name": "Episode 6",
+          "air_date": "2026-06-05",
+          "overview": "A storm descends on Rutshire as a sordid secret is exposed and the night takes a dark turn."
+        },
+        {
+          "id": 7786092,
+          "season_number": 2,
+          "episode_number": 7,
+          "key": "s02e07",
+          "name": "Episode 7",
+          "air_date": "2026-11-11",
+          "overview": "Tragic news brings family, friends, and rivals together, exposing deep fractures across Rutshire."
+        },
+        {
+          "id": 7786096,
+          "season_number": 2,
+          "episode_number": 8,
+          "key": "s02e08",
+          "name": "Episode 8",
+          "air_date": "2026-11-11",
+          "overview": "Tony tightens his grip on Maud as Declan hunts a mole. Bonfire Night ignites long buried secrets."
+        },
+        {
+          "id": 7786097,
+          "season_number": 2,
+          "episode_number": 9,
+          "key": "s02e09",
+          "name": "Episode 9",
+          "air_date": "2026-11-11",
+          "overview": "Taggie makes a bold plea to Rupert as Declan and Venturer stake everything on the franchise bid."
+        },
+        {
+          "id": 7786099,
+          "season_number": 2,
+          "episode_number": 10,
+          "key": "s02e10",
+          "name": "Episode 10",
+          "air_date": "2026-11-18",
+          "overview": "Secrets are exposed at the Hunt Ball, and Taggie is at a crossroads about her future."
+        },
+        {
+          "id": 7786101,
+          "season_number": 2,
+          "episode_number": 11,
+          "key": "s02e11",
+          "name": "Episode 11",
+          "air_date": "2026-11-25",
+          "overview": "Venturer and Corinium's fates are sealed as Rupert flees and Corinium has a hell of a party."
+        },
+        {
+          "id": 7786102,
+          "season_number": 2,
+          "episode_number": 12,
+          "key": "s02e12",
+          "name": "Episode 12",
+          "air_date": "2026-12-02",
+          "overview": "Declan exposes the cost of corruption and Taggie chooses to be bold as Christmas arrives."
+        }
+      ]
+    },
+    {
       "id": 295778,
       "name": "Scrubs",
       "original_name": "Scrubs",
@@ -12270,180 +12213,63 @@
       ]
     },
     {
-      "id": 258742,
-      "name": "All's Fair",
-      "original_name": "All's Fair",
-      "first_air_date": "2025-11-04",
+      "id": 343798,
+      "name": "World War II: Behind Enemy Lines",
+      "original_name": "World War II: Behind Enemy Lines",
+      "first_air_date": "2026-12-02",
       "status": "Returning Series",
-      "overview": "A team of female divorce attorneys leave a male-dominated firm to open their own powerhouse practice. Fierce, brilliant, and emotionally complicated, they navigate high-stakes breakups, scandalous secrets, and shifting allegiances—both in the courtroom and within their own ranks. In a world where money talks and love is a battleground, these women don't just play the game—they change it.",
-      "poster_path": "/igHpitLtbzBG7EyNZhF9vPYm6PK.jpg",
-      "backdrop_path": "/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
+      "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+      "poster_path": "/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+      "backdrop_path": "/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg",
       "original_language": "en",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Documentary",
+        "War & Politics"
       ],
       "networks": [
-        "Hulu"
+        "Netflix"
       ],
-      "popularity": 28.14,
-      "vote_average": 5.1,
+      "popularity": 14.44,
+      "vote_average": 6.5,
       "last_air_date": "2026-12-02",
       "next_air_date": "",
       "franchise": "",
       "episodes": [
         {
-          "id": 5465539,
+          "id": 8179251,
           "season_number": 1,
           "episode_number": 1,
           "key": "s01e01",
-          "name": "Pilot",
-          "air_date": "2025-11-04",
-          "overview": "The firm's tenth anniversary brings two high-profile cases. Allura's personal life takes a dramatic turn."
+          "name": "D-Day",
+          "air_date": "2026-12-02",
+          "overview": "Scattered and outnumbered after their D-Day jump into Nazi-occupied France, the 101st Airborne's elite paratroopers must regroup and secure Carentan."
         },
         {
-          "id": 6585460,
+          "id": 8179261,
           "season_number": 1,
           "episode_number": 2,
           "key": "s01e02",
-          "name": "When We Were Young",
-          "air_date": "2025-11-04",
-          "overview": "A legendary lawyer comes out of retirement. Liberty weighs a pivotal decision."
+          "name": "Hell's Highway",
+          "air_date": "2026-12-02",
+          "overview": "Operation Market Garden sends the 101st into the Netherlands, where they brave German ambushes along Hell's Highway to rescue isolated British troops."
         },
         {
-          "id": 6585459,
+          "id": 8179277,
           "season_number": 1,
           "episode_number": 3,
           "key": "s01e03",
-          "name": "I Want Revenge",
-          "air_date": "2025-11-04",
-          "overview": "At work, a toxic marriage leaves lasting scars. After hours, Allura tends to her own."
+          "name": "Battle of the Bulge",
+          "air_date": "2026-12-02",
+          "overview": "Rushed to defend Bastogne in the Battle of the Bulge, the Screaming Eagles endure a freezing siege as German forces threaten to split the Allies."
         },
         {
-          "id": 6585467,
+          "id": 8179278,
           "season_number": 1,
           "episode_number": 4,
           "key": "s01e04",
-          "name": "Everybody Dance Now",
-          "air_date": "2025-11-11",
-          "overview": "Emerald embraces her independence, until an unexpected turn forces the team to unite in pursuit of justice."
-        },
-        {
-          "id": 6585466,
-          "season_number": 1,
-          "episode_number": 5,
-          "key": "s01e05",
-          "name": "This Is Me Trying",
-          "air_date": "2025-11-18",
-          "overview": "Carr needs help."
-        },
-        {
-          "id": 6585463,
-          "season_number": 1,
-          "episode_number": 6,
-          "key": "s01e06",
-          "name": "Divorce Is Like a Death",
-          "air_date": "2025-11-25",
-          "overview": "The firm takes on their toughest, and most personal mediation yet."
-        },
-        {
-          "id": 6585465,
-          "season_number": 1,
-          "episode_number": 7,
-          "key": "s01e07",
-          "name": "Letting Go",
-          "air_date": "2025-12-02",
-          "overview": "Dina struggles to say goodbye. Carr and Liberty's feud spills beyond the office."
-        },
-        {
-          "id": 6585468,
-          "season_number": 1,
-          "episode_number": 8,
-          "key": "s01e08",
-          "name": "Oh, Jesus!",
-          "air_date": "2025-12-09",
-          "overview": "The firm considers a new addition. Carr takes a partner of her own."
-        },
-        {
-          "id": 6613729,
-          "season_number": 1,
-          "episode_number": 9,
-          "key": "s01e09",
-          "name": "Interior Law Offices",
-          "air_date": "2025-12-09",
-          "overview": "Carr makes a to-do list. Liberty discovers marriage can be messier than divorce."
-        },
-        {
-          "id": 7922060,
-          "season_number": 2,
-          "episode_number": 1,
-          "key": "s02e01",
-          "name": "The Scorpio Ball",
-          "air_date": "2026-11-04",
-          "overview": "Allura's extravagant Scorpio Ball promises a night of glamour, but an uninvited enemy threatens to bring out everyone's stingers. Meanwhile, a high-stakes divorce case puts Emerald and Liberty to the test."
-        },
-        {
-          "id": 7922061,
-          "season_number": 2,
-          "episode_number": 2,
-          "key": "s02e02",
-          "name": "Going Down",
-          "air_date": "2026-11-04",
-          "overview": "A trip to scatter Dina's husband's ashes takes a harrowing turn when the women encounter trouble at 30,000 feet. Meanwhile, Allura's new bodyguard proves to be more than just a pretty face."
-        },
-        {
-          "id": 7922062,
-          "season_number": 2,
-          "episode_number": 3,
-          "key": "s02e03",
-          "name": "Thanksgiving (1)",
-          "air_date": "2026-11-04",
-          "overview": "A Thanksgiving divorce dispute forces the ladies to trade their holiday plans for a feast at the firm. But as old wounds reopen and new secrets nearly spill, the holiday comes to a violent halt."
-        },
-        {
-          "id": 7922064,
-          "season_number": 2,
-          "episode_number": 4,
-          "key": "s02e04",
-          "name": "Thanksgiving (2)",
-          "air_date": "2026-11-11",
-          "overview": "As the women grapple with the aftermath of the Thanksgiving from Hell, a shocking secret threatens to change everything."
-        },
-        {
-          "id": 8060840,
-          "season_number": 2,
-          "episode_number": 5,
-          "key": "s02e05",
-          "name": "Liberty Unleashed",
-          "air_date": "2026-11-18",
-          "overview": "Liberty's newfound confidence sends shockwaves through the firm. Meanwhile, the ladies discover that hiring an HR director may have been their biggest mistake yet."
-        },
-        {
-          "id": 8060844,
-          "season_number": 2,
-          "episode_number": 6,
-          "key": "s02e06",
-          "name": "Queens",
-          "air_date": "2026-11-25",
-          "overview": "Overwhelmed by her bosses, newly hired HR director, Reese begins to see the women of Grant, Ronson & Greene as a real drag."
-        },
-        {
-          "id": 8060848,
-          "season_number": 2,
-          "episode_number": 7,
-          "key": "s02e07",
-          "name": "Frenemies",
-          "air_date": "2026-11-25",
-          "overview": "As tensions reach a breaking point, a controversial hiring decision threatens to tear the firm apart. Meanwhile, Dina gets a second chance, and an unlikely suitor catches Emerald's eye."
-        },
-        {
-          "id": 8060851,
-          "season_number": 2,
-          "episode_number": 8,
-          "key": "s02e08",
-          "name": "Carr Crash",
+          "name": "Eagle's Nest",
           "air_date": "2026-12-02",
-          "overview": "The women find themselves confronting a painful truth: some relationships may be beyond saving."
+          "overview": "As the war nears its end, the 101st pushes toward Hitler's Eagle's Nest stronghold while Allied forces confront grim evidence of Nazi atrocities."
         }
       ]
     },
@@ -13701,7 +13527,7 @@
         "Netflix"
       ],
       "popularity": 95.39,
-      "vote_average": 5.7,
+      "vote_average": 5.8,
       "last_air_date": "2026-12-01",
       "next_air_date": "",
       "franchise": "",
@@ -15605,6 +15431,347 @@
       ]
     },
     {
+      "id": 65334,
+      "name": "Miraculous: Tales of Ladybug & Cat Noir",
+      "original_name": "Miraculous, les aventures de Ladybug et Chat Noir",
+      "first_air_date": "2015-10-19",
+      "status": "Returning Series",
+      "overview": "Marinette and Adrien, two Parisian teenagers, are entrusted with powerful jewels in order to transform into superheroes Ladybug and Cat Noir. But neither hero knows the other's true identity — or that they're classmates!",
+      "poster_path": "/acrtAy8gmxcsEvrDP09MpMSCeDZ.jpg",
+      "backdrop_path": "/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
+      "original_language": "fr",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Kids"
+      ],
+      "networks": [
+        "TF1"
+      ],
+      "popularity": 116.42,
+      "vote_average": 8.1,
+      "last_air_date": "2026-11-29",
+      "next_air_date": "2026-12-06",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 5759127,
+          "season_number": 6,
+          "episode_number": 1,
+          "key": "s06e01",
+          "name": "The Illustrhater",
+          "air_date": "2025-03-23",
+          "overview": "Ladybug and her team face a villain full of imagination."
+        },
+        {
+          "id": 5759128,
+          "season_number": 6,
+          "episode_number": 2,
+          "key": "s06e02",
+          "name": "Sublimation",
+          "air_date": "2025-03-23",
+          "overview": "Adrien has made a new friend whom Marinette is determined to befriend too. But Marinette has no clue how to become friends with someone who doesn't need to be helped."
+        },
+        {
+          "id": 5759130,
+          "season_number": 6,
+          "episode_number": 3,
+          "key": "s06e03",
+          "name": "Werepapas",
+          "air_date": "2025-03-30",
+          "overview": "When Adrien gets nervous about meeting his grandparents, Marinette gatecrashes the lunch to support him... unaware that a family war is about to break out."
+        },
+        {
+          "id": 5759129,
+          "season_number": 6,
+          "episode_number": 4,
+          "key": "s06e04",
+          "name": "Daddycop",
+          "air_date": "2025-04-06",
+          "overview": "To celebrate her hundredth kiss with Adrien, Marinette has planned a romantic evening - forgetting that she'd already planned a movie night with her girl friends at the same time!"
+        },
+        {
+          "id": 5759136,
+          "season_number": 6,
+          "episode_number": 5,
+          "key": "s06e05",
+          "name": "Revelator",
+          "air_date": "2025-04-13",
+          "overview": "Marinette and Adrien are now the most famous couple in Paris. As such, they catch the attention of an unscrupulous influencer who will do anything to generate buzz..."
+        },
+        {
+          "id": 5759126,
+          "season_number": 6,
+          "episode_number": 6,
+          "key": "s06e06",
+          "name": "Climatiqueen",
+          "air_date": "2025-04-20",
+          "overview": "Ladybug and Cat Noir face a villain determined to steal their thunder. Will the superheroes weather the storm?"
+        },
+        {
+          "id": 5759132,
+          "season_number": 6,
+          "episode_number": 7,
+          "key": "s06e07",
+          "name": "El Toro de Piedra",
+          "air_date": "2025-04-27",
+          "overview": "While Ivan faces a difficult family situation, Marinette finds a letter addressed to Adrien...from his father."
+        },
+        {
+          "id": 5759140,
+          "season_number": 6,
+          "episode_number": 8,
+          "key": "s06e08",
+          "name": "The Ruler",
+          "air_date": "2025-05-04",
+          "overview": "While trying desperately to hide her seasonal cold from Adrien, Marinette tries to help Nathaniel assert himself so he can illustrate the comic Marc wrote for him."
+        },
+        {
+          "id": 5759134,
+          "season_number": 6,
+          "episode_number": 9,
+          "key": "s06e09",
+          "name": "Mister Agreste",
+          "air_date": "2025-09-28",
+          "overview": "Marinette finds it increasingly difficult to keep a secret from Adrien... and the arrival of a supervillain who looks just like her old enemy won't help!"
+        },
+        {
+          "id": 5759131,
+          "season_number": 6,
+          "episode_number": 10,
+          "key": "s06e10",
+          "name": "Sleeping Syren",
+          "air_date": "2025-10-05",
+          "overview": "When Ondine worries that she still hasn’t had a first kiss with Kim and wonders about his true feelings, Marinette decides to help her… in her own way."
+        },
+        {
+          "id": 5759137,
+          "season_number": 6,
+          "episode_number": 11,
+          "key": "s06e11",
+          "name": "Wreckless Driver",
+          "air_date": "2025-10-12",
+          "overview": "Marinette wishes she could come up with a magic solution to help a phobic friend, but not all problems can be fixed with a Miraculous Ladybug!"
+        },
+        {
+          "id": 5759135,
+          "season_number": 6,
+          "episode_number": 12,
+          "key": "s06e12",
+          "name": "The Dark Castle",
+          "air_date": "2025-10-19",
+          "overview": "To allow Alix to celebrate her birthday with her friends and family, Marinette gets the Rabbit Miraculous back and becomes the Keeper of Time for a few hours."
+        },
+        {
+          "id": 5759138,
+          "season_number": 6,
+          "episode_number": 13,
+          "key": "s06e13",
+          "name": "Yaksi Gozen",
+          "air_date": "2025-10-26",
+          "overview": "While Adrien wonders how to be as surprising as Marinette, Kagami and Félix wonder how to avoid unpleasant surprises. But a supervillain will upset the plans of the four teenagers."
+        },
+        {
+          "id": 5759141,
+          "season_number": 6,
+          "episode_number": 14,
+          "key": "s06e14",
+          "name": "Noe",
+          "air_date": "2025-11-02",
+          "overview": "A film is being developed, with a script that discredits Ladybug and Cat Noir. If the people of Paris came to see this web of lies as the truth, this film could change everything."
+        },
+        {
+          "id": 5759139,
+          "season_number": 6,
+          "episode_number": 15,
+          "key": "s06e15",
+          "name": "Grendiaper",
+          "air_date": "2025-11-16",
+          "overview": "While Zoé searches for a way to stop the malicious people she encounters from doing harm, Ladybug and her team find themselves facing a series of strange events in Paris. In addition to confronting a particularly vengeful supervil"
+        },
+        {
+          "id": 5759133,
+          "season_number": 6,
+          "episode_number": 16,
+          "key": "s06e16",
+          "name": "Vampigami",
+          "air_date": "2025-11-23",
+          "overview": "Fearing he'd stop loving her if she didn't go to the movies with him, Marinette forces herself to go with Adrien to a special showing of a horror film. Marinette's worst phobia. chills, anxiety, and terror guaranteed! Boo!"
+        },
+        {
+          "id": 5759142,
+          "season_number": 6,
+          "episode_number": 17,
+          "key": "s06e17",
+          "name": "A Fairy Good Night",
+          "air_date": "2026-03-29",
+          "overview": "Max's mom is leaving for a space mission soon. When Marinette hears the news, she comes up with an idea to help Max cope well with the separation."
+        },
+        {
+          "id": 5759145,
+          "season_number": 6,
+          "episode_number": 18,
+          "key": "s06e18",
+          "name": "Heartfixer",
+          "air_date": "2026-04-05",
+          "overview": "Supervillains threaten Marinette and Adrien's relationship."
+        },
+        {
+          "id": 5759147,
+          "season_number": 6,
+          "episode_number": 19,
+          "key": "s06e19",
+          "name": "Lady Chaos",
+          "air_date": "2026-04-12",
+          "overview": "When Adrien decides to make a documentary about his father, Gabriel Agreste, Marinette does her best to protect her secrets."
+        },
+        {
+          "id": 5759148,
+          "season_number": 6,
+          "episode_number": 20,
+          "key": "s06e20",
+          "name": "Sadnansi",
+          "air_date": "2026-04-19",
+          "overview": "Marinette is convinced Nora and her coworker, Twig, have feelings for each other but are too afraid to confess, risking their chance at love."
+        },
+        {
+          "id": 5759144,
+          "season_number": 6,
+          "episode_number": 21,
+          "key": "s06e21",
+          "name": "Riginarazione",
+          "air_date": "2026-04-26",
+          "overview": "As her grandparents' 75th birthday approaches, Marinette learns news that will turn her life and her family's upside down. What will she discover? Will this unexpected revelation truly change her life forever?"
+        },
+        {
+          "id": 5759146,
+          "season_number": 6,
+          "episode_number": 22,
+          "key": "s06e22",
+          "name": "The Chained Titans",
+          "air_date": "2026-05-03",
+          "overview": "Nino suggests to Alya to replace Carapace and Rena Rouge in order to protect Marinette and Adrien. But the arrival of two supervillains complicates everything: how can Marinette and Adrien be both their friends' replacements and L"
+        },
+        {
+          "id": 5759143,
+          "season_number": 6,
+          "episode_number": 23,
+          "key": "s06e23",
+          "name": "The Dirtifiers",
+          "air_date": "2026-09-27",
+          "overview": "After a sleepover full of surprises, Marinette and her friends worry when Kagami suddenly disappears. As they search for her, two supervillains arrive and interrupt them."
+        },
+        {
+          "id": 5759149,
+          "season_number": 6,
+          "episode_number": 24,
+          "key": "s06e24",
+          "name": "Queen of the Dreadzone",
+          "air_date": "2026-09-27",
+          "overview": "When Marinette learns that Chloe is back in Paris, she fears the worst... Sabrina, on the other hand, is convinced that Chloe has changed and become a good person. Who is right?"
+        },
+        {
+          "id": 5759150,
+          "season_number": 6,
+          "episode_number": 25,
+          "key": "s06e25",
+          "name": "Secret Protocol",
+          "air_date": "2026-10-04",
+          "overview": "Marinette organizes a surprise for Sabine's birthday. But it's her who's going to experience a day full of surprises... not all of them pleasant."
+        },
+        {
+          "id": 5759151,
+          "season_number": 6,
+          "episode_number": 26,
+          "key": "s06e26",
+          "name": "Nemesis",
+          "air_date": "2026-10-11",
+          "overview": "As Marinette feels Alya getting closer and closer to her secrets, Ladybug comes up with a plan to flush out the new Butterfly holder."
+        },
+        {
+          "id": 7946676,
+          "season_number": 7,
+          "episode_number": 1,
+          "key": "s07e01",
+          "name": "Replay Value (The Right Time - Part 1)",
+          "air_date": "2026-11-01",
+          "overview": "Marinette and Adrien each try to find the right moment to confess something important to one another while Marinette sets out to stop their classmate Aglaé from getting akumatized. Behind the scenes, Chrysalis teams up with a memo"
+        },
+        {
+          "id": 7946678,
+          "season_number": 7,
+          "episode_number": 2,
+          "key": "s07e02",
+          "name": "Chrysalis (The Right Time - Part 2)",
+          "air_date": "2026-11-01",
+          "overview": "Ladybug and Cat Noir piece together dangerous new clues about the Butterfly Miraculous holder's deceptive tactics while dealing with the immediate fallout of Replay Value's powers. Meanwhile, Marinette makes a heartbreaking choice"
+        },
+        {
+          "id": 7949577,
+          "season_number": 7,
+          "episode_number": 3,
+          "key": "s07e03",
+          "name": "Dislove",
+          "air_date": "2026-11-08",
+          "overview": "Marinette and Adrien must face one of the worst moments of their lives when a supervillain removes love from the hearts of the people of Paris. Could becoming Ladybug and Cat Noir help Marinette and Adrien find a solution to their"
+        },
+        {
+          "id": 7949578,
+          "season_number": 7,
+          "episode_number": 4,
+          "key": "s07e04",
+          "name": "Manageman",
+          "air_date": "2026-11-15",
+          "overview": "Marinette tries to relieve the heavy emotional burden of her secrets through a risky plan with Alya just as a villain traps Paris in endless, overcomplicated meetings. Meanwhile, Chrysalis takes advantage of the chaos to make a bo"
+        },
+        {
+          "id": 7949579,
+          "season_number": 7,
+          "episode_number": 5,
+          "key": "s07e05",
+          "name": "Marinette Dupain-Cheng",
+          "air_date": "2026-11-22",
+          "overview": "Marinette must adapt to a tough situation; Adrien figures out something worrying; the Miraculers pursue a new lead."
+        },
+        {
+          "id": 7949580,
+          "season_number": 7,
+          "episode_number": 6,
+          "key": "s07e06",
+          "name": "Glaciator Extreme",
+          "air_date": "2026-11-29",
+          "overview": "André, the ice cream man, fears that he has lost his talent; can Ladybug and Cat Noir help him regain confidence?"
+        },
+        {
+          "id": 8040481,
+          "season_number": 7,
+          "episode_number": 7,
+          "key": "s07e07",
+          "name": "Camilo",
+          "air_date": "2026-12-06",
+          "overview": "For Parents' Day in Paris, Marinette makes special jewelry for Tom and Sabine while Nathalie tries to keep Adrien from feeling sad without his parents."
+        },
+        {
+          "id": 8040482,
+          "season_number": 7,
+          "episode_number": 8,
+          "key": "s07e08",
+          "name": "La Piedra del Toro",
+          "air_date": "2026-12-13",
+          "overview": ""
+        },
+        {
+          "id": 8040484,
+          "season_number": 7,
+          "episode_number": 9,
+          "key": "s07e09",
+          "name": "Shush!",
+          "air_date": "2026-12-20",
+          "overview": ""
+        }
+      ]
+    },
+    {
       "id": 85077,
       "name": "The Chosen",
       "original_name": "The Chosen",
@@ -16641,212 +16808,6 @@
           "name": "Episode 10",
           "air_date": "2027-01-17",
           "overview": ""
-        }
-      ]
-    },
-    {
-      "id": 14929,
-      "name": "Heartland",
-      "original_name": "Heartland",
-      "first_air_date": "2007-10-14",
-      "status": "Returning Series",
-      "overview": "Life is hard on the Flemings' ranch in the Alberta foothills where abused or neglected horses find refuge with a kind, hard-working family. Debts abound and the bank is about to foreclose. Can they keep the ranch running?",
-      "poster_path": "/osAYIqIGtnVpqz4FDdGjCezE11z.jpg",
-      "backdrop_path": "/11nGiX6hLdexBD4TVUAAVzSIAQy.jpg",
-      "original_language": "en",
-      "genres": [
-        "Family",
-        "Drama",
-        "Comedy"
-      ],
-      "networks": [
-        "CBC Television"
-      ],
-      "popularity": 63.24,
-      "vote_average": 8.3,
-      "last_air_date": "2026-11-29",
-      "next_air_date": "2026-12-06",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 6548447,
-          "season_number": 19,
-          "episode_number": 1,
-          "key": "s19e01",
-          "name": "Risk Everything",
-          "air_date": "2025-10-05",
-          "overview": "A raging wildfire threatens the ranch forcing the Heartland family to evacuate. But when a pregnant mare is trapped in the fire's path, Amy risks everything to try and save her."
-        },
-        {
-          "id": 6548448,
-          "season_number": 19,
-          "episode_number": 2,
-          "key": "s19e02",
-          "name": "Two Can Keep a Secret",
-          "air_date": "2025-10-12",
-          "overview": "Amy must deal with the fallout when Lyndy’s first 4-H show goes awry. Meanwhile Katie does something unexpected with Dodger."
-        },
-        {
-          "id": 6548449,
-          "season_number": 19,
-          "episode_number": 3,
-          "key": "s19e03",
-          "name": "Ghosts",
-          "air_date": "2025-10-19",
-          "overview": "When Amy returns to Pike River with Nathan to work with Search and Rescue horses, she’s confronted with memories of Ty. While Lou and Gracie track down a wolf, Jack finds his new ranch hand."
-        },
-        {
-          "id": 6548450,
-          "season_number": 19,
-          "episode_number": 4,
-          "key": "s19e04",
-          "name": "Braving the Wilderness",
-          "air_date": "2025-10-26",
-          "overview": "As Amy and Ashley search the forest for the downed plane, Caleb and Nathan fight to survive the wilderness - and each other. Jack and Lisa organize an old-fashioned haying."
-        },
-        {
-          "id": 6548451,
-          "season_number": 19,
-          "episode_number": 5,
-          "key": "s19e05",
-          "name": "Suspicious Minds",
-          "air_date": "2025-11-02",
-          "overview": "Amy's working with an Olympian's horse when Spartan's health suddenly declines. After Amy's high-profile client questions Amy's integrity, rumours threaten her reputation as a horse trainer."
-        },
-        {
-          "id": 6548452,
-          "season_number": 19,
-          "episode_number": 6,
-          "key": "s19e06",
-          "name": "Under the Lights",
-          "air_date": "2025-11-09",
-          "overview": "The whole family heads to the Hudson Rodeo where Amy puts everything on the line to save her reputation. Katie proves herself at her first big Hudson Wilds Flag Team performance."
-        },
-        {
-          "id": 6548453,
-          "season_number": 19,
-          "episode_number": 7,
-          "key": "s19e07",
-          "name": "Fall Down, Get Back Up",
-          "air_date": "2025-11-16",
-          "overview": "When Amy helps an old friend of Nathan's overcome his fear of riding a horse for his wedding day, she's caught wondering what the future holds for her. Meanwhile Dex must prove himself to Jack."
-        },
-        {
-          "id": 6548454,
-          "season_number": 19,
-          "episode_number": 8,
-          "key": "s19e08",
-          "name": "Lost and Found",
-          "air_date": "2025-11-23",
-          "overview": "When Jack's called away to help a friend, Lou takes the lead on a cattle drive, but things don't go as planned. As Lisa reunites with her sister Tammy, Amy's feeling disconnected from Nathan."
-        },
-        {
-          "id": 6548455,
-          "season_number": 19,
-          "episode_number": 9,
-          "key": "s19e09",
-          "name": "Revenge",
-          "air_date": "2025-11-30",
-          "overview": "While Amy secretly works with Gracie's new horse, Lou and Jack are determined to catch the rustlers and Dex confronts his past, and Georgie returns to Heartland."
-        },
-        {
-          "id": 6548456,
-          "season_number": 19,
-          "episode_number": 10,
-          "key": "s19e10",
-          "name": "Forgiveness",
-          "air_date": "2025-12-07",
-          "overview": "Georgie comes to terms with Phoenix's new reality, and the identity of the rustlers is revealed. Amy and the rest of the Heartland family are left with difficult decisions to make about their futures."
-        },
-        {
-          "id": 7459773,
-          "season_number": 20,
-          "episode_number": 1,
-          "key": "s20e01",
-          "name": "Renewal",
-          "air_date": "2026-10-04",
-          "overview": "Amy struggles with the arrival of a new “horse whisperer” in Hudson. Lou fears the worst when Jack contemplates retirement. Katie and River’s friendship is put to the test."
-        },
-        {
-          "id": 7459775,
-          "season_number": 20,
-          "episode_number": 2,
-          "key": "s20e02",
-          "name": "Apples Never Fall",
-          "air_date": "2026-10-11",
-          "overview": "Amy promises to teach Lyndy liberty but gets distracted when Nathan's mom makes a surprise visit. Jack takes Nate Sr. on one last ride with Rowdy. Katie agrees to go on a blind date."
-        },
-        {
-          "id": 7907754,
-          "season_number": 20,
-          "episode_number": 3,
-          "key": "s20e03",
-          "name": "In the Driver's Seat",
-          "air_date": "2026-10-18",
-          "overview": "Amy works with Lisa's sister, Tammy, and her Standardbred racing horse. Jack introduces Dex to the next step in bull riding. Lou has exciting new plans for the Dude Ranch."
-        },
-        {
-          "id": 7907755,
-          "season_number": 20,
-          "episode_number": 4,
-          "key": "s20e04",
-          "name": "The Glass Floor",
-          "air_date": "2026-10-25",
-          "overview": "When a publicity stunt goes wrong, Amy puts her feelings aside to support Winn. Lou challenges Katie's boundaries. As Tammy mends a broken heart, Lisa and Jack discover a troubling secret."
-        },
-        {
-          "id": 8011592,
-          "season_number": 20,
-          "episode_number": 5,
-          "key": "s20e05",
-          "name": "Once Bitten",
-          "air_date": "2026-11-01",
-          "overview": "Amy helps Georgie to forge an unlikely partnership with a former racehorse. Lou signs up for an endurance race. Dex turns to Jack for guidance when he's offered a life-changing opportunity."
-        },
-        {
-          "id": 8011593,
-          "season_number": 20,
-          "episode_number": 6,
-          "key": "s20e06",
-          "name": "The Extra Mile",
-          "air_date": "2026-11-08",
-          "overview": "In the aftermath of the endurance race, Lou and Georgie band together to save Amy's life. Katie and River find themselves caught in a difficult situation. Dex makes a decision about his future."
-        },
-        {
-          "id": 8011595,
-          "season_number": 20,
-          "episode_number": 7,
-          "key": "s20e07",
-          "name": "Steady Grip",
-          "air_date": "2026-11-15",
-          "overview": "While on the road to recovery, Amy navigates a painful reality. When the Hudson rodeo is cancelled, Lou decides Heartland should host their own rodeo. Jack supports Dex's first official bull ride."
-        },
-        {
-          "id": 8011596,
-          "season_number": 20,
-          "episode_number": 8,
-          "key": "s20e08",
-          "name": "A Ride or Die",
-          "air_date": "2026-11-22",
-          "overview": "Amy and Winn embark on a risky journey together. Dex enlists Katie's help to plan the perfect date for River. Meanwhile, Jack uncovers the truth about Georgie's sudden return to Heartland."
-        },
-        {
-          "id": 8135032,
-          "season_number": 20,
-          "episode_number": 9,
-          "key": "s20e09",
-          "name": "Long Play",
-          "air_date": "2026-11-29",
-          "overview": "After Amy agrees to re-train a quarter horse, danger quickly arrives at Heartland's doorstep. Katie starts a new chapter in her relationship with Miles. Jack crosses paths with an abandoned dog."
-        },
-        {
-          "id": 8135033,
-          "season_number": 20,
-          "episode_number": 10,
-          "key": "s20e10",
-          "name": "Defy the Odds",
-          "air_date": "2026-12-06",
-          "overview": "Amy is left reeling after a shocking revelation from Winn. Nathan prepares for a high-stakes competition. Dex takes a major step while Jack, Lou and Katie anticipate life-altering changes to come."
         }
       ]
     },
@@ -17977,120 +17938,6 @@
           "name": "Share the Fantasy",
           "air_date": "2026-11-24",
           "overview": "Olwen's final hours meet Cora's desperate bid for legacy. When ambitions collide, no one escapes unchanged."
-        }
-      ]
-    },
-    {
-      "id": 290826,
-      "name": "DIG",
-      "original_name": "DIG",
-      "first_air_date": "2026-11-23",
-      "status": "Returning Series",
-      "overview": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
-      "poster_path": "/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-      "backdrop_path": "/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-      "original_language": "en",
-      "genres": [
-        "Comedy"
-      ],
-      "networks": [
-        "Peacock"
-      ],
-      "popularity": 25.35,
-      "vote_average": 6.0,
-      "last_air_date": "2026-11-23",
-      "next_air_date": "",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 6214775,
-          "season_number": 1,
-          "episode_number": 1,
-          "key": "s01e01",
-          "name": "Pilot",
-          "air_date": "2026-11-23",
-          "overview": "Day one of a summer archaeological dig in Greece. Neville announces he's retiring and Elise will take over. Dylan returns after five years and learns her ex is newly engaged to Clare. Neville's assistant Patty is in over her head."
-        },
-        {
-          "id": 7666937,
-          "season_number": 1,
-          "episode_number": 2,
-          "key": "s01e02",
-          "name": "Pretty Woman",
-          "air_date": "2026-11-23",
-          "overview": "Elise tries to keep a secret from Neville. Patty and Clare track down missing equipment at a nearby hotel. Dylan finds herself caught between loyalty to Elise and her feelings for Gary."
-        },
-        {
-          "id": 7666939,
-          "season_number": 1,
-          "episode_number": 3,
-          "key": "s01e03",
-          "name": "Dirt Crush",
-          "air_date": "2026-11-23",
-          "overview": "Elise and Neville woo a potential donor. Clare sends Patty to spy on Dylan to see how she feels about Gary. Dylan helps Patty find a dirt crush."
-        },
-        {
-          "id": 7666940,
-          "season_number": 1,
-          "episode_number": 4,
-          "key": "s01e04",
-          "name": "How to Tell If You Are a Demigod",
-          "air_date": "2026-11-23",
-          "overview": "Elise and Patty go on a mission. Elise learns about her life before the dig. Clare and Dylan track down Stavros to try to find out why the dig doesn't have supplies."
-        },
-        {
-          "id": 7666942,
-          "season_number": 1,
-          "episode_number": 5,
-          "key": "s01e05",
-          "name": "Hog's Best Day",
-          "air_date": "2026-11-23",
-          "overview": "With Patty's help, Elise tries to give Neville a great day. Dylan has a surprise encounter with a linguistics professor. Clare tries to prove to Gary that she's whimsical."
-        },
-        {
-          "id": 7666944,
-          "season_number": 1,
-          "episode_number": 6,
-          "key": "s01e06",
-          "name": "Best Person in the World",
-          "air_date": "2026-11-23",
-          "overview": "Neville and Elise head to Athens to face the music. Clare and Dylan go drinking and get to the truth about Clare's mom. Patty and Gary go for gelato."
-        },
-        {
-          "id": 7666946,
-          "season_number": 1,
-          "episode_number": 7,
-          "key": "s01e07",
-          "name": "Toss the Rooms",
-          "air_date": "2026-11-23",
-          "overview": "Elise investigates her first real suspect. Dylan and Patty head out on a spy mission. Clare and Neville search the Ugg dorm rooms for contraband."
-        },
-        {
-          "id": 7666948,
-          "season_number": 1,
-          "episode_number": 8,
-          "key": "s01e08",
-          "name": "To Catch a Branzino",
-          "air_date": "2026-11-23",
-          "overview": "Elise and Dylan crash a garden party looking for their main suspect. Clare bonds with her mom, then gets a job offer. Patty finds an unexpected way to build her confidence. Neville and Gary chat about life."
-        },
-        {
-          "id": 7666950,
-          "season_number": 1,
-          "episode_number": 9,
-          "key": "s01e09",
-          "name": "Only You",
-          "air_date": "2026-11-23",
-          "overview": "On the last night of the dig, Elise, Dylan, Clare and Patty make a breakthrough in the case. Gary returns from a harrowing journey. Elise and Neville reminisce."
-        },
-        {
-          "id": 7666952,
-          "season_number": 1,
-          "episode_number": 10,
-          "key": "s01e10",
-          "name": "Last Day",
-          "air_date": "2026-11-23",
-          "overview": "The women put it all together, but might not be able to get out of this unscathed."
         }
       ]
     },
@@ -21240,6 +21087,176 @@
       ]
     },
     {
+      "id": 194583,
+      "name": "The Walking Dead: Dead City",
+      "original_name": "The Walking Dead: Dead City",
+      "first_air_date": "2023-06-18",
+      "status": "Returning Series",
+      "overview": "Maggie and Negan travel to post-apocalyptic Manhattan - long ago cut off from the mainland. The crumbling city is filled with the dead and denizens who have made it a world full of anarchy, danger, beauty, and terror.",
+      "poster_path": "/wq3vuQzQgbS83zX3malAFWMsSwX.jpg",
+      "backdrop_path": "/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg",
+      "original_language": "en",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "networks": [
+        "AMC"
+      ],
+      "popularity": 24.79,
+      "vote_average": 7.9,
+      "last_air_date": "2026-09-13",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 5505503,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "Power Equals Power",
+          "air_date": "2025-05-04",
+          "overview": "In the war for control of Manhattan, Maggie and Negan find themselves trapped on opposite sides."
+        },
+        {
+          "id": 5505504,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "Another Shitty Lesson",
+          "air_date": "2025-05-11",
+          "overview": "Maggie begins a treacherous journey back to the island. Negan reluctantly joins the fight."
+        },
+        {
+          "id": 6104177,
+          "season_number": 2,
+          "episode_number": 3,
+          "key": "s02e03",
+          "name": "Why Did the Mainlanders Cross the River?",
+          "air_date": "2025-05-18",
+          "overview": "Negan tries something new with The Croat. Maggie travels into a dangerous, surprising place."
+        },
+        {
+          "id": 6104178,
+          "season_number": 2,
+          "episode_number": 4,
+          "key": "s02e04",
+          "name": "Feisty Friendly",
+          "air_date": "2025-05-25",
+          "overview": "Maggie uncovers surprising information. Negan attempts to outmaneuver a slippery foe."
+        },
+        {
+          "id": 6104179,
+          "season_number": 2,
+          "episode_number": 5,
+          "key": "s02e05",
+          "name": "The Bird Always Knows",
+          "air_date": "2025-06-01",
+          "overview": "Negan makes some big moves, while Maggie takes matters into her own hands."
+        },
+        {
+          "id": 6104180,
+          "season_number": 2,
+          "episode_number": 6,
+          "key": "s02e06",
+          "name": "Bridge Partners Are Hard to Come By These Days",
+          "air_date": "2025-06-08",
+          "overview": "Maggie considers making an alliance as the outcome of Negan's actions comes to a head."
+        },
+        {
+          "id": 6104181,
+          "season_number": 2,
+          "episode_number": 7,
+          "key": "s02e07",
+          "name": "Novi Dan, Novi Početak",
+          "air_date": "2025-06-15",
+          "overview": "Negan and Maggie go on harrowing journeys and face unexpected challenges."
+        },
+        {
+          "id": 6104182,
+          "season_number": 2,
+          "episode_number": 8,
+          "key": "s02e08",
+          "name": "If History Were a Conflagration",
+          "air_date": "2025-06-22",
+          "overview": "Maggie makes a painful choice, while Negan puts on a show."
+        },
+        {
+          "id": 7280505,
+          "season_number": 3,
+          "episode_number": 1,
+          "key": "s03e01",
+          "name": "Trillium",
+          "air_date": "2026-07-26",
+          "overview": "Maggie and Negan are caught in a treacherous situation that challenges their newfound alliance."
+        },
+        {
+          "id": 7392573,
+          "season_number": 3,
+          "episode_number": 2,
+          "key": "s03e02",
+          "name": "Haven",
+          "air_date": "2026-08-02",
+          "overview": "Maggie and Negan deal with old enemies and confront new challenges."
+        },
+        {
+          "id": 7392574,
+          "season_number": 3,
+          "episode_number": 3,
+          "key": "s03e03",
+          "name": "Emigrants",
+          "air_date": "2026-08-09",
+          "overview": "Maggie, Negan and their new community receive an unexpected overflow of survivors."
+        },
+        {
+          "id": 7392575,
+          "season_number": 3,
+          "episode_number": 4,
+          "key": "s03e04",
+          "name": "Found/Lost",
+          "air_date": "2026-08-16",
+          "overview": "Maggie and Luis look for valuable resources, while Negan and Renata protect the city."
+        },
+        {
+          "id": 7392576,
+          "season_number": 3,
+          "episode_number": 5,
+          "key": "s03e05",
+          "name": "Imperialis",
+          "air_date": "2026-08-23",
+          "overview": "Maggie, Negan, Dillard, and Renata go on a hunt to resupply their dwindling resources."
+        },
+        {
+          "id": 7392577,
+          "season_number": 3,
+          "episode_number": 6,
+          "key": "s03e06",
+          "name": "Genesis",
+          "air_date": "2026-08-30",
+          "overview": "Maggie and Negan find themselves in different circumstances, wrestling with their purposes."
+        },
+        {
+          "id": 7392578,
+          "season_number": 3,
+          "episode_number": 7,
+          "key": "s03e07",
+          "name": "Hourglass",
+          "air_date": "2026-09-06",
+          "overview": "As Negan faces his fate, Maggie pleads with him to save the community."
+        },
+        {
+          "id": 7392579,
+          "season_number": 3,
+          "episode_number": 8,
+          "key": "s03e08",
+          "name": "Tenebrae",
+          "air_date": "2026-09-13",
+          "overview": "Maggie and Negan fight walkers to rescue their community, including Luis, from enemy clutches."
+        }
+      ]
+    },
+    {
       "id": 125988,
       "name": "Silo",
       "original_name": "Silo",
@@ -23157,6 +23174,78 @@
           "name": "Episode 1",
           "air_date": "2027-01-07",
           "overview": ""
+        },
+        {
+          "id": 8175823,
+          "season_number": 3,
+          "episode_number": 2,
+          "key": "s03e02",
+          "name": "Episode 2",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8175825,
+          "season_number": 3,
+          "episode_number": 3,
+          "key": "s03e03",
+          "name": "Episode 3",
+          "air_date": "2027-01-21",
+          "overview": ""
+        },
+        {
+          "id": 8175826,
+          "season_number": 3,
+          "episode_number": 4,
+          "key": "s03e04",
+          "name": "Episode 4",
+          "air_date": "2027-01-28",
+          "overview": ""
+        },
+        {
+          "id": 8175827,
+          "season_number": 3,
+          "episode_number": 5,
+          "key": "s03e05",
+          "name": "Episode 5",
+          "air_date": "2027-02-04",
+          "overview": ""
+        },
+        {
+          "id": 8175829,
+          "season_number": 3,
+          "episode_number": 6,
+          "key": "s03e06",
+          "name": "Episode 6",
+          "air_date": "2027-02-11",
+          "overview": ""
+        },
+        {
+          "id": 8175830,
+          "season_number": 3,
+          "episode_number": 7,
+          "key": "s03e07",
+          "name": "Episode 7",
+          "air_date": "2027-02-18",
+          "overview": ""
+        },
+        {
+          "id": 8175831,
+          "season_number": 3,
+          "episode_number": 8,
+          "key": "s03e08",
+          "name": "Episode 8",
+          "air_date": "2027-02-25",
+          "overview": ""
+        },
+        {
+          "id": 8175832,
+          "season_number": 3,
+          "episode_number": 9,
+          "key": "s03e09",
+          "name": "Episode 9",
+          "air_date": "2027-03-04",
+          "overview": ""
         }
       ]
     },
@@ -24669,113 +24758,6 @@
       ]
     },
     {
-      "id": 72748,
-      "name": "Strike",
-      "original_name": "Strike",
-      "first_air_date": "2017-08-27",
-      "status": "Returning Series",
-      "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "poster_path": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "backdrop_path": "/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "original_language": "en",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "networks": [
-        "BBC One"
-      ],
-      "popularity": 23.04,
-      "vote_average": 7.2,
-      "last_air_date": "2024-12-24",
-      "next_air_date": "2026-12-06",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 5791472,
-          "season_number": 6,
-          "episode_number": 1,
-          "key": "s06e01",
-          "name": "Episode 1",
-          "air_date": "2024-12-16",
-          "overview": "Edie Ledwell, the co-creator of a cult TV cartoon, The Ink Black Heart, is being harassed by an online figure, Anomie. She asks Robin to uncover Anomie's true identity."
-        },
-        {
-          "id": 5791473,
-          "season_number": 6,
-          "episode_number": 2,
-          "key": "s06e02",
-          "name": "Episode 2",
-          "air_date": "2024-12-17",
-          "overview": "Robin, Strike and Barclay all take risks to further the investigation now that they think Anomie probably killed Edie Ledwell. Strike receives an unexpected and unwelcome visitor."
-        },
-        {
-          "id": 5791476,
-          "season_number": 6,
-          "episode_number": 3,
-          "key": "s06e03",
-          "name": "Episode 3",
-          "air_date": "2024-12-23",
-          "overview": "Robin and Strike make a major breakthrough, having eliminated several suspects. Robin's cover is blown, and Strike stays the night at her new flat. Meanwhile, Anomie claims another two victims."
-        },
-        {
-          "id": 5791479,
-          "season_number": 6,
-          "episode_number": 4,
-          "key": "s06e04",
-          "name": "Episode 4",
-          "air_date": "2024-12-24",
-          "overview": "The agency is the target of a devastating attack. Strike figures out who killed Edie, and having secured proof, Robin puts herself in danger in order to save lives."
-        },
-        {
-          "id": 8150473,
-          "season_number": 7,
-          "episode_number": 1,
-          "key": "s07e01",
-          "name": "Episode 1",
-          "air_date": "2026-12-06",
-          "overview": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the case."
-        },
-        {
-          "id": 8150474,
-          "season_number": 7,
-          "episode_number": 2,
-          "key": "s07e02",
-          "name": "Episode 2",
-          "air_date": "2026-12-07",
-          "overview": "Robin goes undercover at the Universal Humanitarian Church's Norfolk HQ. Strike investigates the suspicious death of the daughter of the church's charismatic leader."
-        },
-        {
-          "id": 8172783,
-          "season_number": 7,
-          "episode_number": 3,
-          "key": "s07e03",
-          "name": "Episode 3",
-          "air_date": "2026-12-13",
-          "overview": "At Chapman Farm, Robin is able to gain useful information despite being subject to UHC indoctrination. Strike's investigations are interrupted as he processes upsetting news."
-        },
-        {
-          "id": 8172784,
-          "season_number": 7,
-          "episode_number": 4,
-          "key": "s07e04",
-          "name": "Episode 4",
-          "air_date": "2026-12-14",
-          "overview": "Strike and Robin race against time to uncover enough evidence of UHC wrongdoing. Former church members are targeted, and suspicion of Robin mounts at Chapman Farm."
-        },
-        {
-          "id": 8172785,
-          "season_number": 7,
-          "episode_number": 5,
-          "key": "s07e05",
-          "name": "Episode 5",
-          "air_date": "2026-12-15",
-          "overview": "A daring escape from Chapman Farm reunites Robin and Strike. New threats emerge as they piece together the truth about UHC's past and the scale of its current crimes."
-        }
-      ]
-    },
-    {
       "id": 71728,
       "name": "Young Sheldon",
       "original_name": "Young Sheldon",
@@ -25122,158 +25104,6 @@
           "name": "Memoir (2)",
           "air_date": "2024-05-16",
           "overview": "Sheldon leaves East Texas for the California Institute of Technology following the death of his father."
-        }
-      ]
-    },
-    {
-      "id": 108545,
-      "name": "3 Body Problem",
-      "original_name": "3 Body Problem",
-      "first_air_date": "2024-03-21",
-      "status": "Returning Series",
-      "overview": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
-      "poster_path": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
-      "backdrop_path": "/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
-      "original_language": "en",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Mystery",
-        "Drama"
-      ],
-      "networks": [
-        "Netflix"
-      ],
-      "popularity": 30.25,
-      "vote_average": 7.5,
-      "last_air_date": "2024-03-21",
-      "next_air_date": "2027-01-14",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 2411002,
-          "season_number": 1,
-          "episode_number": 1,
-          "key": "s01e01",
-          "name": "Countdown",
-          "air_date": "2024-03-21",
-          "overview": "Unsettling events put a group of brilliant friends on edge as a mystery unravels with origins tracing back to China during the Cultural Revolution."
-        },
-        {
-          "id": 5051961,
-          "season_number": 1,
-          "episode_number": 2,
-          "key": "s01e02",
-          "name": "Red Coast",
-          "air_date": "2024-03-21",
-          "overview": "Auggie's countdown jeopardizes her nanotech work. Jin becomes engrossed in an otherworldly VR game. Ye Wenjie follows through on a radical idea."
-        },
-        {
-          "id": 5051963,
-          "season_number": 1,
-          "episode_number": 3,
-          "key": "s01e03",
-          "name": "Destroyer of Worlds",
-          "air_date": "2024-03-21",
-          "overview": "Obsessed with their virtual reality quest, Jin and Jack race to solve a complex riddle — but advancing to the next level brings harrowing consequences."
-        },
-        {
-          "id": 5051964,
-          "season_number": 1,
-          "episode_number": 4,
-          "key": "s01e04",
-          "name": "Our Lord",
-          "air_date": "2024-03-21",
-          "overview": "Jin seeks justice after a death rattles the group. Investigators learn of an extremist group devoted to an otherworldly entity ahead of a major summit."
-        },
-        {
-          "id": 5051965,
-          "season_number": 1,
-          "episode_number": 5,
-          "key": "s01e05",
-          "name": "Judgment Day",
-          "air_date": "2024-03-21",
-          "overview": "As threat levels rise, a secret mission to retrieve enemy intel ventures into dangerous territory. An ominous message reaches Earth."
-        },
-        {
-          "id": 5051966,
-          "season_number": 1,
-          "episode_number": 6,
-          "key": "s01e06",
-          "name": "The Stars Our Destination",
-          "air_date": "2024-03-21",
-          "overview": "With the world in a state of panic following a momentous declaration, Wade gathers the world's greatest minds to prepare a defense plan."
-        },
-        {
-          "id": 5051967,
-          "season_number": 1,
-          "episode_number": 7,
-          "key": "s01e07",
-          "name": "Only Advance",
-          "air_date": "2024-03-21",
-          "overview": "A bold proposition for the Staircase Project puts the group at odds. Will weighs his options. Ye returns to a familiar place."
-        },
-        {
-          "id": 5051968,
-          "season_number": 1,
-          "episode_number": 8,
-          "key": "s01e08",
-          "name": "Wallfacer",
-          "air_date": "2024-03-21",
-          "overview": "A high-level operation upends Saul's life. With emotions and expectations high, the probe launches into space as humanity enters a daunting new era."
-        },
-        {
-          "id": 8138389,
-          "season_number": 2,
-          "episode_number": 1,
-          "key": "s02e01",
-          "name": "Episode 1",
-          "air_date": "2027-01-14",
-          "overview": ""
-        },
-        {
-          "id": 8138396,
-          "season_number": 2,
-          "episode_number": 2,
-          "key": "s02e02",
-          "name": "Episode 2",
-          "air_date": "2027-01-14",
-          "overview": ""
-        },
-        {
-          "id": 8138397,
-          "season_number": 2,
-          "episode_number": 3,
-          "key": "s02e03",
-          "name": "Episode 3",
-          "air_date": "2027-01-14",
-          "overview": ""
-        },
-        {
-          "id": 8138398,
-          "season_number": 2,
-          "episode_number": 4,
-          "key": "s02e04",
-          "name": "Episode 4",
-          "air_date": "2027-01-14",
-          "overview": ""
-        },
-        {
-          "id": 8138399,
-          "season_number": 2,
-          "episode_number": 5,
-          "key": "s02e05",
-          "name": "Episode 5",
-          "air_date": "2027-01-14",
-          "overview": ""
-        },
-        {
-          "id": 8138400,
-          "season_number": 2,
-          "episode_number": 6,
-          "key": "s02e06",
-          "name": "Episode 6",
-          "air_date": "2027-01-14",
-          "overview": ""
         }
       ]
     },
