@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T14:30:34Z",
+  "generated_at": "2026-12-06T23:27:14Z",
   "status": "ready",
   "source": "TMDb",
   "note": "Recent original films only; physical DVD/Blu-ray/UHD release dates in selected countries. Individual disc formats and stock are not verified.",
@@ -32,7 +32,7 @@
       ],
       "popularity": 7.25,
       "vote_average": 6.7,
-      "vote_count": 503,
+      "vote_count": 504,
       "physical_dates": {
         "US": "2026-12-06"
       },
@@ -54,7 +54,7 @@
       ],
       "popularity": 37.12,
       "vote_average": 7.2,
-      "vote_count": 1158,
+      "vote_count": 1165,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -77,7 +77,7 @@
       ],
       "popularity": 33.81,
       "vote_average": 8.1,
-      "vote_count": 1634,
+      "vote_count": 1639,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-12-01"
@@ -123,7 +123,7 @@
       ],
       "popularity": 22.58,
       "vote_average": 8.0,
-      "vote_count": 327,
+      "vote_count": 329,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -142,8 +142,8 @@
         "Drama"
       ],
       "popularity": 4.52,
-      "vote_average": 6.7,
-      "vote_count": 7,
+      "vote_average": 6.9,
+      "vote_count": 8,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -164,7 +164,7 @@
       ],
       "popularity": 11.1,
       "vote_average": 6.5,
-      "vote_count": 294,
+      "vote_count": 295,
       "physical_dates": {
         "GB": "2026-11-30",
         "US": "2026-10-20"
@@ -184,8 +184,8 @@
         "Horror"
       ],
       "popularity": 2.22,
-      "vote_average": 4.9,
-      "vote_count": 7,
+      "vote_average": 5.1,
+      "vote_count": 8,
       "physical_dates": {
         "GB": "2026-11-30",
         "US": "2026-11-30"
@@ -208,7 +208,7 @@
       ],
       "popularity": 4.48,
       "vote_average": 5.4,
-      "vote_count": 129,
+      "vote_count": 130,
       "physical_dates": {
         "US": "2026-11-24"
       },
@@ -251,7 +251,7 @@
       ],
       "popularity": 3.96,
       "vote_average": 5.8,
-      "vote_count": 139,
+      "vote_count": 141,
       "physical_dates": {
         "GB": "2026-11-23"
       },
@@ -294,7 +294,7 @@
       ],
       "popularity": 170.45,
       "vote_average": 8.0,
-      "vote_count": 5848,
+      "vote_count": 5861,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -335,7 +335,7 @@
       ],
       "popularity": 9.0,
       "vote_average": 6.8,
-      "vote_count": 683,
+      "vote_count": 686,
       "physical_dates": {
         "GB": "2026-11-16"
       },
@@ -353,11 +353,12 @@
       "genre_names": [
         "Animation",
         "Family",
-        "Comedy"
+        "Comedy",
+        "Science Fiction"
       ],
       "popularity": 7.7,
       "vote_average": 7.4,
-      "vote_count": 774,
+      "vote_count": 776,
       "physical_dates": {
         "GB": "2026-11-16"
       },
@@ -376,8 +377,8 @@
         "Drama"
       ],
       "popularity": 3.82,
-      "vote_average": 6.6,
-      "vote_count": 59,
+      "vote_average": 6.5,
+      "vote_count": 60,
       "physical_dates": {
         "US": "2026-11-10"
       },
@@ -400,7 +401,7 @@
       ],
       "popularity": 21.43,
       "vote_average": 8.0,
-      "vote_count": 3413,
+      "vote_count": 3414,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-11-03"
@@ -423,7 +424,7 @@
       ],
       "popularity": 8.73,
       "vote_average": 7.2,
-      "vote_count": 841,
+      "vote_count": 843,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-07-14"
@@ -446,7 +447,7 @@
       ],
       "popularity": 35.04,
       "vote_average": 7.0,
-      "vote_count": 2679,
+      "vote_count": 2689,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -467,7 +468,7 @@
       ],
       "popularity": 33.88,
       "vote_average": 7.5,
-      "vote_count": 1178,
+      "vote_count": 1180,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -490,7 +491,7 @@
       ],
       "popularity": 33.27,
       "vote_average": 8.9,
-      "vote_count": 1500,
+      "vote_count": 1503,
       "physical_dates": {
         "GB": "2026-11-02",
         "US": "2026-11-03"
@@ -513,7 +514,7 @@
       ],
       "popularity": 12.86,
       "vote_average": 7.6,
-      "vote_count": 453,
+      "vote_count": 454,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -556,7 +557,7 @@
       ],
       "popularity": 17.73,
       "vote_average": 7.6,
-      "vote_count": 4141,
+      "vote_count": 4147,
       "physical_dates": {
         "GB": "2026-10-26",
         "US": "2026-10-27"
@@ -601,7 +602,7 @@
       ],
       "popularity": 5.29,
       "vote_average": 6.0,
-      "vote_count": 768,
+      "vote_count": 769,
       "physical_dates": {
         "GB": "2026-10-26"
       },
@@ -621,8 +622,8 @@
         "Crime"
       ],
       "popularity": 3.78,
-      "vote_average": 5.6,
-      "vote_count": 168,
+      "vote_average": 5.7,
+      "vote_count": 169,
       "physical_dates": {
         "GB": "2026-10-26",
         "US": "2026-09-22"
@@ -645,7 +646,7 @@
       ],
       "popularity": 16.63,
       "vote_average": 7.1,
-      "vote_count": 2410,
+      "vote_count": 2411,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -667,7 +668,7 @@
       ],
       "popularity": 7.52,
       "vote_average": 6.4,
-      "vote_count": 718,
+      "vote_count": 719,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -687,8 +688,8 @@
         "History"
       ],
       "popularity": 3.91,
-      "vote_average": 6.7,
-      "vote_count": 57,
+      "vote_average": 6.8,
+      "vote_count": 58,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -709,7 +710,7 @@
       ],
       "popularity": 4.4,
       "vote_average": 7.0,
-      "vote_count": 117,
+      "vote_count": 119,
       "physical_dates": {
         "US": "2026-10-16"
       },
@@ -729,7 +730,7 @@
       ],
       "popularity": 19.64,
       "vote_average": 7.5,
-      "vote_count": 2007,
+      "vote_count": 2008,
       "physical_dates": {
         "GB": "2026-10-12",
         "US": "2026-09-22"
@@ -753,7 +754,7 @@
       ],
       "popularity": 23.85,
       "vote_average": 7.4,
-      "vote_count": 1115,
+      "vote_count": 1118,
       "physical_dates": {
         "US": "2026-10-06"
       },
@@ -775,7 +776,7 @@
       ],
       "popularity": 5.58,
       "vote_average": 7.3,
-      "vote_count": 315,
+      "vote_count": 316,
       "physical_dates": {
         "US": "2026-10-06"
       },
@@ -797,7 +798,7 @@
       ],
       "popularity": 22.48,
       "vote_average": 7.2,
-      "vote_count": 1054,
+      "vote_count": 1057,
       "physical_dates": {
         "GB": "2026-10-05"
       },
@@ -818,8 +819,8 @@
         "Drama"
       ],
       "popularity": 3.85,
-      "vote_average": 4.0,
-      "vote_count": 2,
+      "vote_average": 3.3,
+      "vote_count": 3,
       "physical_dates": {
         "GB": "2026-10-05"
       },
@@ -842,7 +843,7 @@
       ],
       "popularity": 38.9,
       "vote_average": 8.2,
-      "vote_count": 2965,
+      "vote_count": 2968,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -862,7 +863,7 @@
       ],
       "popularity": 19.5,
       "vote_average": 6.3,
-      "vote_count": 2190,
+      "vote_count": 2192,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -882,8 +883,8 @@
         "Drama"
       ],
       "popularity": 8.03,
-      "vote_average": 7.6,
-      "vote_count": 100,
+      "vote_average": 7.5,
+      "vote_count": 101,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -904,7 +905,7 @@
       ],
       "popularity": 5.38,
       "vote_average": 7.3,
-      "vote_count": 174,
+      "vote_count": 175,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -926,7 +927,7 @@
       ],
       "popularity": 5.01,
       "vote_average": 6.4,
-      "vote_count": 141,
+      "vote_count": 142,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -948,7 +949,7 @@
       ],
       "popularity": 4.7,
       "vote_average": 7.7,
-      "vote_count": 147,
+      "vote_count": 148,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -967,8 +968,8 @@
         "Comedy"
       ],
       "popularity": 4.55,
-      "vote_average": 6.3,
-      "vote_count": 82,
+      "vote_average": 6.4,
+      "vote_count": 83,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -990,7 +991,7 @@
       ],
       "popularity": 7.91,
       "vote_average": 7.1,
-      "vote_count": 983,
+      "vote_count": 984,
       "physical_dates": {
         "GB": "2026-09-21"
       },
@@ -1012,7 +1013,7 @@
       ],
       "popularity": 5.28,
       "vote_average": 7.6,
-      "vote_count": 169,
+      "vote_count": 170,
       "physical_dates": {
         "GB": "2026-09-21",
         "US": "2026-03-24"
@@ -1055,7 +1056,7 @@
       ],
       "popularity": 4.55,
       "vote_average": 5.0,
-      "vote_count": 71,
+      "vote_count": 72,
       "physical_dates": {
         "US": "2026-09-15"
       },
@@ -1075,7 +1076,7 @@
       ],
       "popularity": 2.9,
       "vote_average": 7.2,
-      "vote_count": 58,
+      "vote_count": 59,
       "physical_dates": {
         "US": "2026-09-15"
       },
@@ -1097,7 +1098,7 @@
       ],
       "popularity": 4.99,
       "vote_average": 6.5,
-      "vote_count": 279,
+      "vote_count": 280,
       "physical_dates": {
         "GB": "2026-09-14"
       },
@@ -1121,7 +1122,7 @@
       ],
       "popularity": 28.89,
       "vote_average": 7.5,
-      "vote_count": 1444,
+      "vote_count": 1448,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1143,7 +1144,7 @@
       ],
       "popularity": 23.8,
       "vote_average": 6.6,
-      "vote_count": 2807,
+      "vote_count": 2811,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1166,7 +1167,7 @@
       ],
       "popularity": 18.29,
       "vote_average": 9.1,
-      "vote_count": 520,
+      "vote_count": 521,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1187,8 +1188,8 @@
         "War"
       ],
       "popularity": 11.24,
-      "vote_average": 6.4,
-      "vote_count": 49,
+      "vote_average": 6.5,
+      "vote_count": 50,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1208,8 +1209,8 @@
         "Thriller"
       ],
       "popularity": 61.36,
-      "vote_average": 8.2,
-      "vote_count": 6891,
+      "vote_average": 8.1,
+      "vote_count": 6899,
       "physical_dates": {
         "GB": "2026-09-07",
         "US": "2026-07-14"
@@ -1253,7 +1254,7 @@
       ],
       "popularity": 3.65,
       "vote_average": 7.4,
-      "vote_count": 108,
+      "vote_count": 109,
       "physical_dates": {
         "GB": "2026-09-07"
       },
@@ -1295,7 +1296,7 @@
       ],
       "popularity": 30.55,
       "vote_average": 7.4,
-      "vote_count": 4148,
+      "vote_count": 4151,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1317,7 +1318,7 @@
       ],
       "popularity": 27.43,
       "vote_average": 7.4,
-      "vote_count": 2080,
+      "vote_count": 2081,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1339,7 +1340,7 @@
       ],
       "popularity": 22.09,
       "vote_average": 7.9,
-      "vote_count": 1997,
+      "vote_count": 1998,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1362,7 +1363,7 @@
       ],
       "popularity": 4.19,
       "vote_average": 6.7,
-      "vote_count": 123,
+      "vote_count": 124,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1426,8 +1427,8 @@
         "Mystery"
       ],
       "popularity": 2.07,
-      "vote_average": 6.6,
-      "vote_count": 66,
+      "vote_average": 6.7,
+      "vote_count": 67,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1449,7 +1450,7 @@
       ],
       "popularity": 3.21,
       "vote_average": 6.0,
-      "vote_count": 51,
+      "vote_count": 52,
       "physical_dates": {
         "GB": "2026-08-24"
       },
@@ -1512,7 +1513,7 @@
       ],
       "popularity": 69.63,
       "vote_average": 8.6,
-      "vote_count": 9157,
+      "vote_count": 9171,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1533,7 +1534,7 @@
       ],
       "popularity": 13.91,
       "vote_average": 6.8,
-      "vote_count": 1129,
+      "vote_count": 1131,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1554,7 +1555,7 @@
       ],
       "popularity": 31.45,
       "vote_average": 8.6,
-      "vote_count": 4847,
+      "vote_count": 4852,
       "physical_dates": {
         "GB": "2026-08-10",
         "US": "2026-07-14"
@@ -1576,7 +1577,7 @@
       ],
       "popularity": 19.52,
       "vote_average": 7.0,
-      "vote_count": 2619,
+      "vote_count": 2624,
       "physical_dates": {
         "GB": "2026-08-03",
         "US": "2026-07-28"
@@ -1620,7 +1621,7 @@
       ],
       "popularity": 18.67,
       "vote_average": 7.7,
-      "vote_count": 2845,
+      "vote_count": 2847,
       "physical_dates": {
         "US": "2026-07-28"
       },
@@ -1641,7 +1642,7 @@
       ],
       "popularity": 13.5,
       "vote_average": 7.8,
-      "vote_count": 2910,
+      "vote_count": 2911,
       "physical_dates": {
         "US": "2026-07-14"
       },
@@ -1684,7 +1685,7 @@
       ],
       "popularity": 17.94,
       "vote_average": 6.9,
-      "vote_count": 2166,
+      "vote_count": 2171,
       "physical_dates": {
         "GB": "2026-07-13",
         "US": "2026-07-07"
@@ -1707,7 +1708,7 @@
       ],
       "popularity": 4.24,
       "vote_average": 6.5,
-      "vote_count": 368,
+      "vote_count": 369,
       "physical_dates": {
         "ES": "2026-07-13"
       },
@@ -1729,7 +1730,7 @@
       ],
       "popularity": 7.41,
       "vote_average": 6.9,
-      "vote_count": 1264,
+      "vote_count": 1265,
       "physical_dates": {
         "GB": "2026-07-06",
         "US": "2026-06-30"
@@ -1752,7 +1753,7 @@
       ],
       "popularity": 5.29,
       "vote_average": 6.1,
-      "vote_count": 422,
+      "vote_count": 423,
       "physical_dates": {
         "GB": "2026-07-06"
       },
@@ -1773,7 +1774,7 @@
       ],
       "popularity": 12.04,
       "vote_average": 7.0,
-      "vote_count": 1523,
+      "vote_count": 1525,
       "physical_dates": {
         "US": "2026-06-30"
       },
@@ -1839,7 +1840,7 @@
       ],
       "popularity": 13.41,
       "vote_average": 7.5,
-      "vote_count": 1854,
+      "vote_count": 1859,
       "physical_dates": {
         "GB": "2026-06-22",
         "US": "2026-06-16"
@@ -1885,7 +1886,7 @@
       ],
       "popularity": 29.31,
       "vote_average": 8.2,
-      "vote_count": 4043,
+      "vote_count": 4045,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -1907,7 +1908,7 @@
       ],
       "popularity": 17.69,
       "vote_average": 6.2,
-      "vote_count": 1472,
+      "vote_count": 1474,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -1928,7 +1929,7 @@
       ],
       "popularity": 4.49,
       "vote_average": 7.3,
-      "vote_count": 128,
+      "vote_count": 129,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -1950,7 +1951,7 @@
       ],
       "popularity": 2.66,
       "vote_average": 6.0,
-      "vote_count": 112,
+      "vote_count": 113,
       "physical_dates": {
         "GB": "2026-06-15"
       },
@@ -1978,6 +1979,28 @@
       "trailer_key": "NyDJXrMhwSI"
     },
     {
+      "id": 840873,
+      "title": "A Magnificent Life",
+      "year": "2025",
+      "first_release_date": "2025-05-17",
+      "overview": "In 1955, 60-year-old Marcel Pagnol is a well-known and acclaimed playwright and filmmaker. When the editor-in-chief of ELLE magazine commissions a weekly column about Pagnol's childhood, he sees this as a great opportunity to go back to his artistic roots: writing. Realizing his memory is failing him and deeply affected by the disappointing results of his last two plays, Pagnol starts doubting his ability to pursue his work. That is until Little Marcel - the young boy he used to be - appears to him as if by magic. Together, they will explore Marcel Pagnol's incredible life and bring back to life his most cherished encounters and memories...",
+      "original_language": "fr",
+      "poster_path": "/mnYryuWqCGPBggGDNHeY6dI6AWQ.jpg",
+      "backdrop_path": "/xPquMr2qgZcpV31dZl5T2Td1nBN.jpg",
+      "genre_names": [
+        "Animation",
+        "History",
+        "Drama"
+      ],
+      "popularity": 2.38,
+      "vote_average": 7.0,
+      "vote_count": 26,
+      "physical_dates": {
+        "US": "2026-06-09"
+      },
+      "trailer_key": "dzm05nTpiXs"
+    },
+    {
       "id": 467905,
       "title": "How to Make a Killing",
       "year": "2026",
@@ -1993,7 +2016,7 @@
       ],
       "popularity": 8.16,
       "vote_average": 6.8,
-      "vote_count": 912,
+      "vote_count": 915,
       "physical_dates": {
         "GB": "2026-06-08"
       },
@@ -2038,7 +2061,7 @@
       ],
       "popularity": 25.08,
       "vote_average": 8.1,
-      "vote_count": 2578,
+      "vote_count": 2582,
       "physical_dates": {
         "US": "2026-06-02"
       },
@@ -2060,7 +2083,7 @@
       ],
       "popularity": 33.18,
       "vote_average": 7.6,
-      "vote_count": 4781,
+      "vote_count": 4785,
       "physical_dates": {
         "GB": "2026-06-01",
         "US": "2026-05-19"
@@ -2082,7 +2105,7 @@
       ],
       "popularity": 5.36,
       "vote_average": 6.7,
-      "vote_count": 367,
+      "vote_count": 368,
       "physical_dates": {
         "GB": "2026-06-01"
       },
@@ -2146,7 +2169,7 @@
       ],
       "popularity": 4.04,
       "vote_average": 7.4,
-      "vote_count": 159,
+      "vote_count": 161,
       "physical_dates": {
         "GB": "2026-05-25"
       },
@@ -2232,7 +2255,7 @@
       ],
       "popularity": 15.03,
       "vote_average": 8.0,
-      "vote_count": 1186,
+      "vote_count": 1188,
       "physical_dates": {
         "US": "2026-05-05"
       },
@@ -2253,7 +2276,7 @@
       ],
       "popularity": 13.92,
       "vote_average": 6.6,
-      "vote_count": 1476,
+      "vote_count": 1479,
       "physical_dates": {
         "US": "2026-05-05"
       },
@@ -2275,7 +2298,7 @@
       ],
       "popularity": 14.26,
       "vote_average": 7.0,
-      "vote_count": 2568,
+      "vote_count": 2571,
       "physical_dates": {
         "GB": "2026-05-04",
         "US": "2026-04-21"
@@ -2297,8 +2320,8 @@
         "Horror"
       ],
       "popularity": 2.64,
-      "vote_average": 5.3,
-      "vote_count": 26,
+      "vote_average": 5.4,
+      "vote_count": 27,
       "physical_dates": {
         "GB": "2026-05-04"
       },
@@ -2320,7 +2343,7 @@
       ],
       "popularity": 3.13,
       "vote_average": 6.2,
-      "vote_count": 105,
+      "vote_count": 107,
       "physical_dates": {
         "US": "2026-05-01"
       },
@@ -2341,7 +2364,7 @@
       ],
       "popularity": 6.45,
       "vote_average": 5.5,
-      "vote_count": 582,
+      "vote_count": 583,
       "physical_dates": {
         "US": "2026-04-28"
       },
@@ -2385,7 +2408,7 @@
       ],
       "popularity": 17.0,
       "vote_average": 7.7,
-      "vote_count": 2089,
+      "vote_count": 2090,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2407,7 +2430,7 @@
       ],
       "popularity": 13.5,
       "vote_average": 7.1,
-      "vote_count": 1989,
+      "vote_count": 1993,
       "physical_dates": {
         "GB": "2026-04-20",
         "US": "2026-04-21"
@@ -2431,7 +2454,7 @@
       ],
       "popularity": 11.37,
       "vote_average": 7.1,
-      "vote_count": 1271,
+      "vote_count": 1273,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2452,7 +2475,7 @@
       ],
       "popularity": 6.91,
       "vote_average": 6.4,
-      "vote_count": 991,
+      "vote_count": 992,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2474,8 +2497,8 @@
         "Adventure"
       ],
       "popularity": 2.44,
-      "vote_average": 6.8,
-      "vote_count": 6,
+      "vote_average": 6.2,
+      "vote_count": 7,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2495,7 +2518,7 @@
       ],
       "popularity": 7.7,
       "vote_average": 6.1,
-      "vote_count": 710,
+      "vote_count": 711,
       "physical_dates": {
         "GB": "2026-04-20"
       },
@@ -2540,7 +2563,7 @@
       ],
       "popularity": 14.8,
       "vote_average": 7.1,
-      "vote_count": 1859,
+      "vote_count": 1860,
       "physical_dates": {
         "US": "2026-04-07"
       },
@@ -2561,7 +2584,7 @@
       ],
       "popularity": 5.0,
       "vote_average": 6.8,
-      "vote_count": 109,
+      "vote_count": 110,
       "physical_dates": {
         "US": "2026-04-07"
       },
@@ -2582,7 +2605,7 @@
       ],
       "popularity": 15.81,
       "vote_average": 7.4,
-      "vote_count": 2484,
+      "vote_count": 2485,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -2606,7 +2629,7 @@
       ],
       "popularity": 9.1,
       "vote_average": 6.7,
-      "vote_count": 375,
+      "vote_count": 376,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -2650,7 +2673,7 @@
       ],
       "popularity": 8.55,
       "vote_average": 7.3,
-      "vote_count": 509,
+      "vote_count": 514,
       "physical_dates": {
         "GB": "2026-03-30"
       },
@@ -2672,7 +2695,7 @@
       ],
       "popularity": 9.92,
       "vote_average": 5.8,
-      "vote_count": 1575,
+      "vote_count": 1578,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -2693,7 +2716,7 @@
       ],
       "popularity": 9.77,
       "vote_average": 5.3,
-      "vote_count": 955,
+      "vote_count": 956,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -2738,7 +2761,7 @@
       ],
       "popularity": 1.65,
       "vote_average": 4.7,
-      "vote_count": 83,
+      "vote_count": 84,
       "physical_dates": {
         "US": "2026-03-10"
       },
@@ -2762,7 +2785,7 @@
       ],
       "popularity": 36.52,
       "vote_average": 7.7,
-      "vote_count": 3755,
+      "vote_count": 3759,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -2783,7 +2806,7 @@
       ],
       "popularity": 13.29,
       "vote_average": 7.7,
-      "vote_count": 1806,
+      "vote_count": 1808,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -2891,7 +2914,7 @@
       ],
       "popularity": 9.29,
       "vote_average": 7.3,
-      "vote_count": 1411,
+      "vote_count": 1412,
       "physical_dates": {
         "GB": "2026-02-23"
       },
@@ -2911,8 +2934,8 @@
         "Mystery"
       ],
       "popularity": 2.29,
-      "vote_average": 6.0,
-      "vote_count": 34,
+      "vote_average": 6.1,
+      "vote_count": 35,
       "physical_dates": {
         "GB": "2026-02-23"
       },
@@ -2934,7 +2957,7 @@
       ],
       "popularity": 17.51,
       "vote_average": 7.8,
-      "vote_count": 3969,
+      "vote_count": 3971,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -2977,7 +3000,7 @@
       ],
       "popularity": 7.46,
       "vote_average": 7.0,
-      "vote_count": 627,
+      "vote_count": 628,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -3062,7 +3085,7 @@
       ],
       "popularity": 6.38,
       "vote_average": 6.1,
-      "vote_count": 446,
+      "vote_count": 449,
       "physical_dates": {
         "GB": "2026-02-16"
       },
@@ -3124,7 +3147,7 @@
       ],
       "popularity": 16.48,
       "vote_average": 7.3,
-      "vote_count": 2686,
+      "vote_count": 2690,
       "physical_dates": {
         "GB": "2026-02-09",
         "US": "2025-12-23"
@@ -3191,7 +3214,7 @@
       ],
       "popularity": 3.02,
       "vote_average": 6.5,
-      "vote_count": 49,
+      "vote_count": 50,
       "physical_dates": {
         "GB": "2026-02-07"
       },
@@ -3212,8 +3235,8 @@
         "Drama"
       ],
       "popularity": 2.41,
-      "vote_average": 4.5,
-      "vote_count": 10,
+      "vote_average": 5.0,
+      "vote_count": 12,
       "physical_dates": {
         "GB": "2026-02-02"
       },
@@ -3257,7 +3280,7 @@
       ],
       "popularity": 22.2,
       "vote_average": 7.3,
-      "vote_count": 4633,
+      "vote_count": 4636,
       "physical_dates": {
         "GB": "2026-01-26",
         "US": "2026-01-20"
@@ -3323,7 +3346,7 @@
       ],
       "popularity": 12.19,
       "vote_average": 6.6,
-      "vote_count": 1263,
+      "vote_count": 1265,
       "physical_dates": {
         "US": "2026-01-20"
       },
@@ -3390,7 +3413,7 @@
       ],
       "popularity": 6.39,
       "vote_average": 5.6,
-      "vote_count": 488,
+      "vote_count": 489,
       "physical_dates": {
         "GB": "2026-01-06"
       },
@@ -3412,7 +3435,7 @@
       ],
       "popularity": 4.86,
       "vote_average": 6.2,
-      "vote_count": 384,
+      "vote_count": 385,
       "physical_dates": {
         "US": "2026-01-06"
       },
@@ -3477,7 +3500,7 @@
       ],
       "popularity": 13.33,
       "vote_average": 6.8,
-      "vote_count": 2203,
+      "vote_count": 2205,
       "physical_dates": {
         "US": "2025-12-23"
       },
@@ -3498,7 +3521,7 @@
       ],
       "popularity": 8.01,
       "vote_average": 6.6,
-      "vote_count": 1445,
+      "vote_count": 1446,
       "physical_dates": {
         "US": "2025-12-23"
       },
@@ -3584,7 +3607,7 @@
       ],
       "popularity": 3.85,
       "vote_average": 6.5,
-      "vote_count": 528,
+      "vote_count": 529,
       "physical_dates": {
         "US": "2025-12-09"
       },
@@ -3630,7 +3653,7 @@
       ],
       "popularity": 1.32,
       "vote_average": 6.9,
-      "vote_count": 162,
+      "vote_count": 163,
       "physical_dates": {
         "GB": "2025-12-08"
       },
