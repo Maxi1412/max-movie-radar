@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T11:26:54Z",
+  "generated_at": "2026-12-18T21:14:33Z",
   "status": "ready",
   "source": "TMDb",
   "note": "Recent original films only; physical DVD/Blu-ray/UHD release dates in selected countries. Individual disc formats and stock are not verified.",
@@ -32,7 +32,7 @@
       ],
       "popularity": 227.73,
       "vote_average": 8.4,
-      "vote_count": 7663,
+      "vote_count": 7667,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -54,8 +54,8 @@
         "Adventure"
       ],
       "popularity": 65.39,
-      "vote_average": 8.1,
-      "vote_count": 32,
+      "vote_average": 8.0,
+      "vote_count": 33,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -77,7 +77,7 @@
       ],
       "popularity": 16.15,
       "vote_average": 7.1,
-      "vote_count": 225,
+      "vote_count": 226,
       "physical_dates": {
         "US": "2026-12-15"
       },
@@ -144,7 +144,7 @@
       ],
       "popularity": 16.81,
       "vote_average": 6.7,
-      "vote_count": 386,
+      "vote_count": 387,
       "physical_dates": {
         "US": "2026-12-08"
       },
@@ -208,7 +208,7 @@
       ],
       "popularity": 6.36,
       "vote_average": 6.7,
-      "vote_count": 517,
+      "vote_count": 518,
       "physical_dates": {
         "US": "2026-12-06"
       },
@@ -231,7 +231,7 @@
       ],
       "popularity": 26.56,
       "vote_average": 8.1,
-      "vote_count": 1710,
+      "vote_count": 1713,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-12-01"
@@ -411,6 +411,47 @@
       "trailer_key": null
     },
     {
+      "id": 1857050,
+      "title": "Four Heavenly Kings: An Interview with Takahisa Zeze",
+      "year": "2026",
+      "first_release_date": "2026-11-24",
+      "overview": "An interview with director Takahisa Zeze about his work with Hisayasu Satô as an assistant director on \"Pervert Ward: S&M Clinic\" (aka \"Fuga Music for Alpha and Beta\") (bonus feature on the \"Films of Hisayasu Satô: Volume 5\" Blu-ray set released by Vinegar Syndrome).",
+      "original_language": "en",
+      "poster_path": "/oCOl9Z8DUcvD4TNyKeFQmUASU7z.jpg",
+      "backdrop_path": null,
+      "genre_names": [
+        "Documentary"
+      ],
+      "popularity": 2.36,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "physical_dates": {
+        "US": "2026-11-24"
+      },
+      "trailer_key": null
+    },
+    {
+      "id": 1409423,
+      "title": "Room Temperature",
+      "year": "2025",
+      "first_release_date": "2025-04-05",
+      "overview": "Every year, a family home is turned into a haunted house. The purpose is not only to be as terrifying as possible, but also to create a spectacular attraction to draw the neighbors in. The situation grows increasingly complicated, broken and distressed as the family’s problems intercede in their plans and as their real lives become the film’s true and overriding scary haunt.",
+      "original_language": "en",
+      "poster_path": "/rRdpqidh2RCgdf2fFHTECQMZ1xF.jpg",
+      "backdrop_path": "/wFqcmIw9aBlAI0VnBwYIHyK66BB.jpg",
+      "genre_names": [
+        "Drama",
+        "Horror"
+      ],
+      "popularity": 2.15,
+      "vote_average": 5.8,
+      "vote_count": 4,
+      "physical_dates": {
+        "US": "2026-11-24"
+      },
+      "trailer_key": "Fwre-0u2vwk"
+    },
+    {
       "id": 1422011,
       "title": "It Ends",
       "year": "2025",
@@ -468,7 +509,7 @@
       ],
       "popularity": 137.52,
       "vote_average": 8.0,
-      "vote_count": 6118,
+      "vote_count": 6121,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -579,27 +620,6 @@
       "trailer_key": "JeWg8wUlQVo"
     },
     {
-      "id": 1438207,
-      "title": "Ever After",
-      "year": "2025",
-      "first_release_date": "2025-10-31",
-      "overview": "A group of girlfriends arrive at a forest lodge to celebrate, but things take a horrific turn as they realize that the forest is home to bloodthirsty lunatics who perceive themselves to be characters from classic fairy tales.",
-      "original_language": "en",
-      "poster_path": "/yFbxKeNrOH2K4XnutCCq5cm318T.jpg",
-      "backdrop_path": "/zFT6pxNBYVQCMrmJpdx52VUliPJ.jpg",
-      "genre_names": [
-        "Horror",
-        "Fantasy"
-      ],
-      "popularity": 1.51,
-      "vote_average": 4.2,
-      "vote_count": 6,
-      "physical_dates": {
-        "US": "2026-11-10"
-      },
-      "trailer_key": null
-    },
-    {
       "id": 803796,
       "title": "KPop Demon Hunters",
       "year": "2025",
@@ -616,7 +636,7 @@
       ],
       "popularity": 20.53,
       "vote_average": 7.9,
-      "vote_count": 3447,
+      "vote_count": 3448,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-11-03"
@@ -639,7 +659,7 @@
       ],
       "popularity": 8.42,
       "vote_average": 7.2,
-      "vote_count": 859,
+      "vote_count": 860,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-07-14"
@@ -662,7 +682,7 @@
       ],
       "popularity": 31.02,
       "vote_average": 6.9,
-      "vote_count": 2785,
+      "vote_count": 2786,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -729,7 +749,7 @@
       ],
       "popularity": 10.63,
       "vote_average": 7.6,
-      "vote_count": 470,
+      "vote_count": 471,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -772,7 +792,7 @@
       ],
       "popularity": 18.42,
       "vote_average": 7.6,
-      "vote_count": 4203,
+      "vote_count": 4204,
       "physical_dates": {
         "GB": "2026-10-26",
         "US": "2026-10-27"
@@ -860,8 +880,8 @@
         "Science Fiction"
       ],
       "popularity": 15.3,
-      "vote_average": 7.0,
-      "vote_count": 2436,
+      "vote_average": 7.1,
+      "vote_count": 2437,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -945,7 +965,7 @@
       ],
       "popularity": 15.69,
       "vote_average": 7.5,
-      "vote_count": 2040,
+      "vote_count": 2042,
       "physical_dates": {
         "GB": "2026-10-12",
         "US": "2026-09-22"
@@ -990,8 +1010,8 @@
         "Documentary"
       ],
       "popularity": 5.95,
-      "vote_average": 7.2,
-      "vote_count": 324,
+      "vote_average": 7.3,
+      "vote_count": 325,
       "physical_dates": {
         "US": "2026-10-06"
       },
@@ -1013,7 +1033,7 @@
       ],
       "popularity": 25.48,
       "vote_average": 7.2,
-      "vote_count": 1145,
+      "vote_count": 1146,
       "physical_dates": {
         "GB": "2026-10-05"
       },
@@ -1293,7 +1313,7 @@
       ],
       "popularity": 32.16,
       "vote_average": 9.0,
-      "vote_count": 553,
+      "vote_count": 554,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1315,7 +1335,7 @@
       ],
       "popularity": 22.75,
       "vote_average": 6.6,
-      "vote_count": 2847,
+      "vote_count": 2848,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1382,7 +1402,7 @@
       ],
       "popularity": 52.37,
       "vote_average": 8.1,
-      "vote_count": 7027,
+      "vote_count": 7030,
       "physical_dates": {
         "GB": "2026-09-07",
         "US": "2026-07-14"
@@ -1488,7 +1508,7 @@
       ],
       "popularity": 28.57,
       "vote_average": 7.4,
-      "vote_count": 4217,
+      "vote_count": 4218,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1606,27 +1626,6 @@
       "trailer_key": "FtsthiWpcAQ"
     },
     {
-      "id": 1178602,
-      "title": "Miroirs No. 3",
-      "year": "2025",
-      "first_release_date": "2025-05-17",
-      "overview": "After a car crash kills her boyfriend, piano student Laura is taken in by Betty, who witnessed the accident. Living with Betty's family brings comfort, but Laura starts questioning their intentions as time passes.",
-      "original_language": "de",
-      "poster_path": "/eGIcN5rKzULEQAOQuNImOe2hK64.jpg",
-      "backdrop_path": "/sBmk1aaiepcBfC3l5NpEsdEoawP.jpg",
-      "genre_names": [
-        "Drama",
-        "Mystery"
-      ],
-      "popularity": 1.68,
-      "vote_average": 6.7,
-      "vote_count": 68,
-      "physical_dates": {
-        "US": "2026-08-25"
-      },
-      "trailer_key": "PqNG8EWydW0"
-    },
-    {
       "id": 1399525,
       "title": "Rose of Nevada",
       "year": "2025",
@@ -1706,7 +1705,7 @@
       ],
       "popularity": 65.25,
       "vote_average": 8.6,
-      "vote_count": 9322,
+      "vote_count": 9325,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1748,7 +1747,7 @@
       ],
       "popularity": 28.8,
       "vote_average": 8.5,
-      "vote_count": 4912,
+      "vote_count": 4913,
       "physical_dates": {
         "GB": "2026-08-10",
         "US": "2026-07-14"
@@ -1790,7 +1789,7 @@
       ],
       "popularity": 14.93,
       "vote_average": 7.0,
-      "vote_count": 2657,
+      "vote_count": 2659,
       "physical_dates": {
         "GB": "2026-08-03",
         "US": "2026-07-28"
@@ -1839,6 +1838,27 @@
         "US": "2026-07-28"
       },
       "trailer_key": "qGyIEis2T2o"
+    },
+    {
+      "id": 1525909,
+      "title": "Keeping Company",
+      "year": "2025",
+      "first_release_date": "2025-10-01",
+      "overview": "A diary.exe of her pixelf- isolation echoes through Robbie's webcam.",
+      "original_language": "en",
+      "poster_path": "/l1yxG7See9ENzPSFABzdFI1gh4t.jpg",
+      "backdrop_path": "/9dd5akfX4CpKAKyOiq7kC2eyNTY.jpg",
+      "genre_names": [
+        "Horror",
+        "Thriller"
+      ],
+      "popularity": 3.4,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "physical_dates": {
+        "US": "2026-07-15"
+      },
+      "trailer_key": null
     },
     {
       "id": 1304313,
@@ -1898,7 +1918,7 @@
       ],
       "popularity": 17.58,
       "vote_average": 6.9,
-      "vote_count": 2230,
+      "vote_count": 2231,
       "physical_dates": {
         "GB": "2026-07-13",
         "US": "2026-07-07"
@@ -1921,7 +1941,7 @@
       ],
       "popularity": 4.31,
       "vote_average": 6.5,
-      "vote_count": 376,
+      "vote_count": 378,
       "physical_dates": {
         "ES": "2026-07-13"
       },
@@ -1987,7 +2007,7 @@
       ],
       "popularity": 12.41,
       "vote_average": 7.0,
-      "vote_count": 1551,
+      "vote_count": 1552,
       "physical_dates": {
         "US": "2026-06-30"
       },
@@ -2212,6 +2232,27 @@
         "US": "2026-06-09"
       },
       "trailer_key": "dzm05nTpiXs"
+    },
+    {
+      "id": 1566567,
+      "title": "CarousHELL 4",
+      "year": "2026",
+      "first_release_date": "2026-06-09",
+      "overview": "In the fourth part of the CarousHELL saga, Duke tries to help Robbie understand growing up isn't scary. On a father/son vacation to a cabin in the woods, Robbie finds the Nekkomeownicon and tries to speak to his late mother. But these words are instead heard by The Leviathan and its demon horde.",
+      "original_language": "en",
+      "poster_path": "/9tQXLwB4fE2wWfI9ylAHP7EoDJO.jpg",
+      "backdrop_path": "/t9RfrSnwSYAQVFNRrlVYW3LF2nd.jpg",
+      "genre_names": [
+        "Comedy",
+        "Horror"
+      ],
+      "popularity": 2.12,
+      "vote_average": 10.0,
+      "vote_count": 1,
+      "physical_dates": {
+        "US": "2026-06-09"
+      },
+      "trailer_key": "Aw213eIPNbc"
     },
     {
       "id": 467905,
@@ -2491,7 +2532,7 @@
       ],
       "popularity": 13.04,
       "vote_average": 7.0,
-      "vote_count": 2611,
+      "vote_count": 2612,
       "physical_dates": {
         "GB": "2026-05-04",
         "US": "2026-04-21"
@@ -2562,28 +2603,6 @@
         "US": "2026-04-28"
       },
       "trailer_key": "Sh8yqcozfn8"
-    },
-    {
-      "id": 1215020,
-      "title": "American Sweatshop",
-      "year": "2025",
-      "first_release_date": "2025-03-08",
-      "overview": "A content moderator is tasked with purging offensive media from the internet. When she witnesses a crime in a video, she is lured away from the safety of her keyboard as she obsessively seeks to hold someone accountable.",
-      "original_language": "en",
-      "poster_path": "/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
-      "backdrop_path": "/y8vFE8zsOJkUud6ea0uVaOVPo6y.jpg",
-      "genre_names": [
-        "Thriller",
-        "Mystery",
-        "Drama"
-      ],
-      "popularity": 1.99,
-      "vote_average": 5.5,
-      "vote_count": 117,
-      "physical_dates": {
-        "US": "2026-04-28"
-      },
-      "trailer_key": "rirjAma12hA"
     },
     {
       "id": 1290821,
@@ -2887,7 +2906,7 @@
       ],
       "popularity": 25.1,
       "vote_average": 7.2,
-      "vote_count": 3480,
+      "vote_count": 3481,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3068,27 +3087,6 @@
         "US": "2026-03-03"
       },
       "trailer_key": "vRE6Iobir8k"
-    },
-    {
-      "id": 1306400,
-      "title": "Merrily We Roll Along",
-      "year": "2025",
-      "first_release_date": "2025-10-12",
-      "overview": "Franklin Shepard is a talented Broadway composer who abandons his theater career and all his friends in New York in order to produce films in Los Angeles. The story begins at the height of his Hollywood fame and moves backwards in time, showing snapshots of the most important moments in Frank’s life that shaped the man he is today. (A live recording of the 2024 Tony Award-winning Broadway revival of Stephen Sondheim and George Furth's musical, filmed at the Hudson Theatre in New York City.)",
-      "original_language": "en",
-      "poster_path": "/8h3uNPMdQKr7ffwAjU0aURFqIK.jpg",
-      "backdrop_path": "/tD9gHDBMUQaw07LKppyNnAWaK1y.jpg",
-      "genre_names": [
-        "Comedy",
-        "Music"
-      ],
-      "popularity": 1.79,
-      "vote_average": 6.9,
-      "vote_count": 27,
-      "physical_dates": {
-        "US": "2026-03-03"
-      },
-      "trailer_key": "Ams0ROhWX0w"
     },
     {
       "id": 801937,
@@ -3361,7 +3359,7 @@
       ],
       "popularity": 12.8,
       "vote_average": 7.3,
-      "vote_count": 2744,
+      "vote_count": 2746,
       "physical_dates": {
         "GB": "2026-02-09",
         "US": "2025-12-23"
@@ -3494,7 +3492,7 @@
       ],
       "popularity": 20.08,
       "vote_average": 7.3,
-      "vote_count": 4705,
+      "vote_count": 4706,
       "physical_dates": {
         "GB": "2026-01-26",
         "US": "2026-01-20"
@@ -3713,7 +3711,7 @@
       ],
       "popularity": 10.6,
       "vote_average": 6.8,
-      "vote_count": 2240,
+      "vote_count": 2242,
       "physical_dates": {
         "US": "2025-12-23"
       },
@@ -3761,6 +3759,26 @@
         "US": "2025-12-23"
       },
       "trailer_key": "xdKP22EaAuU"
+    },
+    {
+      "id": 1601090,
+      "title": "What is an Ocean… Reconnecting the Cast and Crew of Cloud Atlas",
+      "year": "2025",
+      "first_release_date": "2025-12-23",
+      "overview": "A unique feature-length retrospective documentary bringing together the directors, author David Mitchell, and key cast and crew - including Tom Hanks, Hugh Grant, and Susan Sarandon - to share new reflections and untold stories from the making of Cloud Atlas. The film celebrates the artistry, collaboration, and enduring impact of the Wachowskis and Tom Tykwer's visionary production.",
+      "original_language": "en",
+      "poster_path": "/tw7aQ17lYfZ7Vmi7lNaWIPW0V9F.jpg",
+      "backdrop_path": null,
+      "genre_names": [
+        "Documentary"
+      ],
+      "popularity": 2.37,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "physical_dates": {
+        "US": "2025-12-23"
+      },
+      "trailer_key": null
     },
     {
       "id": 1246049,
