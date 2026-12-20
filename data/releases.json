@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T10:55:29Z",
+  "generated_at": "2026-12-20T20:37:03Z",
   "status": "ready",
   "source": "TMDb",
   "note": "Recent original films only; physical DVD/Blu-ray/UHD release dates in selected countries. Individual disc formats and stock are not verified.",
@@ -32,7 +32,7 @@
       ],
       "popularity": 246.56,
       "vote_average": 8.4,
-      "vote_count": 7715,
+      "vote_count": 7731,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -54,8 +54,8 @@
         "Adventure"
       ],
       "popularity": 78.53,
-      "vote_average": 7.9,
-      "vote_count": 43,
+      "vote_average": 8.0,
+      "vote_count": 46,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -99,7 +99,7 @@
       ],
       "popularity": 12.95,
       "vote_average": 6.2,
-      "vote_count": 468,
+      "vote_count": 470,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -122,7 +122,7 @@
       ],
       "popularity": 10.9,
       "vote_average": 6.8,
-      "vote_count": 156,
+      "vote_count": 157,
       "physical_dates": {
         "US": "2026-12-15"
       },
@@ -144,7 +144,7 @@
       ],
       "popularity": 16.55,
       "vote_average": 6.7,
-      "vote_count": 389,
+      "vote_count": 390,
       "physical_dates": {
         "US": "2026-12-08"
       },
@@ -231,7 +231,7 @@
       ],
       "popularity": 30.45,
       "vote_average": 8.1,
-      "vote_count": 1724,
+      "vote_count": 1731,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-12-01"
@@ -254,7 +254,7 @@
       ],
       "popularity": 24.7,
       "vote_average": 7.1,
-      "vote_count": 1313,
+      "vote_count": 1315,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -275,7 +275,7 @@
       ],
       "popularity": 24.64,
       "vote_average": 7.6,
-      "vote_count": 1179,
+      "vote_count": 1180,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -340,7 +340,7 @@
       ],
       "popularity": 10.47,
       "vote_average": 6.5,
-      "vote_count": 319,
+      "vote_count": 321,
       "physical_dates": {
         "GB": "2026-11-30",
         "US": "2026-10-20"
@@ -452,6 +452,26 @@
       "trailer_key": "Fwre-0u2vwk"
     },
     {
+      "id": 1860278,
+      "title": "Through the Looking Glass: An Interview with Kôichi Imaizumi",
+      "year": "2026",
+      "first_release_date": "2026-11-24",
+      "overview": "An interview with actor Kôichi Imaizumi about his work on \"Birthday\" (aka \"Molester's Train: Nasty Behavior\") (bonus feature on the \"Films of Hisayasu Satô: Volume 5\" Blu-ray set released by Vinegar Syndrome).",
+      "original_language": "en",
+      "poster_path": "/oCOl9Z8DUcvD4TNyKeFQmUASU7z.jpg",
+      "backdrop_path": null,
+      "genre_names": [
+        "Documentary"
+      ],
+      "popularity": 2.27,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "physical_dates": {
+        "US": "2026-11-24"
+      },
+      "trailer_key": null
+    },
+    {
       "id": 1422011,
       "title": "It Ends",
       "year": "2025",
@@ -501,7 +521,7 @@
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "original_language": "en",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "genre_names": [
         "Adventure",
         "Action",
@@ -509,7 +529,7 @@
       ],
       "popularity": 137.38,
       "vote_average": 8.0,
-      "vote_count": 6172,
+      "vote_count": 6178,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -529,7 +549,7 @@
       ],
       "popularity": 23.88,
       "vote_average": 7.2,
-      "vote_count": 983,
+      "vote_count": 984,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -592,8 +612,8 @@
         "Science Fiction"
       ],
       "popularity": 4.91,
-      "vote_average": 7.4,
-      "vote_count": 788,
+      "vote_average": 7.5,
+      "vote_count": 789,
       "physical_dates": {
         "GB": "2026-11-16"
       },
@@ -636,7 +656,7 @@
       ],
       "popularity": 20.5,
       "vote_average": 7.9,
-      "vote_count": 3453,
+      "vote_count": 3454,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-11-03"
@@ -659,7 +679,7 @@
       ],
       "popularity": 8.64,
       "vote_average": 7.2,
-      "vote_count": 864,
+      "vote_count": 866,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-07-14"
@@ -682,7 +702,7 @@
       ],
       "popularity": 31.08,
       "vote_average": 6.9,
-      "vote_count": 2795,
+      "vote_count": 2802,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -726,7 +746,7 @@
       ],
       "popularity": 29.35,
       "vote_average": 8.9,
-      "vote_count": 1526,
+      "vote_count": 1528,
       "physical_dates": {
         "GB": "2026-11-02",
         "US": "2026-11-03"
@@ -792,7 +812,7 @@
       ],
       "popularity": 17.12,
       "vote_average": 7.6,
-      "vote_count": 4210,
+      "vote_count": 4212,
       "physical_dates": {
         "GB": "2026-10-26",
         "US": "2026-10-27"
@@ -837,7 +857,7 @@
       ],
       "popularity": 5.05,
       "vote_average": 6.0,
-      "vote_count": 782,
+      "vote_count": 783,
       "physical_dates": {
         "GB": "2026-10-26"
       },
@@ -881,7 +901,7 @@
       ],
       "popularity": 15.71,
       "vote_average": 7.0,
-      "vote_count": 2446,
+      "vote_count": 2448,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -903,7 +923,7 @@
       ],
       "popularity": 7.81,
       "vote_average": 6.4,
-      "vote_count": 735,
+      "vote_count": 736,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -965,7 +985,7 @@
       ],
       "popularity": 15.86,
       "vote_average": 7.5,
-      "vote_count": 2046,
+      "vote_count": 2052,
       "physical_dates": {
         "GB": "2026-10-12",
         "US": "2026-09-22"
@@ -1011,7 +1031,7 @@
       ],
       "popularity": 5.49,
       "vote_average": 7.3,
-      "vote_count": 326,
+      "vote_count": 327,
       "physical_dates": {
         "US": "2026-10-06"
       },
@@ -1033,7 +1053,7 @@
       ],
       "popularity": 23.46,
       "vote_average": 7.2,
-      "vote_count": 1156,
+      "vote_count": 1159,
       "physical_dates": {
         "GB": "2026-10-05"
       },
@@ -1204,7 +1224,7 @@
       ],
       "popularity": 6.92,
       "vote_average": 7.1,
-      "vote_count": 1007,
+      "vote_count": 1008,
       "physical_dates": {
         "GB": "2026-09-21"
       },
@@ -1247,8 +1267,8 @@
         "Comedy"
       ],
       "popularity": 4.61,
-      "vote_average": 5.1,
-      "vote_count": 74,
+      "vote_average": 5.0,
+      "vote_count": 75,
       "physical_dates": {
         "US": "2026-09-15"
       },
@@ -1290,7 +1310,7 @@
       ],
       "popularity": 4.78,
       "vote_average": 6.5,
-      "vote_count": 290,
+      "vote_count": 291,
       "physical_dates": {
         "GB": "2026-09-14"
       },
@@ -1333,7 +1353,7 @@
       ],
       "popularity": 33.73,
       "vote_average": 9.0,
-      "vote_count": 558,
+      "vote_count": 559,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1355,7 +1375,7 @@
       ],
       "popularity": 23.1,
       "vote_average": 6.6,
-      "vote_count": 2856,
+      "vote_count": 2857,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1379,7 +1399,7 @@
       ],
       "popularity": 20.99,
       "vote_average": 7.5,
-      "vote_count": 1475,
+      "vote_count": 1478,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1422,7 +1442,7 @@
       ],
       "popularity": 54.39,
       "vote_average": 8.1,
-      "vote_count": 7053,
+      "vote_count": 7058,
       "physical_dates": {
         "GB": "2026-09-07",
         "US": "2026-07-14"
@@ -1528,7 +1548,7 @@
       ],
       "popularity": 31.37,
       "vote_average": 7.4,
-      "vote_count": 4234,
+      "vote_count": 4236,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1550,7 +1570,7 @@
       ],
       "popularity": 24.16,
       "vote_average": 7.4,
-      "vote_count": 2127,
+      "vote_count": 2131,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1572,7 +1592,7 @@
       ],
       "popularity": 16.17,
       "vote_average": 7.8,
-      "vote_count": 2039,
+      "vote_count": 2040,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1725,7 +1745,7 @@
       ],
       "popularity": 65.19,
       "vote_average": 8.6,
-      "vote_count": 9342,
+      "vote_count": 9349,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1746,7 +1766,7 @@
       ],
       "popularity": 10.78,
       "vote_average": 6.8,
-      "vote_count": 1162,
+      "vote_count": 1163,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1767,7 +1787,7 @@
       ],
       "popularity": 28.3,
       "vote_average": 8.5,
-      "vote_count": 4919,
+      "vote_count": 4929,
       "physical_dates": {
         "GB": "2026-08-10",
         "US": "2026-07-14"
@@ -1917,7 +1937,7 @@
       ],
       "popularity": 18.5,
       "vote_average": 6.9,
-      "vote_count": 2244,
+      "vote_count": 2247,
       "physical_dates": {
         "GB": "2026-07-13",
         "US": "2026-07-07"
@@ -1962,7 +1982,7 @@
       ],
       "popularity": 7.41,
       "vote_average": 6.9,
-      "vote_count": 1286,
+      "vote_count": 1287,
       "physical_dates": {
         "GB": "2026-07-06",
         "US": "2026-06-30"
@@ -1985,7 +2005,7 @@
       ],
       "popularity": 5.11,
       "vote_average": 6.1,
-      "vote_count": 426,
+      "vote_count": 427,
       "physical_dates": {
         "GB": "2026-07-06"
       },
@@ -2006,7 +2026,7 @@
       ],
       "popularity": 12.97,
       "vote_average": 7.0,
-      "vote_count": 1555,
+      "vote_count": 1557,
       "physical_dates": {
         "US": "2026-06-30"
       },
@@ -2029,7 +2049,7 @@
       ],
       "popularity": 6.17,
       "vote_average": 7.1,
-      "vote_count": 751,
+      "vote_count": 752,
       "physical_dates": {
         "US": "2026-06-30"
       },
@@ -2072,7 +2092,7 @@
       ],
       "popularity": 12.69,
       "vote_average": 7.5,
-      "vote_count": 1895,
+      "vote_count": 1897,
       "physical_dates": {
         "GB": "2026-06-22",
         "US": "2026-06-16"
@@ -2118,7 +2138,7 @@
       ],
       "popularity": 23.67,
       "vote_average": 8.1,
-      "vote_count": 4084,
+      "vote_count": 4085,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2140,7 +2160,7 @@
       ],
       "popularity": 14.39,
       "vote_average": 6.2,
-      "vote_count": 1498,
+      "vote_count": 1499,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2160,8 +2180,8 @@
         "Comedy"
       ],
       "popularity": 3.81,
-      "vote_average": 7.3,
-      "vote_count": 132,
+      "vote_average": 7.2,
+      "vote_count": 133,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2247,7 +2267,7 @@
       ],
       "popularity": 9.21,
       "vote_average": 6.8,
-      "vote_count": 938,
+      "vote_count": 940,
       "physical_dates": {
         "GB": "2026-06-08"
       },
@@ -2292,7 +2312,7 @@
       ],
       "popularity": 19.24,
       "vote_average": 8.1,
-      "vote_count": 2624,
+      "vote_count": 2627,
       "physical_dates": {
         "US": "2026-06-02"
       },
@@ -2314,7 +2334,7 @@
       ],
       "popularity": 27.66,
       "vote_average": 7.6,
-      "vote_count": 4846,
+      "vote_count": 4848,
       "physical_dates": {
         "GB": "2026-06-01",
         "US": "2026-05-19"
@@ -2347,7 +2367,7 @@
       "title": "Pitfall",
       "year": "2025",
       "first_release_date": "2025-05-29",
-      "overview": "After a young man is separated from his friends in the woods, he falls into a ten-foot deep pit of spikes, impaling him through his leg and leaving him trapped. He quickly learns that his fall was not an accident.",
+      "overview": "Separated from his friends in the woods, a young man falls into a spike-filled pit and becomes trapped, only to discover that his fall was deliberately orchestrated.",
       "original_language": "en",
       "poster_path": "/kIwc4DgHpAQwEKBB6bPEsCRHnNB.jpg",
       "backdrop_path": "/ldCs9t4DpbiHRPA8gOe66OzmVEy.jpg",
@@ -2531,7 +2551,7 @@
       ],
       "popularity": 12.78,
       "vote_average": 7.0,
-      "vote_count": 2614,
+      "vote_count": 2617,
       "physical_dates": {
         "GB": "2026-05-04",
         "US": "2026-04-21"
@@ -2619,7 +2639,7 @@
       ],
       "popularity": 18.83,
       "vote_average": 7.7,
-      "vote_count": 2114,
+      "vote_count": 2116,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2665,7 +2685,7 @@
       ],
       "popularity": 10.21,
       "vote_average": 7.1,
-      "vote_count": 1310,
+      "vote_count": 1314,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2729,7 +2749,7 @@
       ],
       "popularity": 8.0,
       "vote_average": 6.1,
-      "vote_count": 734,
+      "vote_count": 735,
       "physical_dates": {
         "GB": "2026-04-20"
       },
@@ -2774,7 +2794,7 @@
       ],
       "popularity": 9.65,
       "vote_average": 7.0,
-      "vote_count": 1883,
+      "vote_count": 1887,
       "physical_dates": {
         "US": "2026-04-07"
       },
@@ -2816,7 +2836,7 @@
       ],
       "popularity": 13.53,
       "vote_average": 7.4,
-      "vote_count": 2537,
+      "vote_count": 2541,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -2905,7 +2925,7 @@
       ],
       "popularity": 24.45,
       "vote_average": 7.2,
-      "vote_count": 3491,
+      "vote_count": 3493,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3017,7 +3037,7 @@
       ],
       "popularity": 28.3,
       "vote_average": 7.7,
-      "vote_count": 3801,
+      "vote_count": 3805,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3039,7 +3059,7 @@
       ],
       "popularity": 10.73,
       "vote_average": 6.7,
-      "vote_count": 2200,
+      "vote_count": 2202,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3060,7 +3080,7 @@
       ],
       "popularity": 10.49,
       "vote_average": 7.7,
-      "vote_count": 1833,
+      "vote_count": 1835,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3168,7 +3188,7 @@
       ],
       "popularity": 13.93,
       "vote_average": 7.8,
-      "vote_count": 4017,
+      "vote_count": 4018,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -3190,7 +3210,7 @@
       ],
       "popularity": 6.9,
       "vote_average": 7.3,
-      "vote_count": 991,
+      "vote_count": 992,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -3232,7 +3252,7 @@
       ],
       "popularity": 5.29,
       "vote_average": 7.7,
-      "vote_count": 1133,
+      "vote_count": 1136,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -3358,7 +3378,7 @@
       ],
       "popularity": 11.89,
       "vote_average": 7.3,
-      "vote_count": 2752,
+      "vote_count": 2756,
       "physical_dates": {
         "GB": "2026-02-09",
         "US": "2025-12-23"
@@ -3380,7 +3400,7 @@
       ],
       "popularity": 5.17,
       "vote_average": 5.7,
-      "vote_count": 398,
+      "vote_count": 399,
       "physical_dates": {
         "GB": "2026-02-09",
         "US": "2026-01-20"
@@ -3476,6 +3496,26 @@
       "trailer_key": "ATWWvQjibks"
     },
     {
+      "id": 1625048,
+      "title": "Lost in the Bedroom: An interview with Kyôko Nakamura",
+      "year": "2026",
+      "first_release_date": "2026-01-27",
+      "overview": "An interview with actress Kyôko Nakamura about her role in \"An Aria on Gazes\" (bonus feature on the \"An Aria on Gazes\" Bluray released by Vinegar Syndrome).",
+      "original_language": "en",
+      "poster_path": "/sbfgsDvYNYU4N81ey8AScmBKmpu.jpg",
+      "backdrop_path": null,
+      "genre_names": [
+        "Documentary"
+      ],
+      "popularity": 2.21,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "physical_dates": {
+        "US": "2026-01-27"
+      },
+      "trailer_key": null
+    },
+    {
       "id": 1054867,
       "title": "One Battle After Another",
       "year": "2025",
@@ -3491,7 +3531,7 @@
       ],
       "popularity": 19.49,
       "vote_average": 7.3,
-      "vote_count": 4717,
+      "vote_count": 4720,
       "physical_dates": {
         "GB": "2026-01-26",
         "US": "2026-01-20"
@@ -3710,7 +3750,7 @@
       ],
       "popularity": 9.83,
       "vote_average": 6.8,
-      "vote_count": 2244,
+      "vote_count": 2245,
       "physical_dates": {
         "US": "2025-12-23"
       },
@@ -3731,7 +3771,7 @@
       ],
       "popularity": 6.72,
       "vote_average": 6.6,
-      "vote_count": 1466,
+      "vote_count": 1467,
       "physical_dates": {
         "US": "2025-12-23"
       },
