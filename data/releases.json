@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T12:27:16Z",
+  "generated_at": "2026-12-23T21:59:31Z",
   "status": "ready",
   "source": "TMDb",
   "note": "Recent original films only; physical DVD/Blu-ray/UHD release dates in selected countries. Individual disc formats and stock are not verified.",
@@ -76,7 +76,7 @@
       ],
       "popularity": 253.87,
       "vote_average": 8.4,
-      "vote_count": 7825,
+      "vote_count": 7830,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -121,7 +121,7 @@
       ],
       "popularity": 24.01,
       "vote_average": 7.0,
-      "vote_count": 903,
+      "vote_count": 904,
       "physical_dates": {
         "US": "2026-12-15"
       },
@@ -186,8 +186,8 @@
         "Thriller"
       ],
       "popularity": 9.5,
-      "vote_average": 6.8,
-      "vote_count": 158,
+      "vote_average": 6.9,
+      "vote_count": 159,
       "physical_dates": {
         "US": "2026-12-15"
       },
@@ -297,7 +297,7 @@
       ],
       "popularity": 26.82,
       "vote_average": 7.6,
-      "vote_count": 1189,
+      "vote_count": 1190,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -319,7 +319,7 @@
       ],
       "popularity": 24.39,
       "vote_average": 7.1,
-      "vote_count": 1332,
+      "vote_count": 1333,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -365,7 +365,7 @@
       ],
       "popularity": 16.24,
       "vote_average": 7.1,
-      "vote_count": 484,
+      "vote_count": 485,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -390,6 +390,28 @@
         "US": "2026-12-01"
       },
       "trailer_key": "hLhsAThjo4c"
+    },
+    {
+      "id": 1760194,
+      "title": "Optimus Prime Awakening",
+      "year": "2026",
+      "first_release_date": "2026-09-17",
+      "overview": "After his death, Optimus Prime faces a spiritual trial in the afterlife.",
+      "original_language": "en",
+      "poster_path": "/9oD6JFK8tiys3nUgN9pHHY5OMcR.jpg",
+      "backdrop_path": "/xpHOtAIpLw5p2tIqyXjkiPFVrLv.jpg",
+      "genre_names": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
+      "popularity": 2.59,
+      "vote_average": 8.0,
+      "vote_count": 12,
+      "physical_dates": {
+        "US": "2026-12-01"
+      },
+      "trailer_key": null
     },
     {
       "id": 1433367,
@@ -635,7 +657,7 @@
       ],
       "popularity": 142.47,
       "vote_average": 8.0,
-      "vote_count": 6265,
+      "vote_count": 6273,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -657,7 +679,7 @@
       ],
       "popularity": 31.74,
       "vote_average": 8.1,
-      "vote_count": 991,
+      "vote_count": 992,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -682,26 +704,6 @@
         "US": "2026-11-17"
       },
       "trailer_key": "Krs0VDIjhmE"
-    },
-    {
-      "id": 1771194,
-      "title": "Hook: Never, Never Ending",
-      "year": "2026",
-      "first_release_date": "2026-11-17",
-      "overview": "Straight from the set of HOOK, this hour-long documentary features never before seen behind the scenes footage.  Relive the adventure of creating this beloved film that has become a cult classic with extraordinary access to access to Steven Spielberg, Robin Williams, Dustin Hoffman, Julia Roberts, and the crew through interviews and footage captured during production, as well as Steven Spielberg’s home movies.  Experience the triumph and trials of making HOOK in a thrilling and nostalgic time capsule that audiences will treasure.",
-      "original_language": "en",
-      "poster_path": "/gMMEE199snarnjwBGtTow5jMUG7.jpg",
-      "backdrop_path": "/kucifJyQOd0v0NwHSmNZjX9i65x.jpg",
-      "genre_names": [
-        "Documentary"
-      ],
-      "popularity": 2.12,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "physical_dates": {
-        "US": "2026-11-17"
-      },
-      "trailer_key": "9e9V9VV-0B8"
     },
     {
       "id": 1564614,
@@ -784,7 +786,7 @@
       ],
       "popularity": 20.7,
       "vote_average": 7.9,
-      "vote_count": 3463,
+      "vote_count": 3464,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-11-03"
@@ -830,7 +832,7 @@
       ],
       "popularity": 33.29,
       "vote_average": 6.9,
-      "vote_count": 2827,
+      "vote_count": 2832,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -874,7 +876,7 @@
       ],
       "popularity": 31.93,
       "vote_average": 8.9,
-      "vote_count": 1537,
+      "vote_count": 1541,
       "physical_dates": {
         "GB": "2026-11-02",
         "US": "2026-11-03"
@@ -940,7 +942,7 @@
       ],
       "popularity": 16.37,
       "vote_average": 7.6,
-      "vote_count": 4225,
+      "vote_count": 4226,
       "physical_dates": {
         "GB": "2026-10-26",
         "US": "2026-10-27"
@@ -985,7 +987,7 @@
       ],
       "popularity": 5.9,
       "vote_average": 6.0,
-      "vote_count": 784,
+      "vote_count": 785,
       "physical_dates": {
         "GB": "2026-10-26"
       },
@@ -1051,7 +1053,7 @@
       ],
       "popularity": 7.19,
       "vote_average": 6.4,
-      "vote_count": 739,
+      "vote_count": 740,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -1100,6 +1102,27 @@
       "trailer_key": "wc2UjmPzN8c"
     },
     {
+      "id": 1401211,
+      "title": "Tropical Fractals",
+      "year": "2026",
+      "first_release_date": "2026-05-07",
+      "overview": "On an interstellar journey, a group of scientists studies the last living vestiges of Earth. The artificial intelligence, Museo, becomes a portal to the crew’s diaries and a fragmented archive of humanity. On Earth, the one believed to be the last of the humans traverses a ruined planet that is slowly recovering, little by little, from the apocalypse it endured.",
+      "original_language": "pt",
+      "poster_path": "/puhaArOoVO9ZdIGeRsJXw2AfrrQ.jpg",
+      "backdrop_path": "/1dY3cwLu6tg2DSLvTN1ojta0Xzo.jpg",
+      "genre_names": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "popularity": 2.49,
+      "vote_average": 0.0,
+      "vote_count": 0,
+      "physical_dates": {
+        "US": "2026-10-14"
+      },
+      "trailer_key": "zpEBDPET7cA"
+    },
+    {
       "id": 1212763,
       "title": "Evil Dead Burn",
       "year": "2026",
@@ -1113,7 +1136,7 @@
       ],
       "popularity": 17.1,
       "vote_average": 7.5,
-      "vote_count": 2059,
+      "vote_count": 2060,
       "physical_dates": {
         "GB": "2026-10-12",
         "US": "2026-09-22"
@@ -1479,7 +1502,7 @@
       ],
       "popularity": 35.41,
       "vote_average": 9.0,
-      "vote_count": 562,
+      "vote_count": 563,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1501,7 +1524,7 @@
       ],
       "popularity": 26.0,
       "vote_average": 6.6,
-      "vote_count": 2873,
+      "vote_count": 2876,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1568,7 +1591,7 @@
       ],
       "popularity": 60.33,
       "vote_average": 8.1,
-      "vote_count": 7103,
+      "vote_count": 7107,
       "physical_dates": {
         "GB": "2026-09-07",
         "US": "2026-07-14"
@@ -1654,7 +1677,7 @@
       ],
       "popularity": 34.79,
       "vote_average": 7.4,
-      "vote_count": 4256,
+      "vote_count": 4259,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1676,7 +1699,7 @@
       ],
       "popularity": 23.13,
       "vote_average": 7.4,
-      "vote_count": 2138,
+      "vote_count": 2140,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1698,7 +1721,7 @@
       ],
       "popularity": 17.98,
       "vote_average": 7.8,
-      "vote_count": 2052,
+      "vote_count": 2054,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1748,28 +1771,6 @@
         "US": "2026-08-25"
       },
       "trailer_key": "U9OkHjOnQPg"
-    },
-    {
-      "id": 1020414,
-      "title": "Peter Pan's Neverland Nightmare",
-      "year": "2025",
-      "first_release_date": "2025-01-13",
-      "overview": "Wendy Darling strikes out in an attempt to rescue her brother Michael from the clutches of the evil Peter Pan who intends to send him to Neverland. Along the way she meets a twisted Tinkerbell, who is hooked on what she thinks is fairy dust.",
-      "original_language": "en",
-      "poster_path": "/rhTG3gMlJa0nFlOS7WNKUJ2EDro.jpg",
-      "backdrop_path": "/w3R8LTPU3ocl6oXuNkXmqw5bIFi.jpg",
-      "genre_names": [
-        "Horror",
-        "Thriller",
-        "Fantasy"
-      ],
-      "popularity": 2.43,
-      "vote_average": 5.7,
-      "vote_count": 259,
-      "physical_dates": {
-        "US": "2026-08-25"
-      },
-      "trailer_key": "FtsthiWpcAQ"
     },
     {
       "id": 1399525,
@@ -1851,7 +1852,7 @@
       ],
       "popularity": 73.53,
       "vote_average": 8.6,
-      "vote_count": 9404,
+      "vote_count": 9410,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1872,7 +1873,7 @@
       ],
       "popularity": 9.87,
       "vote_average": 6.8,
-      "vote_count": 1171,
+      "vote_count": 1173,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1893,7 +1894,7 @@
       ],
       "popularity": 31.32,
       "vote_average": 8.5,
-      "vote_count": 4941,
+      "vote_count": 4943,
       "physical_dates": {
         "GB": "2026-08-10",
         "US": "2026-07-14"
@@ -1935,7 +1936,7 @@
       ],
       "popularity": 14.71,
       "vote_average": 7.0,
-      "vote_count": 2666,
+      "vote_count": 2667,
       "physical_dates": {
         "GB": "2026-08-03",
         "US": "2026-07-28"
@@ -1958,7 +1959,7 @@
       ],
       "popularity": 17.7,
       "vote_average": 7.7,
-      "vote_count": 2899,
+      "vote_count": 2900,
       "physical_dates": {
         "US": "2026-07-28"
       },
@@ -1985,27 +1986,6 @@
       "trailer_key": "4U5Zb0fqimA"
     },
     {
-      "id": 1525909,
-      "title": "Keeping Company",
-      "year": "2025",
-      "first_release_date": "2025-10-01",
-      "overview": "A diary.exe of her pixelf- isolation echoes through Robbie's webcam.",
-      "original_language": "en",
-      "poster_path": "/l1yxG7See9ENzPSFABzdFI1gh4t.jpg",
-      "backdrop_path": "/9dd5akfX4CpKAKyOiq7kC2eyNTY.jpg",
-      "genre_names": [
-        "Horror",
-        "Thriller"
-      ],
-      "popularity": 2.22,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "physical_dates": {
-        "US": "2026-07-15"
-      },
-      "trailer_key": null
-    },
-    {
       "id": 1304313,
       "title": "Lee Cronin's The Mummy",
       "year": "2026",
@@ -2020,7 +2000,7 @@
       ],
       "popularity": 12.13,
       "vote_average": 7.8,
-      "vote_count": 2939,
+      "vote_count": 2941,
       "physical_dates": {
         "US": "2026-07-14"
       },
@@ -2065,7 +2045,7 @@
       ],
       "popularity": 4.25,
       "vote_average": 6.5,
-      "vote_count": 380,
+      "vote_count": 381,
       "physical_dates": {
         "ES": "2026-07-13"
       },
@@ -2087,7 +2067,7 @@
       ],
       "popularity": 8.75,
       "vote_average": 6.9,
-      "vote_count": 1294,
+      "vote_count": 1297,
       "physical_dates": {
         "GB": "2026-07-06",
         "US": "2026-06-30"
@@ -2110,7 +2090,7 @@
       ],
       "popularity": 4.43,
       "vote_average": 6.1,
-      "vote_count": 427,
+      "vote_count": 428,
       "physical_dates": {
         "GB": "2026-07-06"
       },
@@ -2243,7 +2223,7 @@
       ],
       "popularity": 25.03,
       "vote_average": 8.1,
-      "vote_count": 4097,
+      "vote_count": 4098,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2265,7 +2245,7 @@
       ],
       "popularity": 13.74,
       "vote_average": 6.2,
-      "vote_count": 1505,
+      "vote_count": 1506,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2286,7 +2266,7 @@
       ],
       "popularity": 4.2,
       "vote_average": 7.2,
-      "vote_count": 136,
+      "vote_count": 137,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2611,7 +2591,7 @@
       ],
       "popularity": 15.73,
       "vote_average": 8.0,
-      "vote_count": 1206,
+      "vote_count": 1207,
       "physical_dates": {
         "US": "2026-05-05"
       },
@@ -2632,7 +2612,7 @@
       ],
       "popularity": 13.41,
       "vote_average": 6.6,
-      "vote_count": 1502,
+      "vote_count": 1506,
       "physical_dates": {
         "US": "2026-05-05"
       },
@@ -2654,7 +2634,7 @@
       ],
       "popularity": 14.15,
       "vote_average": 7.0,
-      "vote_count": 2635,
+      "vote_count": 2636,
       "physical_dates": {
         "GB": "2026-05-04",
         "US": "2026-04-21"
@@ -2699,7 +2679,7 @@
       ],
       "popularity": 2.87,
       "vote_average": 6.2,
-      "vote_count": 110,
+      "vote_count": 111,
       "physical_dates": {
         "US": "2026-05-01"
       },
@@ -2764,7 +2744,7 @@
       ],
       "popularity": 14.27,
       "vote_average": 7.1,
-      "vote_count": 2039,
+      "vote_count": 2040,
       "physical_dates": {
         "GB": "2026-04-20",
         "US": "2026-04-21"
@@ -2788,7 +2768,7 @@
       ],
       "popularity": 10.88,
       "vote_average": 7.1,
-      "vote_count": 1326,
+      "vote_count": 1327,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2854,7 +2834,7 @@
       ],
       "popularity": 9.78,
       "vote_average": 7.0,
-      "vote_count": 1892,
+      "vote_count": 1895,
       "physical_dates": {
         "US": "2026-04-07"
       },
@@ -2896,7 +2876,7 @@
       ],
       "popularity": 15.35,
       "vote_average": 7.4,
-      "vote_count": 2553,
+      "vote_count": 2555,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -2985,7 +2965,7 @@
       ],
       "popularity": 24.19,
       "vote_average": 7.2,
-      "vote_count": 3501,
+      "vote_count": 3503,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3007,7 +2987,7 @@
       ],
       "popularity": 7.97,
       "vote_average": 5.8,
-      "vote_count": 1602,
+      "vote_count": 1603,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3028,7 +3008,7 @@
       ],
       "popularity": 7.59,
       "vote_average": 5.3,
-      "vote_count": 973,
+      "vote_count": 974,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3097,7 +3077,7 @@
       ],
       "popularity": 29.55,
       "vote_average": 7.7,
-      "vote_count": 3819,
+      "vote_count": 3820,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3118,7 +3098,7 @@
       ],
       "popularity": 11.33,
       "vote_average": 7.7,
-      "vote_count": 1840,
+      "vote_count": 1842,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3147,27 +3127,6 @@
       "trailer_key": "_iHJHYjq7XI"
     },
     {
-      "id": 1206008,
-      "title": "Ella McCay",
-      "year": "2025",
-      "first_release_date": "2025-12-09",
-      "overview": "An idealistic young politician juggles familial issues and a challenging work life while preparing to take over the job of her mentor, the state’s longtime incumbent governor.",
-      "original_language": "en",
-      "poster_path": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
-      "backdrop_path": "/9cd1zsxcOAcBW01WDOWz8EODTS0.jpg",
-      "genre_names": [
-        "Comedy",
-        "Drama"
-      ],
-      "popularity": 2.45,
-      "vote_average": 5.5,
-      "vote_count": 159,
-      "physical_dates": {
-        "US": "2026-03-03"
-      },
-      "trailer_key": "vRE6Iobir8k"
-    },
-    {
       "id": 801937,
       "title": "Silent Night, Deadly Night",
       "year": "2025",
@@ -3182,7 +3141,7 @@
       ],
       "popularity": 4.21,
       "vote_average": 6.6,
-      "vote_count": 246,
+      "vote_count": 247,
       "physical_dates": {
         "GB": "2026-03-02",
         "US": "2026-02-17"
@@ -3225,7 +3184,7 @@
       ],
       "popularity": 6.48,
       "vote_average": 7.3,
-      "vote_count": 1431,
+      "vote_count": 1432,
       "physical_dates": {
         "GB": "2026-02-23"
       },
@@ -3353,7 +3312,7 @@
       ],
       "popularity": 8.43,
       "vote_average": 6.5,
-      "vote_count": 1293,
+      "vote_count": 1294,
       "physical_dates": {
         "US": "2026-02-16"
       },
@@ -3374,7 +3333,7 @@
       ],
       "popularity": 4.81,
       "vote_average": 6.1,
-      "vote_count": 455,
+      "vote_count": 457,
       "physical_dates": {
         "GB": "2026-02-16"
       },
@@ -3532,28 +3491,6 @@
       "trailer_key": "K9QiCL3W-q8"
     },
     {
-      "id": 1379413,
-      "title": "Frontier Crucible",
-      "year": "2025",
-      "first_release_date": "2025-12-05",
-      "overview": "In 1870s Arizona Territory, a desperately needed wagon full of medical supplies falls victim to an Apache attack. The only man who can guide it through is Merrick Beckford, but in order to get there, he’ll need to enlist the help of a trio of dangerous outlaws hellbent on survival. When they accidentally kill an Apache scout, all bets are off, and survival is the name of the game.",
-      "original_language": "en",
-      "poster_path": "/aRdbTNiklT1xsv6mk30ZXnkt0A1.jpg",
-      "backdrop_path": "/8zaOztqN9Xu1WNRdKfpN5zmthL2.jpg",
-      "genre_names": [
-        "Western",
-        "Thriller",
-        "Drama"
-      ],
-      "popularity": 1.05,
-      "vote_average": 6.6,
-      "vote_count": 20,
-      "physical_dates": {
-        "GB": "2026-02-02"
-      },
-      "trailer_key": "ATWWvQjibks"
-    },
-    {
       "id": 1625048,
       "title": "Lost in the Bedroom: An interview with Kyôko Nakamura",
       "year": "2026",
@@ -3589,7 +3526,7 @@
       ],
       "popularity": 21.37,
       "vote_average": 7.3,
-      "vote_count": 4742,
+      "vote_count": 4746,
       "physical_dates": {
         "GB": "2026-01-26",
         "US": "2026-01-20"
@@ -3611,7 +3548,7 @@
       ],
       "popularity": 2.29,
       "vote_average": 4.8,
-      "vote_count": 138,
+      "vote_count": 139,
       "physical_dates": {
         "GB": "2026-01-26"
       },
@@ -3678,7 +3615,7 @@
       ],
       "popularity": 3.82,
       "vote_average": 6.5,
-      "vote_count": 620,
+      "vote_count": 621,
       "physical_dates": {
         "GB": "2026-01-19"
       },
@@ -3749,6 +3686,27 @@
         "US": "2026-01-06"
       },
       "trailer_key": "ZkEjle729tI"
+    },
+    {
+      "id": 937941,
+      "title": "Shelby Oaks",
+      "year": "2024",
+      "first_release_date": "2024-07-20",
+      "overview": "A woman's obsessive search for her missing sister leads her into a terrifying mystery at the hands of an unknown evil.",
+      "original_language": "en",
+      "poster_path": "/i3omY4P6QUzFQlEeclWY92RuXCH.jpg",
+      "backdrop_path": "/jOuu4mEBOuJVb6CkkmRDpjnrZed.jpg",
+      "genre_names": [
+        "Horror",
+        "Mystery"
+      ],
+      "popularity": 2.48,
+      "vote_average": 5.7,
+      "vote_count": 347,
+      "physical_dates": {
+        "US": "2026-01-06"
+      },
+      "trailer_key": "B-m1TGIY6Zo"
     },
     {
       "id": 1386827,
