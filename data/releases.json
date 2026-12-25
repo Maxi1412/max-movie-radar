@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T12:22:02Z",
+  "generated_at": "2026-12-25T21:59:39Z",
   "status": "ready",
   "source": "TMDb",
   "note": "Recent original films only; physical DVD/Blu-ray/UHD release dates in selected countries. Individual disc formats and stock are not verified.",
@@ -76,7 +76,7 @@
       ],
       "popularity": 245.51,
       "vote_average": 8.4,
-      "vote_count": 7869,
+      "vote_count": 7874,
       "physical_dates": {
         "GB": "2026-12-14",
         "US": "2026-12-15"
@@ -121,7 +121,7 @@
       ],
       "popularity": 29.69,
       "vote_average": 6.9,
-      "vote_count": 923,
+      "vote_count": 927,
       "physical_dates": {
         "US": "2026-12-15"
       },
@@ -210,7 +210,7 @@
       ],
       "popularity": 16.4,
       "vote_average": 6.7,
-      "vote_count": 399,
+      "vote_count": 400,
       "physical_dates": {
         "US": "2026-12-08"
       },
@@ -276,7 +276,7 @@
       ],
       "popularity": 36.37,
       "vote_average": 8.1,
-      "vote_count": 1768,
+      "vote_count": 1774,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-12-01"
@@ -320,7 +320,7 @@
       ],
       "popularity": 22.76,
       "vote_average": 7.1,
-      "vote_count": 1340,
+      "vote_count": 1342,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -366,7 +366,7 @@
       ],
       "popularity": 15.45,
       "vote_average": 7.1,
-      "vote_count": 488,
+      "vote_count": 489,
       "physical_dates": {
         "US": "2026-12-01"
       },
@@ -541,38 +541,18 @@
       "trailer_key": null
     },
     {
-      "id": 1856913,
-      "title": "Afraid of Water: An Interview with Kiyomi Ito",
+      "id": 1859291,
+      "title": "Happy Birthday!: An Interview with Hisayasu Satô",
       "year": "2026",
       "first_release_date": "2026-11-24",
-      "overview": "An interview with actress Kiyomi Ito about her work with Hisayasu Satô (bonus feature on the \"Films of Hisayasu Satô: Volume 5\" Blu-ray set released by Vinegar Syndrome).",
+      "overview": "An interview with Hisayasu Satô about his film \"Birthday\" (aka \"Molester's Train: Nasty Behavior\") (bonus feature on the \"Films of Hisayasu Satô: Volume 5\" Blu-ray set released by Vinegar Syndrome).",
       "original_language": "en",
       "poster_path": "/oCOl9Z8DUcvD4TNyKeFQmUASU7z.jpg",
       "backdrop_path": null,
       "genre_names": [
         "Documentary"
       ],
-      "popularity": 2.09,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "physical_dates": {
-        "US": "2026-11-24"
-      },
-      "trailer_key": null
-    },
-    {
-      "id": 1860278,
-      "title": "Through the Looking Glass: An Interview with Kôichi Imaizumi",
-      "year": "2026",
-      "first_release_date": "2026-11-24",
-      "overview": "An interview with actor Kôichi Imaizumi about his work on \"Birthday\" (aka \"Molester's Train: Nasty Behavior\") (bonus feature on the \"Films of Hisayasu Satô: Volume 5\" Blu-ray set released by Vinegar Syndrome).",
-      "original_language": "en",
-      "poster_path": "/oCOl9Z8DUcvD4TNyKeFQmUASU7z.jpg",
-      "backdrop_path": null,
-      "genre_names": [
-        "Documentary"
-      ],
-      "popularity": 2.03,
+      "popularity": 2.26,
       "vote_average": 0.0,
       "vote_count": 0,
       "physical_dates": {
@@ -616,7 +596,7 @@
       ],
       "popularity": 2.27,
       "vote_average": 7.1,
-      "vote_count": 34,
+      "vote_count": 36,
       "physical_dates": {
         "GB": "2026-11-19"
       },
@@ -638,7 +618,7 @@
       ],
       "popularity": 144.25,
       "vote_average": 8.0,
-      "vote_count": 6303,
+      "vote_count": 6316,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -660,7 +640,7 @@
       ],
       "popularity": 32.0,
       "vote_average": 8.0,
-      "vote_count": 998,
+      "vote_count": 999,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -680,7 +660,7 @@
       ],
       "popularity": 22.28,
       "vote_average": 7.1,
-      "vote_count": 994,
+      "vote_count": 995,
       "physical_dates": {
         "US": "2026-11-17"
       },
@@ -701,7 +681,7 @@
       ],
       "popularity": 8.53,
       "vote_average": 6.8,
-      "vote_count": 704,
+      "vote_count": 705,
       "physical_dates": {
         "GB": "2026-11-16"
       },
@@ -767,7 +747,7 @@
       ],
       "popularity": 21.27,
       "vote_average": 7.9,
-      "vote_count": 3467,
+      "vote_count": 3468,
       "physical_dates": {
         "GB": "2026-11-09",
         "US": "2026-11-03"
@@ -813,7 +793,7 @@
       ],
       "popularity": 34.94,
       "vote_average": 6.9,
-      "vote_count": 2853,
+      "vote_count": 2856,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -836,7 +816,7 @@
       ],
       "popularity": 34.45,
       "vote_average": 8.9,
-      "vote_count": 1543,
+      "vote_count": 1544,
       "physical_dates": {
         "GB": "2026-11-02",
         "US": "2026-11-03"
@@ -858,7 +838,7 @@
       ],
       "popularity": 34.38,
       "vote_average": 7.5,
-      "vote_count": 1232,
+      "vote_count": 1235,
       "physical_dates": {
         "US": "2026-11-03"
       },
@@ -1057,7 +1037,7 @@
       ],
       "popularity": 7.14,
       "vote_average": 6.4,
-      "vote_count": 743,
+      "vote_count": 744,
       "physical_dates": {
         "US": "2026-10-20"
       },
@@ -1140,7 +1120,7 @@
       ],
       "popularity": 17.57,
       "vote_average": 7.5,
-      "vote_count": 2062,
+      "vote_count": 2065,
       "physical_dates": {
         "GB": "2026-10-12",
         "US": "2026-09-22"
@@ -1208,7 +1188,7 @@
       ],
       "popularity": 22.7,
       "vote_average": 7.2,
-      "vote_count": 1181,
+      "vote_count": 1182,
       "physical_dates": {
         "GB": "2026-10-05"
       },
@@ -1251,7 +1231,7 @@
       ],
       "popularity": 18.07,
       "vote_average": 6.3,
-      "vote_count": 2242,
+      "vote_count": 2243,
       "physical_dates": {
         "US": "2026-09-22"
       },
@@ -1465,7 +1445,7 @@
       ],
       "popularity": 4.13,
       "vote_average": 6.5,
-      "vote_count": 295,
+      "vote_count": 296,
       "physical_dates": {
         "GB": "2026-09-14"
       },
@@ -1488,7 +1468,7 @@
       ],
       "popularity": 35.81,
       "vote_average": 8.9,
-      "vote_count": 564,
+      "vote_count": 566,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1534,7 +1514,7 @@
       ],
       "popularity": 21.95,
       "vote_average": 7.5,
-      "vote_count": 1492,
+      "vote_count": 1493,
       "physical_dates": {
         "US": "2026-09-08"
       },
@@ -1577,7 +1557,7 @@
       ],
       "popularity": 63.48,
       "vote_average": 8.1,
-      "vote_count": 7120,
+      "vote_count": 7123,
       "physical_dates": {
         "GB": "2026-09-07",
         "US": "2026-07-14"
@@ -1663,7 +1643,7 @@
       ],
       "popularity": 39.27,
       "vote_average": 7.4,
-      "vote_count": 4271,
+      "vote_count": 4279,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1685,7 +1665,7 @@
       ],
       "popularity": 23.31,
       "vote_average": 7.4,
-      "vote_count": 2142,
+      "vote_count": 2143,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1707,7 +1687,7 @@
       ],
       "popularity": 18.26,
       "vote_average": 7.8,
-      "vote_count": 2060,
+      "vote_count": 2061,
       "physical_dates": {
         "US": "2026-08-25"
       },
@@ -1757,6 +1737,28 @@
         "US": "2026-08-25"
       },
       "trailer_key": "U9OkHjOnQPg"
+    },
+    {
+      "id": 1020414,
+      "title": "Peter Pan's Neverland Nightmare",
+      "year": "2025",
+      "first_release_date": "2025-01-13",
+      "overview": "Wendy Darling strikes out in an attempt to rescue her brother Michael from the clutches of the evil Peter Pan who intends to send him to Neverland. Along the way she meets a twisted Tinkerbell, who is hooked on what she thinks is fairy dust.",
+      "original_language": "en",
+      "poster_path": "/rhTG3gMlJa0nFlOS7WNKUJ2EDro.jpg",
+      "backdrop_path": "/w3R8LTPU3ocl6oXuNkXmqw5bIFi.jpg",
+      "genre_names": [
+        "Horror",
+        "Thriller",
+        "Fantasy"
+      ],
+      "popularity": 2.19,
+      "vote_average": 5.7,
+      "vote_count": 259,
+      "physical_dates": {
+        "US": "2026-08-25"
+      },
+      "trailer_key": "FtsthiWpcAQ"
     },
     {
       "id": 1399525,
@@ -1838,7 +1840,7 @@
       ],
       "popularity": 81.93,
       "vote_average": 8.6,
-      "vote_count": 9433,
+      "vote_count": 9437,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1859,7 +1861,7 @@
       ],
       "popularity": 10.18,
       "vote_average": 6.8,
-      "vote_count": 1175,
+      "vote_count": 1177,
       "physical_dates": {
         "US": "2026-08-11"
       },
@@ -1901,7 +1903,7 @@
       ],
       "popularity": 34.85,
       "vote_average": 8.5,
-      "vote_count": 4947,
+      "vote_count": 4949,
       "physical_dates": {
         "GB": "2026-08-10",
         "US": "2026-07-14"
@@ -1943,7 +1945,7 @@
       ],
       "popularity": 15.99,
       "vote_average": 7.0,
-      "vote_count": 2673,
+      "vote_count": 2674,
       "physical_dates": {
         "GB": "2026-08-03",
         "US": "2026-07-28"
@@ -2007,11 +2009,32 @@
       ],
       "popularity": 12.26,
       "vote_average": 7.8,
-      "vote_count": 2945,
+      "vote_count": 2946,
       "physical_dates": {
         "US": "2026-07-14"
       },
       "trailer_key": "6wbMsDmJLCs"
+    },
+    {
+      "id": 662707,
+      "title": "Starbright",
+      "year": "2026",
+      "first_release_date": "2026-02-27",
+      "overview": "A young woman becomes the guardian of a fallen star, which she must protect from dangerous forces with the help of a brave stranger.",
+      "original_language": "en",
+      "poster_path": "/m1Zl07DNYeSyNcz9hf8hDsS2oB5.jpg",
+      "backdrop_path": "/tZiRd4IpoNiaoLXr2o2YfhTMjE2.jpg",
+      "genre_names": [
+        "Adventure",
+        "Action"
+      ],
+      "popularity": 2.33,
+      "vote_average": 5.7,
+      "vote_count": 20,
+      "physical_dates": {
+        "US": "2026-07-14"
+      },
+      "trailer_key": "hBxMbl2V3ZA"
     },
     {
       "id": 1325734,
@@ -2029,7 +2052,7 @@
       ],
       "popularity": 19.72,
       "vote_average": 6.9,
-      "vote_count": 2279,
+      "vote_count": 2285,
       "physical_dates": {
         "GB": "2026-07-13",
         "US": "2026-07-07"
@@ -2118,7 +2141,7 @@
       ],
       "popularity": 14.86,
       "vote_average": 7.0,
-      "vote_count": 1565,
+      "vote_count": 1566,
       "physical_dates": {
         "US": "2026-06-30"
       },
@@ -2230,7 +2253,7 @@
       ],
       "popularity": 25.75,
       "vote_average": 8.1,
-      "vote_count": 4100,
+      "vote_count": 4101,
       "physical_dates": {
         "US": "2026-06-16"
       },
@@ -2404,7 +2427,7 @@
       ],
       "popularity": 29.38,
       "vote_average": 7.6,
-      "vote_count": 4876,
+      "vote_count": 4880,
       "physical_dates": {
         "GB": "2026-06-01",
         "US": "2026-05-19"
@@ -2640,7 +2663,7 @@
       ],
       "popularity": 4.33,
       "vote_average": 7.9,
-      "vote_count": 57,
+      "vote_count": 58,
       "physical_dates": {
         "US": "2026-05-05"
       },
@@ -2662,7 +2685,7 @@
       ],
       "popularity": 14.06,
       "vote_average": 7.0,
-      "vote_count": 2642,
+      "vote_count": 2644,
       "physical_dates": {
         "GB": "2026-05-04",
         "US": "2026-04-21"
@@ -2772,7 +2795,7 @@
       ],
       "popularity": 14.22,
       "vote_average": 7.1,
-      "vote_count": 2041,
+      "vote_count": 2042,
       "physical_dates": {
         "GB": "2026-04-20",
         "US": "2026-04-21"
@@ -2796,7 +2819,7 @@
       ],
       "popularity": 11.03,
       "vote_average": 7.1,
-      "vote_count": 1330,
+      "vote_count": 1331,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2817,7 +2840,7 @@
       ],
       "popularity": 5.48,
       "vote_average": 6.4,
-      "vote_count": 1006,
+      "vote_count": 1007,
       "physical_dates": {
         "US": "2026-04-21"
       },
@@ -2882,7 +2905,7 @@
       ],
       "popularity": 10.94,
       "vote_average": 7.0,
-      "vote_count": 1898,
+      "vote_count": 1899,
       "physical_dates": {
         "US": "2026-04-07"
       },
@@ -2924,7 +2947,7 @@
       ],
       "popularity": 15.59,
       "vote_average": 7.4,
-      "vote_count": 2557,
+      "vote_count": 2558,
       "physical_dates": {
         "US": "2026-03-31"
       },
@@ -3013,7 +3036,7 @@
       ],
       "popularity": 24.79,
       "vote_average": 7.2,
-      "vote_count": 3508,
+      "vote_count": 3510,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3056,7 +3079,7 @@
       ],
       "popularity": 7.55,
       "vote_average": 5.3,
-      "vote_count": 975,
+      "vote_count": 977,
       "physical_dates": {
         "US": "2026-03-17"
       },
@@ -3145,7 +3168,7 @@
       ],
       "popularity": 29.54,
       "vote_average": 7.6,
-      "vote_count": 3821,
+      "vote_count": 3823,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3188,7 +3211,7 @@
       ],
       "popularity": 11.76,
       "vote_average": 7.7,
-      "vote_count": 1845,
+      "vote_count": 1846,
       "physical_dates": {
         "US": "2026-03-03"
       },
@@ -3238,26 +3261,6 @@
       "trailer_key": "qcpcOUW0nbo"
     },
     {
-      "id": 1642350,
-      "title": "Revenge in S&M: An Interview with Hisayasu Sato",
-      "year": "2026",
-      "first_release_date": "2026-02-24",
-      "overview": "An interview with Hisayasu Satô about \"Turtle Vision\" (bonus feature on the \"The Films of Hisayasu Satô: Volume #3\" Bluray set released by Vinegar Syndrome).",
-      "original_language": "en",
-      "poster_path": "/mbNDC6YZ7Upy85ty7sMl8C3AFNN.jpg",
-      "backdrop_path": null,
-      "genre_names": [
-        "Documentary"
-      ],
-      "popularity": 2.14,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "physical_dates": {
-        "US": "2026-02-24"
-      },
-      "trailer_key": null
-    },
-    {
       "id": 1284120,
       "title": "The Ugly Stepsister",
       "year": "2025",
@@ -3273,7 +3276,7 @@
       ],
       "popularity": 5.86,
       "vote_average": 7.3,
-      "vote_count": 1433,
+      "vote_count": 1434,
       "physical_dates": {
         "GB": "2026-02-23"
       },
@@ -3316,7 +3319,7 @@
       ],
       "popularity": 14.54,
       "vote_average": 7.8,
-      "vote_count": 4040,
+      "vote_count": 4041,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -3380,7 +3383,7 @@
       ],
       "popularity": 5.19,
       "vote_average": 7.7,
-      "vote_count": 1140,
+      "vote_count": 1142,
       "physical_dates": {
         "US": "2026-02-17"
       },
@@ -3444,7 +3447,7 @@
       ],
       "popularity": 4.75,
       "vote_average": 6.1,
-      "vote_count": 457,
+      "vote_count": 458,
       "physical_dates": {
         "GB": "2026-02-16"
       },
@@ -3464,7 +3467,7 @@
       ],
       "popularity": 3.9,
       "vote_average": 6.5,
-      "vote_count": 841,
+      "vote_count": 842,
       "physical_dates": {
         "GB": "2026-02-16"
       },
@@ -3506,7 +3509,7 @@
       ],
       "popularity": 12.16,
       "vote_average": 7.3,
-      "vote_count": 2772,
+      "vote_count": 2773,
       "physical_dates": {
         "GB": "2026-02-09"
       },
@@ -3644,26 +3647,6 @@
       "trailer_key": "ATWWvQjibks"
     },
     {
-      "id": 1625048,
-      "title": "Lost in the Bedroom: An interview with Kyôko Nakamura",
-      "year": "2026",
-      "first_release_date": "2026-01-27",
-      "overview": "An interview with actress Kyôko Nakamura about her role in \"An Aria on Gazes\" (bonus feature on the \"An Aria on Gazes\" Bluray released by Vinegar Syndrome).",
-      "original_language": "en",
-      "poster_path": "/sbfgsDvYNYU4N81ey8AScmBKmpu.jpg",
-      "backdrop_path": null,
-      "genre_names": [
-        "Documentary"
-      ],
-      "popularity": 2.07,
-      "vote_average": 0.0,
-      "vote_count": 0,
-      "physical_dates": {
-        "US": "2026-01-27"
-      },
-      "trailer_key": null
-    },
-    {
       "id": 1054867,
       "title": "One Battle After Another",
       "year": "2025",
@@ -3679,7 +3662,7 @@
       ],
       "popularity": 20.77,
       "vote_average": 7.3,
-      "vote_count": 4757,
+      "vote_count": 4759,
       "physical_dates": {
         "GB": "2026-01-26",
         "US": "2026-01-20"
