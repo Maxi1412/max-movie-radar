@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-26T11:47:55Z",
+  "generated_at": "2026-12-26T20:59:49Z",
   "source": "TMDb",
   "date_type": "episode_original_air_date",
   "note": "Dates are original episode airdates, NOT DVD, Blu-ray, or regional streaming availability confirmations.",
@@ -245,7 +245,7 @@
           "season_number": 57,
           "episode_number": 24,
           "key": "s57e24",
-          "name": "Episode 24",
+          "name": "Fool's Dance",
           "air_date": "2026-11-15",
           "overview": "During a rehearsal for the dance troupe of a carnival club in Münster, their instructor, Martin Herrmann, collapses. He has been poisoned with atropine, which was hidden inside carnival sweets. As a result, all the treats intended"
         },
@@ -254,7 +254,7 @@
           "season_number": 57,
           "episode_number": 25,
           "key": "s57e25",
-          "name": "Episode 25",
+          "name": "Four Fingers",
           "air_date": "2026-11-22",
           "overview": "A late-night emergency call leads to the reopening of an unsolved bombing from the late 1990s that claimed six lives. Navid Hosseini, who vanished at the time, has reportedly resurfaced. Investigations reveal that the attack was p"
         },
@@ -272,7 +272,7 @@
           "season_number": 57,
           "episode_number": 27,
           "key": "s57e27",
-          "name": "Episode 27",
+          "name": "Cure",
           "air_date": "2026-12-13",
           "overview": ""
         },
@@ -281,7 +281,7 @@
           "season_number": 57,
           "episode_number": 28,
           "key": "s57e28",
-          "name": "Episode 28",
+          "name": "Murot and the Ghost",
           "air_date": "2026-12-20",
           "overview": ""
         },
@@ -290,7 +290,7 @@
           "season_number": 57,
           "episode_number": 29,
           "key": "s57e29",
-          "name": "Episode 29",
+          "name": "The good People",
           "air_date": "2026-12-26",
           "overview": ""
         },
@@ -299,7 +299,7 @@
           "season_number": 57,
           "episode_number": 30,
           "key": "s57e30",
-          "name": "Episode 30",
+          "name": "Then we are Heroes",
           "air_date": "2026-12-27",
           "overview": ""
         },
@@ -328,6 +328,42 @@
           "key": "s58e03",
           "name": "Episode 3",
           "air_date": "2027-01-10",
+          "overview": ""
+        },
+        {
+          "id": 8339987,
+          "season_number": 58,
+          "episode_number": 4,
+          "key": "s58e04",
+          "name": "Episode 4",
+          "air_date": "2027-01-17",
+          "overview": ""
+        },
+        {
+          "id": 8339993,
+          "season_number": 58,
+          "episode_number": 5,
+          "key": "s58e05",
+          "name": "Episode 5",
+          "air_date": "2027-01-24",
+          "overview": ""
+        },
+        {
+          "id": 8339996,
+          "season_number": 58,
+          "episode_number": 6,
+          "key": "s58e06",
+          "name": "Episode 6",
+          "air_date": "2027-01-29",
+          "overview": ""
+        },
+        {
+          "id": 8340000,
+          "season_number": 58,
+          "episode_number": 7,
+          "key": "s58e07",
+          "name": "Episode 7",
+          "air_date": "2027-02-07",
           "overview": ""
         }
       ]
@@ -845,513 +881,565 @@
       ]
     },
     {
-      "id": 226687,
-      "name": "All Elite Wrestling: Collision",
-      "original_name": "All Elite Wrestling: Collision",
-      "first_air_date": "2023-06-17",
+      "id": 124146,
+      "name": "Svengoolie",
+      "original_name": "Svengoolie",
+      "first_air_date": "1995-01-07",
       "status": "Returning Series",
-      "overview": "An in-ring show featuring more wrestlers, more stories and more action to super-serve fans.",
-      "poster_path": "/m4iR6wwBCzsU22Z9w44l5CXlp6b.jpg",
-      "backdrop_path": "/xQtkFHvZfQN85Ir95ohYfxivcZ3.jpg",
+      "overview": "The host Svengoolie talks about various horror movies while showing the movies, one per episode, and gives an introduction to them and performs an act during the commercial breaks. One of the constant tropes is that he will ask a question, then cut back to the movie in a way that looks like the character is answering that question. He also does a deep dive on the early careers of the major actors, and also what has happened to them since then.",
+      "poster_path": "/rAlUtmmXLyBTSuVewY0M7OxBbCg.jpg",
+      "backdrop_path": "/m2dodMISgohD60a80OYf9MgokNT.jpg",
       "original_language": "en",
       "genres": [
-        "Action & Adventure",
-        "Drama"
+        "Comedy"
       ],
       "networks": [
-        "TNT"
+        "MeTV",
+        "The U"
       ],
-      "popularity": 29.47,
-      "vote_average": 7.8,
+      "popularity": 32.74,
+      "vote_average": 8.7,
       "last_air_date": "2026-12-26",
-      "next_air_date": "2027-01-02",
+      "next_air_date": "",
       "franchise": "",
       "episodes": [
         {
-          "id": 7057797,
-          "season_number": 4,
+          "id": 6778587,
+          "season_number": 31,
+          "episode_number": 65,
+          "key": "s31e65",
+          "name": "Sharktopus (2010)",
+          "air_date": "2026-12-20",
+          "overview": "Gwengoolie, Malvolio Ignatus Prankenstein, and Nostalgiaferatoo deck the halls- and your screen and the ocean- with a later Roger Corman creature creation- the “Sharktopus”! It’s – unbelievably-an intelligent shark with the tentac"
+        },
+        {
+          "id": 6912062,
+          "season_number": 32,
+          "episode_number": 7,
+          "key": "s32e07",
+          "name": "Dracula (1931)",
+          "air_date": "2026-02-14",
+          "overview": "Tonight, on MeTV- as our valentine to you-we again double down on our horror entertainment- first, celebrating the 95th anniversary of a true cornerstone of Universal horror’s legacy-the movie that established Bela Lugosi in most "
+        },
+        {
+          "id": 6886501,
+          "season_number": 32,
+          "episode_number": 8,
+          "key": "s32e08",
+          "name": "Dinoshark (2010)",
+          "air_date": "2026-02-14",
+          "overview": "Then, the Sven Squad has more late Roger Corman mayhem with the prehistoric combo platter of “DinoShark”!"
+        },
+        {
+          "id": 6950241,
+          "season_number": 32,
+          "episode_number": 9,
+          "key": "s32e09",
+          "name": "The Mist (2007)",
+          "air_date": "2026-02-21",
+          "overview": "Tonight, on MeTV- The Sven Squad – Gwengoolie, Nostalgiaferatoo and IMP aka Ignatius Malvolio Prankenstein – are premiering the 2007 Frank Darabont directed thriller “The Mist” on House of Svengoolie. Get ready to feel your way th"
+        },
+        {
+          "id": 6912065,
+          "season_number": 32,
+          "episode_number": 10,
+          "key": "s32e10",
+          "name": "The War of the Worlds (1953)",
+          "air_date": "2026-02-28",
+          "overview": "Tonight on MeTV- we are happy to bring you a movie we have been trying to get for quite a while- a classic science fiction film of the early 50s, based on an iconic tale by H.G. Wells. It pits humanity against a frightening invasi"
+        },
+        {
+          "id": 6981057,
+          "season_number": 32,
+          "episode_number": 11,
+          "key": "s32e11",
+          "name": "Son of Frankenstein (1939)",
+          "air_date": "2026-03-07",
+          "overview": "Tonight on MeTV- it’s the film in Universal’s Frankenstein series that established a significant new character in the canon- presented the final appearance by a great actor in a role that made him a legend- and held the basis for "
+        },
+        {
+          "id": 6981058,
+          "season_number": 32,
+          "episode_number": 12,
+          "key": "s32e12",
+          "name": "Friday the 13th (1980)",
+          "air_date": "2026-03-14",
+          "overview": "Actually, today is Saturday, the 14th, but tonight, on MeTV - The Sven Squad – Gwengoolie, Nostalgiaferatoo and IMP aka Ignatius Malvolio Prankenstein – are premiering 1980’s OG “Friday The 13th” on House of Svengoolie. So pack a "
+        },
+        {
+          "id": 7020884,
+          "season_number": 32,
           "episode_number": 13,
-          "key": "s04e13",
-          "name": "Collision - Slam Dunk Sunday 2026",
-          "air_date": "2026-03-22",
-          "overview": "Místico & JetSpeed battle Don Callis Family for the AEW World Trios Championship. Orange Cassidy & Roderick Strong face Jay Lethal & Lee Johnson. Divine Dominion is in Action. Plus, Tommaso Ciampa takes on Lio Rush."
+          "key": "s32e13",
+          "name": "The Mummy's Hand (1940)",
+          "air_date": "2026-03-21",
+          "overview": "It’s time for some March mummy madness tonight on MeTV-as we unwrap the first sequel to the original Karloff \"Mummy\"- in which a couple down-on-their luck archeologists stumble upon a clue to the whereabouts of the tomb of ancient"
         },
         {
-          "id": 6979132,
-          "season_number": 4,
+          "id": 7020886,
+          "season_number": 32,
           "episode_number": 14,
-          "key": "s04e14",
-          "name": "March 28, 2026",
+          "key": "s32e14",
+          "name": "House on Haunted Hill (1959)",
           "air_date": "2026-03-28",
-          "overview": "All Elite Wrestling is live from Cedar Rapids! Kevin Knight challenges AEW International Champion Kazuchika Okada. Women's World Tag Team Champions Divine Dominion defend their titles against inaugural champions Babes of Wrath. Ba"
+          "overview": "Tonight on MeTV- we wind up our macabre March with a real favorite- centered on a mysterious mansion that contains a gaggle of ghosts- some domestic tension between the couple in residence- and a group of needy subjects who are gi"
         },
         {
-          "id": 7067960,
-          "season_number": 4,
+          "id": 7020887,
+          "season_number": 32,
           "episode_number": 15,
-          "key": "s04e15",
-          "name": "April 2, 2026",
-          "air_date": "2026-04-02",
-          "overview": "The Death Riders and Dogs combine forces to face Kevin Knight, Místico, and the Conglomeration. AEW TBS Champion Willow Nightingale issues an open challenge. Jon Moxley faces Anthony Bowens in an AEW Continental Title Eliminator m"
+          "key": "s32e15",
+          "name": "An American Werewolf in London (1981)",
+          "air_date": "2026-04-04",
+          "overview": "Tonight on MeTV- it’s an iconic 1981 horror movie from director John Landis-featuring groundbreaking make-up and special effects by Rick Baker that won him an Oscar- in the story of two young men who end up out on the moors- and h"
         },
         {
-          "id": 7067961,
-          "season_number": 4,
+          "id": 7095770,
+          "season_number": 32,
           "episode_number": 16,
-          "key": "s04e16",
-          "name": "April 11, 2026",
+          "key": "s32e16",
+          "name": "The Car (1977)",
           "air_date": "2026-04-11",
-          "overview": "AEW Worlds Trios Titles are on the line as JetSpeed and Místico defend against The Dogs. Kazuchika Okada vs. Myron Reed. Thekla and Marina Shafir join forces to battle the Brawling Birds. Young Bucks vs. Don Callis Family's El Clo"
+          "overview": "Tonight on MeTV- buckle up for a ride with a violent vehicle that gives citizens of a small desert town a hellish hit-and-run -it’s the deadly and devilish driverless destruction of- \"The Car\"!"
         },
         {
-          "id": 7067962,
-          "season_number": 4,
+          "id": 7095778,
+          "season_number": 32,
           "episode_number": 17,
-          "key": "s04e17",
-          "name": "Collision: Spring Breakthru 2026",
-          "air_date": "2026-04-16",
-          "overview": "Thekla defends her AEW Women's World Title against Alex Windsor. Jon Moxley faces Nick Wayne in a Continental Championship Eliminator match. The Rascalz challenge the Young Bucks. The Conglomeration collides with The Lethal Twist."
+          "key": "s32e17",
+          "name": "Parents (1989)",
+          "air_date": "2026-04-18",
+          "overview": "April showers bring … cannibalistic parents living in the 1950s California suburbs with their only son? Yes, you read that right! Spring is in the air and tonight, on MeTV - The Sven Squad – are premiering 1989’s “Parents” on Hous"
         },
         {
-          "id": 7067965,
-          "season_number": 4,
+          "id": 7095792,
+          "season_number": 32,
           "episode_number": 18,
-          "key": "s04e18",
-          "name": "Collision: Playoff Palooza 2026",
+          "key": "s32e18",
+          "name": "How to Make a Monster (1958)",
           "air_date": "2026-04-25",
-          "overview": "The Demand is itching for a fight, but Chris Jericho has rallied The Hurt Syndicate to join him. AEW Tag Team Champions FTR respond to the special challenge laid out by Adam Copeland and Christian Cage for Double or Nothing. The a"
+          "overview": "Tonight on MeTV-for those who have been missing good old 1950s American International monster mayhem-we’re bringing back a film that gave an encore to the studio’s Teenage Frankenstein and Teenage Werewolf! Our viewers always requ"
         },
         {
-          "id": 7155068,
-          "season_number": 4,
+          "id": 7095817,
+          "season_number": 32,
           "episode_number": 19,
-          "key": "s04e19",
-          "name": "May 2, 2026",
+          "key": "s32e19",
+          "name": "Frankenstein and the Monster from Hell (1974)",
           "air_date": "2026-05-02",
-          "overview": "Kevin Knight defends his TNT title against the cold-hearted, handsome devil Hook. Anna Jay returns to action to challenge Willow Nightingale. The alliance between the Dogs and the Death Riders will be again tested as the factions "
+          "overview": "It’s a film that marked the end of an era- actually, two eras- tonight on MeTV when we present what was not only the last film in Hammer’s original Frankenstein series- but also the final time that the great Peter Cushing played B"
         },
         {
-          "id": 7212366,
-          "season_number": 4,
+          "id": 7140200,
+          "season_number": 32,
           "episode_number": 20,
-          "key": "s04e20",
-          "name": "May 6, 2026",
-          "air_date": "2026-05-06",
-          "overview": "After defeating both MJF and Hook, the young phenom Kevin Knight believes he's ready to challenge for the AEW World Championship. And AEW World Champion Darby Allin defends against TNT Champion \"The Jet” Kevin Knight. Live from No"
-        },
-        {
-          "id": 7155070,
-          "season_number": 4,
-          "episode_number": 21,
-          "key": "s04e21",
-          "name": "Collision: Fairway to Hell 2026",
+          "key": "s32e20",
+          "name": "First Men in the Moon (1964)",
           "air_date": "2026-05-09",
-          "overview": "After another harrowing title defense on Wednesday, the daredevil Darby Allin is determined to keep fighting, but does he have enough resolve left to defeat PAC? Jack Perry defends his National Title against the Don Callis Family'"
+          "overview": "Tonight on MeTV- after viewing the excitement of a real-life moon mission just last month- we launch an H.G. Wells tale of another journey to the moon- a previously unknown event that occurred years before the advent of NASA! We f"
         },
         {
-          "id": 7155071,
-          "season_number": 4,
-          "episode_number": 22,
-          "key": "s04e22",
-          "name": "May 16, 2026",
+          "id": 7178436,
+          "season_number": 32,
+          "episode_number": 21,
+          "key": "s32e21",
+          "name": "Rosemary's Baby (1968)",
           "air_date": "2026-05-16",
-          "overview": "All Elite Wrestling Collision is live from Salisbury, Maryland. Mark Briscoe makes his long-awaited return to the ring with the Conglomeration. AEW Women's Tag Team Champions Divine Dominion are ready for anything and will hold a "
+          "overview": "It’s May! Spring is in full bloom … and a bunch of people in New York living in The Dakota but calling it “The Bramford” are preparing to welcome Satan’s son into the world. Terrifying, right?! Tonight, on MeTV - The Sven Squad – "
         },
         {
-          "id": 7155073,
-          "season_number": 4,
+          "id": 7197775,
+          "season_number": 32,
+          "episode_number": 22,
+          "key": "s32e22",
+          "name": "Dr. Cyclops (1940)",
+          "air_date": "2026-05-23",
+          "overview": "Tonight on MeTV- we bring back a Technicolor favorite with ground-breaking special effects for the time it was produced-as members of a scientific expedition are honored to be summoned to assist a legendary scientist- only to beco"
+        },
+        {
+          "id": 7197788,
+          "season_number": 32,
           "episode_number": 23,
-          "key": "s04e23",
-          "name": "May 20, 2026",
-          "air_date": "2026-05-20",
-          "overview": "It's the last stop before Sunday's Double or Nothing pay-per-view! After his shocking attack on Bandido, Swerve Strickland returns to AEW to share what's really going on. Athena & Triangle of Madness battle Thunder Rosa, The Brawl"
-        },
-        {
-          "id": 7155077,
-          "season_number": 4,
-          "episode_number": 24,
-          "key": "s04e24",
-          "name": "May 27, 2026",
-          "air_date": "2026-05-27",
-          "overview": "All Elite Wrestling live at the Liacouras Center in Philadelphia for another hour of action. TNT Champion \"The Jet\" Kevin Knight shares his thoughts following his actions at Sunday's Double or Nothing event. Fresh off Stadium Stam"
-        },
-        {
-          "id": 7155081,
-          "season_number": 4,
-          "episode_number": 25,
-          "key": "s04e25",
-          "name": "May 30, 2026",
+          "key": "s32e23",
+          "name": "Earth vs. The Spider (1958)",
           "air_date": "2026-05-30",
-          "overview": "The All Elite Wrestling World Trios Champions are ready to defend their titles as The Conglomeration faces off against the Don Callis Family. After making their surprise return at the Double or Nothing pay-per-view, TayJay will fa"
+          "overview": "Tonight, on MeTV- if you are confused and thought THIS weekend should be Memorial Day weekend, don’t worry- you may have missed your first chance of grilling last weekend, but this weekend we’ll provide you with the webber (yes, l"
         },
         {
-          "id": 7155083,
-          "season_number": 4,
-          "episode_number": 26,
-          "key": "s04e26",
-          "name": "June 6, 2026",
+          "id": 7197794,
+          "season_number": 32,
+          "episode_number": 24,
+          "key": "s32e24",
+          "name": "Curse of the Demon (1957)",
           "air_date": "2026-06-06",
-          "overview": "AEW Collision is live coast-to-coast as All Elite Wrestling arrives in Youngstown, OH. Last week TayJay proved they're worthy of a Women's World Tag Team Championship match. Now, Anna Jay and Tay Melo will challenge the reigning c"
+          "overview": "Tonight on MeTV, we bring you to England with a skeptical psychologist who plans to debunk reports of a Satanic cult using supernatural powers to destroy their enemies. His skepticism disappears when he finds more than he bargaine"
         },
         {
-          "id": 7271377,
-          "season_number": 4,
-          "episode_number": 27,
-          "key": "s04e27",
-          "name": "Collision: Summer Blockbuster 2026",
+          "id": 7333518,
+          "season_number": 32,
+          "episode_number": 25,
+          "key": "s32e25",
+          "name": "Idle Hands (1999)",
           "air_date": "2026-06-13",
-          "overview": "Summer Blockbuster continues in Cincinnati! Time for a street fight, with Jon Moxley leading the Death Riders against Shane Taylor Promotions. As Kenny Omega prepares for Zack Sabre Jr. at Forbidden Door, first he must face Bad Du"
+          "overview": "Summertime … and the living’s easy. But the dying is even easier! Average American teenager Anton seems to have it all: 2 loving parents, 2 best friends and his crush Molly living right across the street. But he wakes up on Hallow"
         },
         {
-          "id": 7155075,
-          "season_number": 4,
-          "episode_number": 28,
-          "key": "s04e28",
-          "name": "June 20, 2026",
+          "id": 7333813,
+          "season_number": 32,
+          "episode_number": 26,
+          "key": "s32e26",
+          "name": "The Time of Their Lives (1946)",
           "air_date": "2026-06-20",
-          "overview": "Athena battles Maya World for a spot in the finals of the Owen Hart Foundation Women's Tournament. The Young Bucks and Jack Perry join forces to take on The Lethal Twist. Plus, NJPW technical wizard Zack Sabre Jr. goes one-on-one "
+          "overview": "Tonight on MeTV- we bring back a hilarious haunting that many viewers have been requesting for quite a while- an Abbott and Costello vehicle, but NOT the one with Frankenstein! It’s also unique, with the boys not as a pair, but in"
         },
         {
-          "id": 7293381,
-          "season_number": 4,
-          "episode_number": 29,
-          "key": "s04e29",
-          "name": "June 27, 2026",
+          "id": 7333831,
+          "season_number": 32,
+          "episode_number": 27,
+          "key": "s32e27",
+          "name": "Destroy All Monsters (1968)",
           "air_date": "2026-06-27",
-          "overview": "It's the last stop before Sunday's Forbidden Door and Jericho is in action! The Conglomeration defend the AEW World Trios Titles against The Opps. Ahead of their highly anticipated showdown in the Owen Hart Foundation Women's Tour"
+          "overview": "Tonight on MeTV- an alien race has taken control of the biggest and baddest Kaiju creatures that ever came from the Toho Studios! Earth thought they had them safely under control- but the alien takeover gives them no choice but to"
         },
         {
-          "id": 7293382,
-          "season_number": 4,
-          "episode_number": 30,
-          "key": "s04e30",
-          "name": "July 2, 2026",
-          "air_date": "2026-07-02",
-          "overview": "Adam Copeland, Jay White, and the Gunns join forces to take on Shane Taylor Promotions. Thunder Rosa and Mina Shirakawa are in tag team action. The Rascalz battle Místico, \"Speedball\" Mike Bailey, and Bandido. Don't miss this spec"
+          "id": 7417046,
+          "season_number": 32,
+          "episode_number": 28,
+          "key": "s32e28",
+          "name": "Invisible Agent (1942)",
+          "air_date": "2026-07-04",
+          "overview": "Tonight on MeTV- before the rockets’ red glare of the traditional fireworks shows- we have a title character who serves the nation without needing fame- or-uh- clothes! You've heard of untold stories of World War II- tonight, we h"
         },
         {
-          "id": 7293383,
-          "season_number": 4,
-          "episode_number": 31,
-          "key": "s04e31",
-          "name": "July 11, 2026",
+          "id": 7417051,
+          "season_number": 32,
+          "episode_number": 29,
+          "key": "s32e29",
+          "name": "Village of the Giants (1965)",
           "air_date": "2026-07-11",
-          "overview": "The Ring of Honor World Championship is on the line as champion Bandido battles \"The Wrestler\" Katsuyori Shibata. Fresh off her victory in the Survival of the Fittest match, Hikaru Shida defends her TBS Championship against Harley"
+          "overview": "Tonight on MeTV- it’s a super-sized summer sensation -as we bring back a sort of “beach party” movie- minus the beach- featuring some MeTV actors, a favorite singer pal of ours, some colossal cuties and super-sized studs- in a cra"
         },
         {
-          "id": 7293384,
-          "season_number": 4,
-          "episode_number": 32,
-          "key": "s04e32",
-          "name": "July 18, 2026",
+          "id": 7417053,
+          "season_number": 32,
+          "episode_number": 30,
+          "key": "s32e30",
+          "name": "Swamp Thing (1982)",
           "air_date": "2026-07-18",
-          "overview": "Hikaru Shida defends her TBS Championship against Queen Aminata. TNT Champion Kevin Knight faces AR Fox. Mercedes Moné has something to say to her hometown crowd in Boston. Will Ospreay in action. Jack Perry begins the next chapte"
+          "overview": "Swamp Thing … you make Adrienne Barbeau’s heart sing! Dr. Alec Holland is just your run of the mill scientist working on bio-engineering a new animal plant hybrid in his lab which happens to be set up in a swamp. Alice Cable is th"
         },
         {
-          "id": 7293386,
-          "season_number": 4,
-          "episode_number": 33,
-          "key": "s04e33",
-          "name": "July 25, 2026",
+          "id": 7417059,
+          "season_number": 32,
+          "episode_number": 31,
+          "key": "s32e31",
+          "name": "The Night Stalker (1972)",
           "air_date": "2026-07-25",
-          "overview": "It's the last stop before Sunday's Redemption Pay-Per-View! Young Bucks battle Daniel Garcia and Wheeler Yuta. Willow Nightingale joins forces with Maya World against AEW TBS Champion Hikaru Shida and AEW Women's World Champion Th"
+          "overview": "Hardly a week goes by that, at the very least, one viewer will sadly admit that they miss the beloved series that aired weekly late night on our “Super Sci Fi Saturday Night” featuring the intrepid and somewhat rumbled reporter wh"
         },
         {
-          "id": 7293387,
-          "season_number": 4,
-          "episode_number": 34,
-          "key": "s04e34",
-          "name": "July 30, 2026",
-          "air_date": "2026-07-30",
-          "overview": "A special Collision features Will Ospreay facing Daniel Garcia following Ospreay's dramatic exit from the Death Riders. Brawling Birds and HAZUKI team against Athena and her M.I.T. Bang Bang Gang looks for revenge against the Deat"
+          "id": 7417061,
+          "season_number": 32,
+          "episode_number": 32,
+          "key": "s32e32",
+          "name": "Captain Kronos: Vampire Hunter (1974)",
+          "air_date": "2026-08-01",
+          "overview": "Tonight on MeTV- get a look at a new hero walking in the footsteps of Dr. Van Helsing- that Hammer originally thought would begin a new series of adventures of “Captain Kronos- Vampire Hunter”!"
         },
         {
-          "id": 7293389,
-          "season_number": 4,
-          "episode_number": 35,
-          "key": "s04e35",
-          "name": "August 8, 2026",
+          "id": 7474326,
+          "season_number": 32,
+          "episode_number": 33,
+          "key": "s32e33",
+          "name": "Man Made Monster (1941)",
           "air_date": "2026-08-08",
-          "overview": "The first-ever Continental Challenge Cup kicks off with three opening-round matches: Claudio Castagnoli vs. Ace Austin, Jake Doyle vs. Eddie Kingston, and Orange Cassidy vs. Matt Sydal! Plus, TBS Champion Maya World teams with Hya"
+          "overview": "This Saturday night on MeTV- we’re bringing back a one-man dynamo, used as the prototype for a mindless electrical army. A carnival performer becomes a deadly menace in what is considered to be Lon Chaney Jr.’s very first entry in"
         },
         {
-          "id": 7293390,
-          "season_number": 4,
-          "episode_number": 36,
-          "key": "s04e36",
-          "name": "August 15, 2026",
+          "id": 7535964,
+          "season_number": 32,
+          "episode_number": 34,
+          "key": "s32e34",
+          "name": "The Land Unknown (1957)",
           "air_date": "2026-08-15",
-          "overview": "The Continental Challenge Cup opening round concludes: Conglomeration cohorts Kyle O'Reilly and Roderick Strong collide, Katsuyori Shibata faces Nigel McGuinness, and Don Callis Family members Brian Cage and Hechicero clash. Merce"
+          "overview": "This land is your land this land is … dino’s land?! Commander Alan Roberts is just your average US Navy commander taking his small helicopter crew on an exploratory mission into Antarctica to study oddly warm waters for the region"
         },
         {
-          "id": 7293392,
-          "season_number": 4,
-          "episode_number": 37,
-          "key": "s04e37",
-          "name": "August 22, 2026",
+          "id": 7535973,
+          "season_number": 32,
+          "episode_number": 35,
+          "key": "s32e35",
+          "name": "The Raven (1935)",
           "air_date": "2026-08-22",
-          "overview": "The Continental Challenge Cup Quarterfinals conclude. Only a week before her All In: London match against Mercedes Moné, All Elite Wrestling's Women World Champion Willow Nightingale keeps her word and defends her title against th"
+          "overview": "Tonight on MeTV-we've brought back a 1930s classic that has not aired in a while- featuring Universal's two top horror stars of the era- as Bela Lugosi forces the hand of Boris Karloff to aid him in his horrible acts in \"The Raven"
         },
         {
-          "id": 7293393,
-          "season_number": 4,
-          "episode_number": 38,
-          "key": "s04e38",
-          "name": "August 29, 2026",
+          "id": 7535974,
+          "season_number": 32,
+          "episode_number": 36,
+          "key": "s32e36",
+          "name": "Trilogy of Terror (1975)",
           "air_date": "2026-08-29",
-          "overview": "It's the last stop before All In: London on Sunday. AEW World Trios Champions Hangman Page and Brodido join forces with Jay White and the Bang Bang Gang for a chaotic 12-man match. TBS Champion Mercedes Moné is in action as she pr"
+          "overview": "Tonight on MeTV- we bring back a triple-play of terror in the legendary Dan Curtis production that stars Karen Black-playing the lead character in each segment of the anxiety-filled anthology that many have called the most frighte"
         },
         {
-          "id": 7553043,
-          "season_number": 4,
-          "episode_number": 39,
-          "key": "s04e39",
-          "name": "September 5, 2026",
+          "id": 7633462,
+          "season_number": 32,
+          "episode_number": 37,
+          "key": "s32e37",
+          "name": "They Came from Beyond Space (1967)",
           "air_date": "2026-09-05",
-          "overview": "After winning a guaranteed AEW World Title Match contract at All In: London, Andrade El Ídolo defends his National Title against Gabe Kidd. New TBS Champion Persephone faces VertVixen with the recently-returned Britt Baker on comm"
+          "overview": "Tonight on MeTV-it’s beyond belief when alien forces take over human earthling hosts as slaves to help accomplish their secret mission- with only one man immune to their control who can battle their mission of conquest! Discover t"
         },
         {
-          "id": 7553044,
-          "season_number": 4,
-          "episode_number": 40,
-          "key": "s04e40",
-          "name": "September 12, 2026",
+          "id": 7633463,
+          "season_number": 32,
+          "episode_number": 38,
+          "key": "s32e38",
+          "name": "The Fly (1958)",
           "air_date": "2026-09-12",
-          "overview": "All Elite Wrestling remembers and celebrates the life of \"The Butcher\" Andy Williams, one of the best people we've ever been blessed to know, on AEW Collision live from Springfield, Massachusetts."
+          "overview": "Tonight on MeTV- we bring back a landmark science fiction film of the 1950s- with “Voyage to the Bottom of the Sea” star David Hedison becoming the victim of his amazing scientific breakthrough- with Vincent Price trying to uncove"
         },
         {
-          "id": 7553045,
-          "season_number": 4,
-          "episode_number": 41,
-          "key": "s04e41",
-          "name": "September 19, 2026",
+          "id": 7749394,
+          "season_number": 32,
+          "episode_number": 39,
+          "key": "s32e39",
+          "name": "The Ghost and Mr. Chicken (1966)",
           "air_date": "2026-09-19",
-          "overview": "Just one week until AEW All Out pay-per-view. AEW National Champion Andrade El Ídolo defends his title against the Death Riders' Daniel Garcia, the winner of The Butcher Battle Royale. Thekla faces Zayda Steel as Willow Nightingal"
+          "overview": "Yes, it’s back again tonight on MeTV- and, for those of you asking, “why again?”- this is the horror/comedy that comes in, neck and neck, with “Abbott and Costello Meet Frankenstein” as perhaps the most requested movie our viewers"
         },
         {
-          "id": 7553046,
-          "season_number": 4,
-          "episode_number": 42,
-          "key": "s04e42",
-          "name": "September 23, 2026",
-          "air_date": "2026-09-23",
-          "overview": "It's the last stop before Saturday's All Out pay-per-view! Renee Paquette brings the Brawling Birds face-to-face with Divine Dominion as they prepare for their Chicago Street Fight at All Out."
-        },
-        {
-          "id": 7844420,
-          "season_number": 4,
-          "episode_number": 43,
-          "key": "s04e43",
-          "name": "ALL OUT Tailgate Brawl - September 26, 2026",
+          "id": 7749395,
+          "season_number": 32,
+          "episode_number": 40,
+          "key": "s32e40",
+          "name": "Night of the Living Dead (1990 )",
           "air_date": "2026-09-26",
-          "overview": "Jungle Jack Perry faces Katsuyori Shibata. The Dogs and Death Riders take on the Bang Bang Gang in an 8-man tag. Plus, more ahead ALL OUT!"
+          "overview": "Hmmm, I feel like I’ve seen this movie somewhere before … That’s because tonight’s film is a remake of George Romero’s 1968 groundbreaking horror film “Night Of The Living Dead”! Barbara and her brother are just trying to visit th"
         },
         {
-          "id": 7788366,
-          "season_number": 4,
-          "episode_number": 44,
-          "key": "s04e44",
-          "name": "October 3, 2026",
+          "id": 7749396,
+          "season_number": 32,
+          "episode_number": 41,
+          "key": "s32e41",
+          "name": "The Wizard of Oz (1939)",
           "air_date": "2026-10-03",
-          "overview": "All Elite Wrestling is live coast-to-coast with AEW Collision. Catch the final high-stakes confrontations before AEW heads to Paris for Tuesday's AEW Grand Slam: France."
+          "overview": "The Sven Squad and I travel somewhere over that rainbow for “The Wizard of Oz”\n\nDo I really need to sum up the great 1939 classic story of a young girl who finds herself transported by a twister to a faraway land inhabited by litt"
         },
         {
-          "id": 7809627,
-          "season_number": 4,
-          "episode_number": 45,
-          "key": "s04e45",
-          "name": "Grand Slam: France - October 10, 2026",
+          "id": 7749397,
+          "season_number": 32,
+          "episode_number": 42,
+          "key": "s32e42",
+          "name": "The Invisible Man Returns (1940)",
+          "air_date": "2026-10-03",
+          "overview": "The Sven Squad takes a crack at a movie I’ve shown before- “The Invisible Man Returns”! Vincent Price is an innocent man framed for murder- who turns to the brother of Griffin, the original Invisible Man and begs him to make him i"
+        },
+        {
+          "id": 7811681,
+          "season_number": 32,
+          "episode_number": 43,
+          "key": "s32e43",
+          "name": "Munster, Go Home! (1966)",
           "air_date": "2026-10-10",
-          "overview": "AEW Grand Slam France continues with AEW Collision from the Adidas Arena in Paris. Young Bucks defend their AEW World Tag Team Championship against The Dogs. Andrade El Ídolo puts his AEW National Title on the line. Harley Cameron"
+          "overview": "Our Halloween BOO-Nanza double feature this week brings us to England- once for an insane inheritance- and once for big top terror- as we go from that clown of a creature Herman Munster to murderous mayhem for ringmistress Joan Cr"
         },
         {
-          "id": 7809628,
-          "season_number": 4,
-          "episode_number": 46,
-          "key": "s04e46",
-          "name": "October 14, 2026",
-          "air_date": "2026-10-14",
-          "overview": "All Elite Wrestling action continues with a special one hour broadcast of Collision at a special time from Cleveland, Ohio. It's the last stop before Saturday's WrestleDream pay-per-view event, where seven different championships "
+          "id": 7811682,
+          "season_number": 32,
+          "episode_number": 44,
+          "key": "s32e44",
+          "name": "Berserk (1967)",
+          "air_date": "2026-10-10",
+          "overview": "Our Halloween BOO-Nanza double feature this week brings us to England- once for an insane inheritance- and once for big top terror- as we go from that clown of a creature Herman Munster to murderous mayhem for ringmistress Joan Cr"
         },
         {
-          "id": 7809629,
-          "season_number": 4,
-          "episode_number": 47,
-          "key": "s04e47",
-          "name": "October 17, 2026: Saturday Tailgate Brawl",
+          "id": 7811684,
+          "season_number": 32,
+          "episode_number": 45,
+          "key": "s32e45",
+          "name": "Invasion of the Body Snatchers (1956)",
           "air_date": "2026-10-17",
-          "overview": "Live from the Addition Financial Arena in Orlando, Florida, the Tailgate Brawl kicks off the WrestleDream action. Two of the greatest tag teams of all time collide as Motor City Machine Guns face FTR to begin their \"Best of Five\" "
+          "overview": "Tonight’s \"BOO-nanza\" double feature involves alien take-overs in both movies- one through some perilous pods, and the other from large-forehead potential conquerors! It’s the thrilling combination of the original \"Invasion of the"
         },
         {
-          "id": 7809630,
-          "season_number": 4,
-          "episode_number": 48,
-          "key": "s04e48",
-          "name": "October 24, 2026",
+          "id": 7811685,
+          "season_number": 32,
+          "episode_number": 46,
+          "key": "s32e46",
+          "name": "This Island Earth (1955)",
+          "air_date": "2026-10-17",
+          "overview": "Right after that- the Sven Squad takes over with their take of a science fiction classic that I have previously shown- \"This Island Earth\"! This 1955 film begins with a strange green ray saving a disabled aircraft- and its pilot, "
+        },
+        {
+          "id": 7811686,
+          "season_number": 32,
+          "episode_number": 47,
+          "key": "s32e47",
+          "name": "Frankenstein Meets the Wolf Man (1943)",
           "air_date": "2026-10-24",
-          "overview": "The Best-of-Five series between FTR and Motor City Machine Guns continues on AEW Collision, live from Winston-Salem, North Carolina. Myron Reed looks to make a statement as he goes one-on-one against former AEW World Champion Swer"
+          "overview": "First up- we pick up the story of the late Larry Talbot- who was put out of his misery in the original “Wolf Man” -only to return to it when grave robbers accidentally expose him to the full moon’s light!"
         },
         {
-          "id": 7833102,
-          "season_number": 4,
+          "id": 7811687,
+          "season_number": 32,
+          "episode_number": 48,
+          "key": "s32e48",
+          "name": "Revenge of the Creature (1955)",
+          "air_date": "2026-10-24",
+          "overview": "“Revenge of the Creature” (yes, I’ve run it before- and, yes, that was the movie I ran in 3 D locally in Chicago in the 80s). The Squad has it in amazing 2 D- with an expedition back to the Black Lagoon after rumors surface that t"
+        },
+        {
+          "id": 7811688,
+          "season_number": 32,
           "episode_number": 49,
-          "key": "s04e49",
-          "name": "Fright Night 2026 - October 31, 2026",
+          "key": "s32e49",
+          "name": "The Wizard of Oz (1939)",
           "air_date": "2026-10-31",
-          "overview": "It's time for All Elite Wrestling action as Fright Night continues from St. Louis. The Conglomeration is looking for revenge as they take on The Cut in trios competition. Triangle of Madness puts the Artist of Stardom Championship"
+          "overview": "Tonight on MeTV- we conclude this month’s Halloween BOO-nanza with a final double feature-an encore of “Wizard of Oz”"
         },
         {
-          "id": 7833103,
-          "season_number": 4,
+          "id": 7811689,
+          "season_number": 32,
           "episode_number": 50,
-          "key": "s04e50",
-          "name": "Chris Jericho's Rock 'N' Wrestling Rager - November 7, 2026",
-          "air_date": "2026-11-07",
-          "overview": "A one-of-a-kind AEW Collision airs live from the deck of Chris Jericho's Rock 'N' Wrestling Rager. Motor City Machine Guns aim to close out their Best of Five series against three-time former AEW Tag Team Champions FTR. Furious af"
+          "key": "s32e50",
+          "name": "Don't Be Afraid of the Dark (1973)",
+          "air_date": "2026-10-31",
+          "overview": "The supposedly happy event of Sally moving into a charming old house with her husband takes a nasty turn- when she goes into the basement and sees a bricked-up fireplace. She’s thinking of unbricking the hearth and having an offic"
         },
         {
-          "id": 7833104,
-          "season_number": 4,
+          "id": 8049636,
+          "season_number": 32,
           "episode_number": 51,
-          "key": "s04e51",
-          "name": "November 11, 2026",
-          "air_date": "2026-11-11",
-          "overview": "AEW Collision is live from Utah on the final stop before Full Gear. AEW National Champion Tommaso Ciampa puts his newly won title on the line against high-flyer Mike Bailey."
+          "key": "s32e51",
+          "name": "Young Frankenstein (1974)",
+          "air_date": "2026-11-07",
+          "overview": "Tonight on MeTV- we carry on the Halloween feeling by bringing back an expanded show- featuring the film for which we have gotten many requests to show again- Mel Brooks’ 1974 homage to the classic Universal films- “Young Frankens"
         },
         {
-          "id": 7833106,
-          "season_number": 4,
+          "id": 8049638,
+          "season_number": 32,
           "episode_number": 52,
-          "key": "s04e52",
-          "name": "November 14, 2026",
+          "key": "s32e52",
+          "name": "Abbott and Costello Meet Frankenstein (1948)",
           "air_date": "2026-11-14",
-          "overview": "From the Mortgage Matchup Center in Phoenix, Arizona, AEW Collision: Tailgate Brawl is live! Queen Aminata defends her TBS Championship in a three-way battle against former champions Persephone and Maya World. It's the last stop b"
+          "overview": "Two of the classic monsters are played by the men who established them as horror legends- Bela Lugosi as Dracula and Lon Chaney Jr. as Larry Talbot, the Wolf Man- with the Monster portrayed by Glenn Strange- for the comedic and cr"
         },
         {
-          "id": 7833107,
-          "season_number": 4,
+          "id": 8049642,
+          "season_number": 32,
           "episode_number": 53,
-          "key": "s04e53",
-          "name": "November 21, 2026",
+          "key": "s32e53",
+          "name": "Cujo (1983)",
           "air_date": "2026-11-21",
-          "overview": "AEW Collision comes to you live from Green Bay, Wisconsin! Opening-round action in the 2026 Continental Classic continues as Brody King clashes with Daniel Garcia, Ricochet battles Jay White, and Tommaso Ciampa takes on Kevin Knig"
+          "overview": "How much for that rabid doggie in the window?"
         },
         {
-          "id": 7833108,
-          "season_number": 4,
+          "id": 8049643,
+          "season_number": 32,
           "episode_number": 54,
-          "key": "s04e54",
-          "name": "November 26, 2026",
-          "air_date": "2026-11-26",
-          "overview": "All Elite Wrestling serves up a special Thanksgiving edition of AEW Collision from Omaha. Newest Continental Classic entrant Konosuke Takeshita faces ROH World Champion Bandido, and Ricochet clashes with Brody King in Blue League "
+          "key": "s32e54",
+          "name": "Willard (1971)",
+          "air_date": "2026-11-28",
+          "overview": "Tonight on MeTV- just like the Pilgrims discovered Plymouth Rock-a young man with a rocky relationship with a big cheese boss discovers that he can fight back-with an army of rats! It’s vengeance in the form of vicious vermin unde"
         },
         {
-          "id": 7833109,
-          "season_number": 4,
+          "id": 8049644,
+          "season_number": 32,
           "episode_number": 55,
-          "key": "s04e55",
-          "name": "December 2, 2026",
-          "air_date": "2026-12-02",
-          "overview": "Live from Laredo, Texas, the AEW Continental Classic tournament continues with four matches: Konosuke Takeshita battles \"Hangman\" Adam Page, Tommaso Ciampa faces Jon Moxley, Brody King goes one-on-one with Jay White, and Orange Ca"
-        },
-        {
-          "id": 8007518,
-          "season_number": 4,
-          "episode_number": 56,
-          "key": "s04e56",
-          "name": "December 5, 2026",
+          "key": "s32e55",
+          "name": "Abbott and Costello Meet the Invisible Man (1951)",
           "air_date": "2026-12-05",
-          "overview": "AEW Collision airs live coast-to-coast from San Antonio, Texas. AEW Women's World Champion Mercedes Moné defends her title against Stardom's AZM. Crucial Continental Classic tournament matches take center stage as Ricochet battles"
+          "overview": "Tonight on MeTV- as we enter the holiday season, we thought we’d start the month off with a light touch. Following in the footsteps of last month’s confrontation with Dracula, the Wolf Man, and the Frankenstein Monster, our title "
         },
         {
-          "id": 8007524,
-          "season_number": 4,
-          "episode_number": 57,
-          "key": "s04e57",
-          "name": "Collision: Winter Is Coming 2026 - December 12, 2026",
+          "id": 8206573,
+          "season_number": 32,
+          "episode_number": 56,
+          "key": "s32e56",
+          "name": "The Fog (1980)",
           "air_date": "2026-12-12",
-          "overview": "Four championships are on the line as AEW Collision: Winter Is Coming broadcasts from Monterrey, Mexico. The Dangerous New Level faces The Beast Mortos, Black Tiger, and Rugido for the AEW World Trios Titles, while Wrathlander def"
+          "overview": "Traffic and weather on the 8’s just said there’s going to be thick fog … like all night long."
         },
         {
-          "id": 8099457,
-          "season_number": 4,
-          "episode_number": 58,
-          "key": "s04e58",
-          "name": "December 16, 2026",
-          "air_date": "2026-12-16",
-          "overview": "The AEW Continental Classic league stage concludes with five matches. In the Gold League, AEW Continental Champion Jon Moxley faces Nick Wayne and Kevin Knight battles Mike Bailey. In the Blue League, Bandido takes on Jay White, H"
-        },
-        {
-          "id": 8180515,
-          "season_number": 4,
-          "episode_number": 59,
-          "key": "s04e59",
-          "name": "Best of 2026",
+          "id": 8206574,
+          "season_number": 32,
+          "episode_number": 57,
+          "key": "s32e57",
+          "name": "House of Dracula (1945)",
           "air_date": "2026-12-19",
-          "overview": "Best of Collision 2026: a look back at the top matches and moments from AEW Collision's 2026 season, airing in Collision's regular Saturday slot ahead of AEW Worlds End."
+          "overview": "Tonight on MeTV, it’s a pre-holiday house party- thrown by the corpuscle craving count, with the invited guests including Larry Talbot-the Wolf Man- a well-meaning doctor who runs afoul of the vampire, and- of course- the undying "
         },
         {
-          "id": 8304796,
-          "season_number": 4,
-          "episode_number": 60,
-          "key": "s04e60",
-          "name": "Collision: Holiday Bash 2026 - December 26, 2026",
+          "id": 8206576,
+          "season_number": 32,
+          "episode_number": 58,
+          "key": "s32e58",
+          "name": "Svengoolie's Yule Log",
+          "air_date": "2026-12-25",
+          "overview": ""
+        },
+        {
+          "id": 8206577,
+          "season_number": 32,
+          "episode_number": 59,
+          "key": "s32e59",
+          "name": "Dracula (1973)",
           "air_date": "2026-12-26",
           "overview": ""
-        },
+        }
+      ]
+    },
+    {
+      "id": 334919,
+      "name": "Call the Midwife: Sisters in Arms",
+      "original_name": "Call the Midwife: Sisters in Arms",
+      "first_air_date": "2026-12-25",
+      "status": "Returning Series",
+      "overview": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
+      "poster_path": "/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+      "backdrop_path": "/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
+      "original_language": "en",
+      "genres": [
+        "Drama",
+        "War & Politics"
+      ],
+      "networks": [
+        "BBC One"
+      ],
+      "popularity": 9.96,
+      "vote_average": 6.2,
+      "last_air_date": "2026-12-26",
+      "next_air_date": "2026-12-27",
+      "franchise": "",
+      "episodes": [
         {
-          "id": 8117422,
-          "season_number": 5,
+          "id": 7797450,
+          "season_number": 1,
           "episode_number": 1,
-          "key": "s05e01",
-          "name": "January 2, 2027: New Year's Smash 2027",
-          "air_date": "2027-01-02",
-          "overview": ""
+          "key": "s01e01",
+          "name": "Episode 1",
+          "air_date": "2026-12-25",
+          "overview": "On the eve of war, Nonnatus House welcomes two new midwives. Sister Monica Joan takes charge when the children of Poplar are evacuated."
         },
         {
-          "id": 8158278,
-          "season_number": 5,
+          "id": 7797455,
+          "season_number": 1,
           "episode_number": 2,
-          "key": "s05e02",
-          "name": "January 9, 2027",
-          "air_date": "2027-01-09",
-          "overview": ""
+          "key": "s01e02",
+          "name": "Episode 2",
+          "air_date": "2026-12-26",
+          "overview": "When Dr Kit is called to a difficult delivery, Marianne is forced into an impossible situation. The midwives are thrilled to be invited to a dance."
         },
         {
-          "id": 8158279,
-          "season_number": 5,
+          "id": 7797456,
+          "season_number": 1,
           "episode_number": 3,
-          "key": "s05e03",
-          "name": "January 16, 2027",
-          "air_date": "2027-01-16",
-          "overview": ""
-        },
-        {
-          "id": 8158282,
-          "season_number": 5,
-          "episode_number": 4,
-          "key": "s05e04",
-          "name": "January 23, 2027",
-          "air_date": "2027-01-23",
-          "overview": ""
-        },
-        {
-          "id": 8158284,
-          "season_number": 5,
-          "episode_number": 5,
-          "key": "s05e05",
-          "name": "Feburary 6, 2027",
-          "air_date": "2027-02-06",
-          "overview": ""
-        },
-        {
-          "id": 8158285,
-          "season_number": 5,
-          "episode_number": 6,
-          "key": "s05e06",
-          "name": "February 13, 2027",
-          "air_date": "2027-02-13",
-          "overview": ""
+          "key": "s01e03",
+          "name": "Episode 3",
+          "air_date": "2026-12-27",
+          "overview": "Poplar comes together after a night of bombardment. As his father’s condition worsens, Jonjo Moffat is determined to play a part in the war effort. Patrick calls in on Marianne."
         }
       ]
     },
@@ -1373,7 +1461,7 @@
         "HBO"
       ],
       "popularity": 519.29,
-      "vote_average": 7.2,
+      "vote_average": 7.3,
       "last_air_date": "2026-12-25",
       "next_air_date": "2027-01-03",
       "franchise": "",
@@ -3515,7 +3603,7 @@
         "Paramount+"
       ],
       "popularity": 82.94,
-      "vote_average": 8.4,
+      "vote_average": 8.2,
       "last_air_date": "2026-12-25",
       "next_air_date": "2027-01-01",
       "franchise": "",
@@ -6000,1023 +6088,88 @@
       ]
     },
     {
-      "id": 1054,
-      "name": "The Young and the Restless",
-      "original_name": "The Young and the Restless",
-      "first_air_date": "1973-03-26",
+      "id": 345777,
+      "name": "Astartes",
+      "original_name": "Astartes",
+      "first_air_date": "2018-03-26",
       "status": "Returning Series",
-      "overview": "The rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Baldwin and Winters families.",
-      "poster_path": "/5h58tbqpUhpdiQR1i4FawKWOidh.jpg",
-      "backdrop_path": "/9abMIArcm95q0CtTOTZnLdUIoSm.jpg",
+      "overview": "Following the 'Argosa Uprisings' in 482.M39, the Retributor Chapter of the Adeptus Astartes is tasked with assisting in the hunt for fleeing renegades and their leaders, and bringing down the Emperor's justice for their crimes.",
+      "poster_path": "/tBOA75saKMNpBQn4Jg8rrdv4n4O.jpg",
+      "backdrop_path": "/6GaIbJXln27V3JcqDZ6tbRHvsPx.jpg",
       "original_language": "en",
       "genres": [
-        "Soap",
-        "Drama"
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "networks": [
-        "CBS"
-      ],
-      "popularity": 26.55,
-      "vote_average": 7.0,
+      "networks": [],
+      "popularity": 29.48,
+      "vote_average": 8.5,
       "last_air_date": "2026-12-24",
-      "next_air_date": "2026-12-28",
+      "next_air_date": "",
       "franchise": "",
       "episodes": [
         {
-          "id": 7893193,
-          "season_number": 54,
-          "episode_number": 4,
-          "key": "s54e04",
-          "name": "Tuesday, October 13, 2026",
-          "air_date": "2026-10-13",
-          "overview": "Victor holds Nick accountable for his actions. Nate counsels Lily; Billy and Cane find common ground; Sharon receives an unexpected guest."
-        },
-        {
-          "id": 7893194,
-          "season_number": 54,
-          "episode_number": 5,
-          "key": "s54e05",
-          "name": "Wednesday, October 14, 2026",
-          "air_date": "2026-10-14",
-          "overview": "Victor keeps tabs on Nick. Adam grills Phyllis about her latest venture. Sharon is forced to make a tough decision."
-        },
-        {
-          "id": 7893195,
-          "season_number": 54,
-          "episode_number": 6,
-          "key": "s54e06",
-          "name": "Thursday, October 15, 2026",
-          "air_date": "2026-10-15",
-          "overview": "Victor stays one step ahead of Victoria. Sally begins her introduction to the Abbott family."
-        },
-        {
-          "id": 7893196,
-          "season_number": 54,
-          "episode_number": 7,
-          "key": "s54e07",
-          "name": "Friday, October 16, 2026",
-          "air_date": "2026-10-16",
-          "overview": "Sally and Billy's family and friends gather for the epic wedding."
-        },
-        {
-          "id": 7961574,
-          "season_number": 54,
-          "episode_number": 8,
-          "key": "s54e08",
-          "name": "Monday, October 19, 2026",
-          "air_date": "2026-10-19",
-          "overview": "As Sally and Billy's wedding begins, a surprise guest joins the festivities."
-        },
-        {
-          "id": 7961575,
-          "season_number": 54,
-          "episode_number": 9,
-          "key": "s54e09",
-          "name": "Tuesday, October 20, 2026",
-          "air_date": "2026-10-20",
-          "overview": "While friends and family celebrate Billy and Sally, Cane shares distressing news with Billy. Nick forces Sharon to make a tough decision."
-        },
-        {
-          "id": 7961576,
-          "season_number": 54,
-          "episode_number": 10,
-          "key": "s54e10",
-          "name": "Wednesday, October 21, 2026",
-          "air_date": "2026-10-21",
-          "overview": "Sally and Billy meet their first challenge as a married couple. Lily receives an update about her health. Ashley and Traci give Abby a history lesson."
-        },
-        {
-          "id": 7961577,
-          "season_number": 54,
-          "episode_number": 11,
-          "key": "s54e11",
-          "name": "Thursday, October 22, 2026",
-          "air_date": "2026-10-22",
-          "overview": "Victor interrogates Nick. Chelsea sees a new side to Adam. Billy makes a promise to Sally. Nikki has a change of heart about a rival."
-        },
-        {
-          "id": 7961578,
-          "season_number": 54,
-          "episode_number": 12,
-          "key": "s54e12",
-          "name": "Friday, October 23, 2026",
-          "air_date": "2026-10-23",
-          "overview": "Victor gives Adam much-needed advice. Victoria and Kyle make a dangerous plan. Lauren makes a change in plans to help a family member in need."
-        },
-        {
-          "id": 8000114,
-          "season_number": 54,
-          "episode_number": 13,
-          "key": "s54e13",
-          "name": "Monday, October 26, 2026",
-          "air_date": "2026-10-26",
-          "overview": "Billy interrupts Victoria and Kyle's romantic getaway; Lily works to mend fences with Devon and Cane; Sally makes a confession to Audra."
-        },
-        {
-          "id": 8000115,
-          "season_number": 54,
-          "episode_number": 14,
-          "key": "s54e14",
-          "name": "Tuesday, October 27, 2026",
-          "air_date": "2026-10-27",
-          "overview": "Kyle scrambles to cover his tracks; Nick reconnects with Chelsea; Adam is forced to face his past."
-        },
-        {
-          "id": 8000116,
-          "season_number": 54,
-          "episode_number": 15,
-          "key": "s54e15",
-          "name": "Wednesday, October 28, 2026",
-          "air_date": "2026-10-28",
-          "overview": "Victor gives Phyllis an ultimatum; Claire sets boundaries with Audra; Nick receives an update about Matt Clark."
-        },
-        {
-          "id": 8000117,
-          "season_number": 54,
-          "episode_number": 16,
-          "key": "s54e16",
-          "name": "Thursday, October 29, 2026",
-          "air_date": "2026-10-29",
-          "overview": "Adam pays Sally a surprise visit. Sharon forces Nick to come clean. Victoria second-guesses her relationship with Kyle."
-        },
-        {
-          "id": 8000118,
-          "season_number": 54,
-          "episode_number": 17,
-          "key": "s54e17",
-          "name": "Friday, October 30, 2026",
-          "air_date": "2026-10-30",
-          "overview": "Nick voices his concerns to Adam. Nate and Stephanie go public. Sharon and Phyllis compare notes."
-        },
-        {
-          "id": 8034457,
-          "season_number": 54,
-          "episode_number": 18,
-          "key": "s54e18",
-          "name": "Monday, November 2, 2026",
-          "air_date": "2026-11-02",
-          "overview": "Victor gives Adam unsolicited advice; Cane worries about Jill's condition; Sally opens up to Billy."
-        },
-        {
-          "id": 8034458,
-          "season_number": 54,
-          "episode_number": 19,
-          "key": "s54e19",
-          "name": "Tuesday, November 3, 2026",
-          "air_date": "2026-11-03",
-          "overview": "Lily and Devon plan a visit beyond the gates; Chelsea receives mixed signals from Adam; Sally seeks Jack's counsel."
-        },
-        {
-          "id": 8034460,
-          "season_number": 54,
-          "episode_number": 20,
-          "key": "s54e20",
-          "name": "Wednesday, November 4, 2026",
-          "air_date": "2026-11-04",
-          "overview": "Victor gives Victoria the third degree. Billy creates boundaries between Adam and Sally. Nikki sets the stage for a competition with Diane."
-        },
-        {
-          "id": 8034467,
-          "season_number": 54,
-          "episode_number": 21,
-          "key": "s54e21",
-          "name": "Thursday, November 5, 2026",
-          "air_date": "2026-11-05",
-          "overview": "Jack backs Kyle into a corner. Nate hits some roadblocks during his return to medicine. Diane hosts a reunion."
-        },
-        {
-          "id": 8034471,
-          "season_number": 54,
-          "episode_number": 22,
-          "key": "s54e22",
-          "name": "Friday, November 6, 2026",
-          "air_date": "2026-11-06",
-          "overview": "Billy loses patience with Adam. Audra reflects on her past. Stephanie's authority is questioned at work."
-        },
-        {
-          "id": 8087641,
-          "season_number": 54,
-          "episode_number": 23,
-          "key": "s54e23",
-          "name": "Monday, November 9, 2026",
-          "air_date": "2026-11-09",
-          "overview": "Adam overstays his welcome. Claire pushes Audra's buttons. Abby shares concerns about her health with Devon. Phyllis reveals a new business plan."
-        },
-        {
-          "id": 8087642,
-          "season_number": 54,
-          "episode_number": 24,
-          "key": "s54e24",
-          "name": "Tuesday, November 10, 2026",
-          "air_date": "2026-11-10",
-          "overview": "Victor and Jack settle unfinished business. Traci receives a special request. Nikki questions Sharon's loyalty."
-        },
-        {
-          "id": 8087643,
-          "season_number": 54,
-          "episode_number": 25,
-          "key": "s54e25",
-          "name": "Wednesday, November 11, 2026",
-          "air_date": "2026-11-11",
-          "overview": "Nikki and Diane force Daniel to make a tough decision. Mariah and Tessa get back on track. Sharon worries about Nick's sobriety."
-        },
-        {
-          "id": 8087644,
-          "season_number": 54,
-          "episode_number": 26,
-          "key": "s54e26",
-          "name": "Thursday, November 12, 2026",
-          "air_date": "2026-11-12",
-          "overview": "Victor shares a page from his playbook with Chelsea. Adam shares damaging evidence with Jack. Phyllis gives Nick the third degree about Matt Clark's whereabouts."
-        },
-        {
-          "id": 8087645,
-          "season_number": 54,
-          "episode_number": 27,
-          "key": "s54e27",
-          "name": "Friday, November 13, 2026",
-          "air_date": "2026-11-13",
-          "overview": "Jack tries to protect Billy from himself. Danny and Cricket receive a surprise visitor. Audra turns to someone from her past for a favor."
-        },
-        {
-          "id": 8126087,
-          "season_number": 54,
-          "episode_number": 28,
-          "key": "s54e28",
-          "name": "Monday, November 16, 2026",
-          "air_date": "2026-11-16",
-          "overview": "Victoria interrupts an exchange between Kyle and Claire. Lily seeks legal advice from Michael. A customer keeps Daniel on his toes."
-        },
-        {
-          "id": 8126088,
-          "season_number": 54,
-          "episode_number": 29,
-          "key": "s54e29",
-          "name": "Tuesday, November 17, 2026",
-          "air_date": "2026-11-17",
-          "overview": "Victor lends his expertise to manage a crisis. Mariah goes rogue to help Sharon. Victoria and Kyle discuss their status. Claire and Audra's rivalry reaches its breaking point."
-        },
-        {
-          "id": 8126091,
-          "season_number": 54,
-          "episode_number": 30,
-          "key": "s54e30",
-          "name": "Wednesday, November 18, 2026",
-          "air_date": "2026-11-18",
-          "overview": "Victor surprises Adam and Chelsea with new roles within his empire. Devon rejects a generous offer. Nate stands his ground with Dr. Bishop. Audra stirs the pot between Nikki and Diane."
-        },
-        {
-          "id": 8126092,
-          "season_number": 54,
-          "episode_number": 31,
-          "key": "s54e31",
-          "name": "Thursday, November 19, 2026",
-          "air_date": "2026-11-19",
-          "overview": "Victor gives Adam and Chelsea an ultimatum. Abby's medical issue resurfaces. Nick makes a dangerous decision."
-        },
-        {
-          "id": 8126093,
-          "season_number": 54,
-          "episode_number": 32,
-          "key": "s54e32",
-          "name": "Friday, November 20, 2026",
-          "air_date": "2026-11-20",
-          "overview": "Phyllis and Sharon work together to uncover Nick's secrets. Victoria confides in Lauren. Devon crosses paths with someone from his past."
-        },
-        {
-          "id": 8144253,
-          "season_number": 54,
-          "episode_number": 33,
-          "key": "s54e33",
-          "name": "Monday, November 23, 2026",
-          "air_date": "2026-11-23",
-          "overview": "Ashley visits Victor to discuss her concerns about Abby. Daniel faces an ethical dilemma thanks to Phyllis and Sharon. Devon reunites with Roxanne. Larry Warton comes out from the shadows to help Nick."
-        },
-        {
-          "id": 8144254,
-          "season_number": 54,
-          "episode_number": 34,
-          "key": "s54e34",
-          "name": "Tuesday, November 24, 2026",
-          "air_date": "2026-11-24",
-          "overview": "Victor and Nikki’s Thanksgiving plans are interrupted by a family feud. Jack reminds the Abbotts about the importance of family. Cricket and Phyllis are serving the drama at Thanksgiving dinner."
-        },
-        {
-          "id": 8144255,
-          "season_number": 54,
-          "episode_number": 35,
-          "key": "s54e35",
-          "name": "Wednesday, November 25, 2026",
-          "air_date": "2026-11-25",
-          "overview": "Victor forces the family to put their infighting on hold. Sharon hosts an unexpected dinner guest. Abby and Devon take time to show their gratitude to a loved one. Nikki gives Nick some much-needed support."
-        },
-        {
-          "id": 8144729,
-          "season_number": 54,
-          "episode_number": 36,
-          "key": "s54e36",
-          "name": "Monday, November 30, 2026",
-          "air_date": "2026-11-30",
-          "overview": "Phyllis and Sharon discover Nick’s secret; Abby confronts Devon about Roxanne’s return to town; Adam and Chelsea struggle working with Claire."
-        },
-        {
-          "id": 8144730,
-          "season_number": 54,
-          "episode_number": 37,
-          "key": "s54e37",
-          "name": "Tuesday, December 1, 2026",
-          "air_date": "2026-12-01",
-          "overview": "Larry Warton helps Nick connect the dots for Sharon and Phyllis; Lily and Cane suffer a setback; Sally questions her decision-making; Traci tries to save Billy from himself."
-        },
-        {
-          "id": 8144731,
-          "season_number": 54,
-          "episode_number": 38,
-          "key": "s54e38",
-          "name": "Wednesday, December 2, 2026",
-          "air_date": "2026-12-02",
-          "overview": "Victor supports Nikki during a difficult time; Mariah takes matters into her own hands to help Sharon; Phyllis makes a bold move to get closure from Matt Clark."
-        },
-        {
-          "id": 8144733,
-          "season_number": 54,
-          "episode_number": 39,
-          "key": "s54e39",
-          "name": "Thursday, December 3, 2026",
-          "air_date": "2026-12-03",
-          "overview": "Victor helps Nick do damage control; Sharon receives a blast from the past; Phyllis makes a confession to Daniel."
-        },
-        {
-          "id": 8144734,
-          "season_number": 54,
-          "episode_number": 40,
-          "key": "s54e40",
-          "name": "Friday, December 4, 2026",
-          "air_date": "2026-12-04",
-          "overview": "Victor vows revenge against Spectra-Charles; Diane gives Jack an ultimatum about Nikki; Cane gives Billy a wake-up call; business interferes with Sally and Audra’s friendship."
-        },
-        {
-          "id": 8216836,
-          "season_number": 54,
-          "episode_number": 41,
-          "key": "s54e41",
-          "name": "Monday, December 7, 2026",
-          "air_date": "2026-12-07",
-          "overview": "Victor gives Adam and Claire their marching orders; Victoria and Kyle work together to stop their families from feuding; Cane lashes out at Billy."
-        },
-        {
-          "id": 8216838,
-          "season_number": 54,
-          "episode_number": 42,
-          "key": "s54e42",
-          "name": "Tuesday, December 8, 2026",
-          "air_date": "2026-12-08",
-          "overview": "Victor forces Phyllis’ hand; Sharon looks forward to starting a new chapter; Nate stands his ground with Dr. Bishop; Jack tries to keep the peace between Diane and Nikki."
-        },
-        {
-          "id": 8216840,
-          "season_number": 54,
-          "episode_number": 43,
-          "key": "s54e43",
-          "name": "Wednesday, December 9, 2026",
-          "air_date": "2026-12-09",
-          "overview": "Jack leans into his history with Phyllis to strike a deal; Claire challenges Adam’s authority; Sharon and Diane bond over their issues with Nikki; Mariah and Tessa face an important decision."
-        },
-        {
-          "id": 8216842,
-          "season_number": 54,
-          "episode_number": 44,
-          "key": "s54e44",
-          "name": "Thursday, December 10, 2026",
-          "air_date": "2026-12-10",
-          "overview": "Billy grills Chelsea for intel; Michael shares bad news with Lily; Adam crosses the line with Sally; Phyllis voices her concerns about Daniel and Audra."
-        },
-        {
-          "id": 8216845,
-          "season_number": 54,
-          "episode_number": 45,
-          "key": "s54e45",
-          "name": "Friday, December 11, 2026",
-          "air_date": "2026-12-11",
-          "overview": "Nikki causes a rift between Sally and Audra; Devon and Roxanne reminisce about their past; Ashley has a change of heart about family business; Lily spreads some holiday cheer for Cane."
-        },
-        {
-          "id": 8218404,
-          "season_number": 54,
-          "episode_number": 46,
-          "key": "s54e46",
-          "name": "Monday, December 14, 2026",
-          "air_date": "2026-12-14",
-          "overview": "Victoria and Kyle have a close call with Claire; Cane scrambles to cover his tracks with Lily; Chelsea challenges Adam to get his priorities in order; Sally sets ground rules with Billy."
-        },
-        {
-          "id": 8218405,
-          "season_number": 54,
-          "episode_number": 47,
-          "key": "s54e47",
-          "name": "Tuesday, December 15, 2026",
-          "air_date": "2026-12-15",
-          "overview": "Diane makes a confession to Jack; Audra steps in to help Daniel; Esther gives Nate sound advice; Phyllis commiserates with Nick and Sharon."
-        },
-        {
-          "id": 8218406,
-          "season_number": 54,
-          "episode_number": 48,
-          "key": "s54e48",
-          "name": "Wednesday, December 16, 2026",
-          "air_date": "2026-12-16",
-          "overview": "Diane interrogates Kyle; Cane blocks Devon’s plan to help Lily; Victoria puts Billy on notice."
-        },
-        {
-          "id": 8218407,
-          "season_number": 54,
-          "episode_number": 49,
-          "key": "s54e49",
-          "name": "Thursday, December 17, 2026",
-          "air_date": "2026-12-17",
-          "overview": "Victor helps Nick figure out his next chapter; Lily seeks Nate’s counsel; Abby warns Devon about repeating past mistakes."
-        },
-        {
-          "id": 8218408,
-          "season_number": 54,
-          "episode_number": 50,
-          "key": "s54e50",
-          "name": "Friday, December 18, 2026",
-          "air_date": "2026-12-18",
-          "overview": "Victor holds his cards close to the vest with Phyllis; Devon calls Billy’s bluff; Diane takes matters into her own hands to protect her family."
-        },
-        {
-          "id": 8228253,
-          "season_number": 54,
-          "episode_number": 51,
-          "key": "s54e51",
-          "name": "Monday, December 21, 2026",
-          "air_date": "2026-12-21",
-          "overview": "Victor and Lily join forces to retaliate against Billy; Audra gives Sally a reality check; Abby and Devon argue about family matters."
-        },
-        {
-          "id": 8228254,
-          "season_number": 54,
-          "episode_number": 52,
-          "key": "s54e52",
-          "name": "Tuesday, December 22, 2026",
-          "air_date": "2026-12-22",
-          "overview": "Victoria interrupts a moment between Claire and Kyle; Sharon and Nate bond over starting new chapters; Cane hustles to cover his tracks."
-        },
-        {
-          "id": 8237157,
-          "season_number": 54,
-          "episode_number": 53,
-          "key": "s54e53",
-          "name": "Wednesday, December 23, 2026",
-          "air_date": "2026-12-23",
-          "overview": "Daniel extends an invitation to Audra; a Christmas miracle brings Nick and Sharon together; a family squabble threatens to interrupt an Abbott Family Christmas."
-        },
-        {
-          "id": 8237158,
-          "season_number": 54,
-          "episode_number": 54,
-          "key": "s54e54",
-          "name": "Thursday, December 24, 2026",
-          "air_date": "2026-12-24",
-          "overview": "A surprise visitor helps Victor remind his family about the true meaning of Christmas; Kyle works to save Christmas; Abby embraces the spirit of the holiday season."
-        },
-        {
-          "id": 8299244,
-          "season_number": 54,
-          "episode_number": 55,
-          "key": "s54e55",
-          "name": "Monday, December 28, 2026",
-          "air_date": "2026-12-28",
-          "overview": "Billy tries to make amends with Kyle. Daniel defends Audra. Sharon and Nick make plans for the new year."
-        },
-        {
-          "id": 8299246,
-          "season_number": 54,
-          "episode_number": 56,
-          "key": "s54e56",
-          "name": "Tuesday, December 29, 2026",
-          "air_date": "2026-12-29",
-          "overview": "Danger awaits Phyllis. Victoria fights temptation. Nick points Daniel in the right direction."
-        },
-        {
-          "id": 8299247,
-          "season_number": 54,
-          "episode_number": 57,
-          "key": "s54e57",
-          "name": "Wednesday, December 30, 2026",
-          "air_date": "2026-12-30",
-          "overview": "A winter storm threatens to interrupt New Year’s Eve for the residents of Genoa City."
-        }
-      ]
-    },
-    {
-      "id": 196611,
-      "name": "Improbable",
-      "original_name": "Improvável",
-      "first_air_date": "2008-04-17",
-      "status": "Returning Series",
-      "overview": "",
-      "poster_path": "/pBPqJ314GRy3IERsk8ksOgoPzBu.jpg",
-      "backdrop_path": "/cmQtLljhRM8t18AGw5D6vwIjDMq.jpg",
-      "original_language": "pt",
-      "genres": [
-        "Comedy"
-      ],
-      "networks": [
-        "YouTube"
-      ],
-      "popularity": 26.46,
-      "vote_average": 9.5,
-      "last_air_date": "2026-12-24",
-      "next_air_date": "2026-12-31",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 7656438,
-          "season_number": 17,
-          "episode_number": 61,
-          "key": "s17e61",
-          "name": "Episode 61",
-          "air_date": "2025-12-25",
-          "overview": ""
-        },
-        {
-          "id": 7656455,
-          "season_number": 18,
+          "id": 8264827,
+          "season_number": 1,
           "episode_number": 1,
-          "key": "s18e01",
-          "name": "Episode 1",
-          "air_date": "2026-01-01",
-          "overview": ""
+          "key": "s01e01",
+          "name": "Part 1",
+          "air_date": "2018-03-26",
+          "overview": "A squad of Retributor Space Marines arms for war as the hunt begins for the fleeing leaders of a rebellion against the Imperium."
         },
         {
-          "id": 7656460,
-          "season_number": 18,
+          "id": 8294842,
+          "season_number": 1,
           "episode_number": 2,
-          "key": "s18e02",
-          "name": "Episode 2",
-          "air_date": "2026-01-08",
-          "overview": ""
+          "key": "s01e02",
+          "name": "Part 2",
+          "air_date": "2018-08-21",
+          "overview": "Launched across the void, the Space Marines breach the hull of the hostile vessel and force their way aboard."
         },
         {
-          "id": 7656468,
-          "season_number": 18,
+          "id": 8294843,
+          "season_number": 1,
           "episode_number": 3,
-          "key": "s18e03",
-          "name": "Episode 3",
-          "air_date": "2026-01-15",
-          "overview": ""
+          "key": "s01e03",
+          "name": "Part 3",
+          "air_date": "2019-01-06",
+          "overview": "The Space Marines push deeper into the ship and cut down the rebel militia standing between them and their objective."
         },
         {
-          "id": 7656471,
-          "season_number": 18,
+          "id": 8294844,
+          "season_number": 1,
           "episode_number": 4,
-          "key": "s18e04",
-          "name": "Episode 4",
-          "air_date": "2026-01-22",
-          "overview": ""
+          "key": "s01e04",
+          "name": "Part 4",
+          "air_date": "2019-06-13",
+          "overview": "The strike force reaches its objective, a sealed vault guarded by two genetically enhanced psykers."
         },
         {
-          "id": 7656473,
-          "season_number": 18,
+          "id": 8294845,
+          "season_number": 1,
           "episode_number": 5,
-          "key": "s18e05",
-          "name": "Episode 5",
-          "air_date": "2026-01-29",
-          "overview": ""
+          "key": "s01e05",
+          "name": "Part 5",
+          "air_date": "2020-04-02",
+          "overview": "The battle against the psykers reaches its climax as the Retributors finish their mission, bringing the first chapter of Astartes to an end."
         },
         {
-          "id": 7656479,
-          "season_number": 18,
-          "episode_number": 6,
-          "key": "s18e06",
-          "name": "Episode 6",
-          "air_date": "2026-02-05",
-          "overview": ""
+          "id": 8294846,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "Episode I",
+          "air_date": "2026-12-18",
+          "overview": "A Deathwatch squad in Terminator armour boards a derelict space hulk, where Genestealers lie in wait in the dark."
         },
         {
-          "id": 7656481,
-          "season_number": 18,
-          "episode_number": 7,
-          "key": "s18e07",
-          "name": "Episode 7",
-          "air_date": "2026-02-12",
-          "overview": ""
-        },
-        {
-          "id": 7656485,
-          "season_number": 18,
-          "episode_number": 8,
-          "key": "s18e08",
-          "name": "Episode 8",
-          "air_date": "2026-02-19",
-          "overview": ""
-        },
-        {
-          "id": 7656487,
-          "season_number": 18,
-          "episode_number": 9,
-          "key": "s18e09",
-          "name": "Episode 9",
-          "air_date": "2026-02-26",
-          "overview": ""
-        },
-        {
-          "id": 7656488,
-          "season_number": 18,
-          "episode_number": 10,
-          "key": "s18e10",
-          "name": "Episode 10",
-          "air_date": "2026-03-05",
-          "overview": ""
-        },
-        {
-          "id": 7656495,
-          "season_number": 18,
-          "episode_number": 11,
-          "key": "s18e11",
-          "name": "Episode 11",
-          "air_date": "2026-03-12",
-          "overview": ""
-        },
-        {
-          "id": 7656497,
-          "season_number": 18,
-          "episode_number": 12,
-          "key": "s18e12",
-          "name": "Episode 12",
-          "air_date": "2026-03-19",
-          "overview": ""
-        },
-        {
-          "id": 7656499,
-          "season_number": 18,
-          "episode_number": 13,
-          "key": "s18e13",
-          "name": "Episode 13",
-          "air_date": "2026-03-26",
-          "overview": ""
-        },
-        {
-          "id": 7656501,
-          "season_number": 18,
-          "episode_number": 14,
-          "key": "s18e14",
-          "name": "Episode 14",
-          "air_date": "2026-04-02",
-          "overview": ""
-        },
-        {
-          "id": 7656503,
-          "season_number": 18,
-          "episode_number": 15,
-          "key": "s18e15",
-          "name": "Episode 15",
-          "air_date": "2026-04-09",
-          "overview": ""
-        },
-        {
-          "id": 7656506,
-          "season_number": 18,
-          "episode_number": 16,
-          "key": "s18e16",
-          "name": "Episode 16",
-          "air_date": "2026-04-16",
-          "overview": ""
-        },
-        {
-          "id": 7656508,
-          "season_number": 18,
-          "episode_number": 17,
-          "key": "s18e17",
-          "name": "Episode 17",
-          "air_date": "2026-04-23",
-          "overview": ""
-        },
-        {
-          "id": 7656509,
-          "season_number": 18,
-          "episode_number": 18,
-          "key": "s18e18",
-          "name": "Episode 18",
-          "air_date": "2026-04-30",
-          "overview": ""
-        },
-        {
-          "id": 7656510,
-          "season_number": 18,
-          "episode_number": 19,
-          "key": "s18e19",
-          "name": "Episode 19",
-          "air_date": "2026-05-07",
-          "overview": ""
-        },
-        {
-          "id": 7656511,
-          "season_number": 18,
-          "episode_number": 20,
-          "key": "s18e20",
-          "name": "Episode 20",
-          "air_date": "2026-05-14",
-          "overview": ""
-        },
-        {
-          "id": 7656512,
-          "season_number": 18,
-          "episode_number": 21,
-          "key": "s18e21",
-          "name": "Episode 21",
-          "air_date": "2026-05-21",
-          "overview": ""
-        },
-        {
-          "id": 7656513,
-          "season_number": 18,
-          "episode_number": 22,
-          "key": "s18e22",
-          "name": "Episode 22",
-          "air_date": "2026-05-28",
-          "overview": ""
-        },
-        {
-          "id": 7656514,
-          "season_number": 18,
-          "episode_number": 23,
-          "key": "s18e23",
-          "name": "Episode 23",
-          "air_date": "2026-06-04",
-          "overview": ""
-        },
-        {
-          "id": 7656515,
-          "season_number": 18,
-          "episode_number": 24,
-          "key": "s18e24",
-          "name": "Episode 24",
-          "air_date": "2026-06-11",
-          "overview": ""
-        },
-        {
-          "id": 7656516,
-          "season_number": 18,
-          "episode_number": 25,
-          "key": "s18e25",
-          "name": "Episode 25",
-          "air_date": "2026-06-18",
-          "overview": ""
-        },
-        {
-          "id": 7656518,
-          "season_number": 18,
-          "episode_number": 26,
-          "key": "s18e26",
-          "name": "Episode 26",
-          "air_date": "2026-06-25",
-          "overview": ""
-        },
-        {
-          "id": 7656519,
-          "season_number": 18,
-          "episode_number": 27,
-          "key": "s18e27",
-          "name": "Episode 27",
-          "air_date": "2026-07-02",
-          "overview": ""
-        },
-        {
-          "id": 7656520,
-          "season_number": 18,
-          "episode_number": 28,
-          "key": "s18e28",
-          "name": "Episode 28",
-          "air_date": "2026-07-09",
-          "overview": ""
-        },
-        {
-          "id": 7656521,
-          "season_number": 18,
-          "episode_number": 29,
-          "key": "s18e29",
-          "name": "Episode 29",
-          "air_date": "2026-07-16",
-          "overview": ""
-        },
-        {
-          "id": 7656522,
-          "season_number": 18,
-          "episode_number": 30,
-          "key": "s18e30",
-          "name": "Episode 30",
-          "air_date": "2026-07-23",
-          "overview": ""
-        },
-        {
-          "id": 7656523,
-          "season_number": 18,
-          "episode_number": 31,
-          "key": "s18e31",
-          "name": "Episode 31",
-          "air_date": "2026-07-30",
-          "overview": ""
-        },
-        {
-          "id": 7656524,
-          "season_number": 18,
-          "episode_number": 32,
-          "key": "s18e32",
-          "name": "Episode 32",
-          "air_date": "2026-08-06",
-          "overview": ""
-        },
-        {
-          "id": 7656525,
-          "season_number": 18,
-          "episode_number": 33,
-          "key": "s18e33",
-          "name": "Episode 33",
-          "air_date": "2026-08-13",
-          "overview": ""
-        },
-        {
-          "id": 7656526,
-          "season_number": 18,
-          "episode_number": 34,
-          "key": "s18e34",
-          "name": "Episode 34",
-          "air_date": "2026-08-20",
-          "overview": ""
-        },
-        {
-          "id": 7656527,
-          "season_number": 18,
-          "episode_number": 35,
-          "key": "s18e35",
-          "name": "Episode 35",
-          "air_date": "2026-08-27",
-          "overview": ""
-        },
-        {
-          "id": 7742093,
-          "season_number": 18,
-          "episode_number": 36,
-          "key": "s18e36",
-          "name": "Episode 36",
-          "air_date": "2026-09-03",
-          "overview": ""
-        },
-        {
-          "id": 7742094,
-          "season_number": 18,
-          "episode_number": 37,
-          "key": "s18e37",
-          "name": "Episode 37",
-          "air_date": "2026-09-10",
-          "overview": ""
-        },
-        {
-          "id": 7742095,
-          "season_number": 18,
-          "episode_number": 38,
-          "key": "s18e38",
-          "name": "Episode 38",
-          "air_date": "2026-09-17",
-          "overview": ""
-        },
-        {
-          "id": 7742096,
-          "season_number": 18,
-          "episode_number": 39,
-          "key": "s18e39",
-          "name": "Episode 39",
-          "air_date": "2026-09-24",
-          "overview": ""
-        },
-        {
-          "id": 7742097,
-          "season_number": 18,
-          "episode_number": 40,
-          "key": "s18e40",
-          "name": "Episode 40",
-          "air_date": "2026-10-01",
-          "overview": ""
-        },
-        {
-          "id": 7986135,
-          "season_number": 18,
-          "episode_number": 41,
-          "key": "s18e41",
-          "name": "Episode 41",
-          "air_date": "2026-10-08",
-          "overview": ""
-        },
-        {
-          "id": 7986136,
-          "season_number": 18,
-          "episode_number": 42,
-          "key": "s18e42",
-          "name": "Episode 42",
-          "air_date": "2026-10-15",
-          "overview": ""
-        },
-        {
-          "id": 7986137,
-          "season_number": 18,
-          "episode_number": 43,
-          "key": "s18e43",
-          "name": "Episode 43",
-          "air_date": "2026-10-22",
-          "overview": ""
-        },
-        {
-          "id": 7986138,
-          "season_number": 18,
-          "episode_number": 44,
-          "key": "s18e44",
-          "name": "Episode 44",
-          "air_date": "2026-10-29",
-          "overview": ""
-        },
-        {
-          "id": 7986139,
-          "season_number": 18,
-          "episode_number": 45,
-          "key": "s18e45",
-          "name": "Episode 45",
-          "air_date": "2026-11-05",
-          "overview": ""
-        },
-        {
-          "id": 7986140,
-          "season_number": 18,
-          "episode_number": 46,
-          "key": "s18e46",
-          "name": "Episode 46",
-          "air_date": "2026-11-12",
-          "overview": ""
-        },
-        {
-          "id": 7986141,
-          "season_number": 18,
-          "episode_number": 47,
-          "key": "s18e47",
-          "name": "Episode 47",
-          "air_date": "2026-11-19",
-          "overview": ""
-        },
-        {
-          "id": 7986142,
-          "season_number": 18,
-          "episode_number": 48,
-          "key": "s18e48",
-          "name": "Episode 48",
-          "air_date": "2026-11-26",
-          "overview": ""
-        },
-        {
-          "id": 7986143,
-          "season_number": 18,
-          "episode_number": 49,
-          "key": "s18e49",
-          "name": "Episode 49",
-          "air_date": "2026-12-03",
-          "overview": ""
-        },
-        {
-          "id": 7986144,
-          "season_number": 18,
-          "episode_number": 50,
-          "key": "s18e50",
-          "name": "Episode 50",
-          "air_date": "2026-12-10",
-          "overview": ""
-        },
-        {
-          "id": 7986145,
-          "season_number": 18,
-          "episode_number": 51,
-          "key": "s18e51",
-          "name": "Episode 51",
-          "air_date": "2026-12-17",
-          "overview": ""
-        },
-        {
-          "id": 7986146,
-          "season_number": 18,
-          "episode_number": 52,
-          "key": "s18e52",
-          "name": "Episode 52",
+          "id": 8294847,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "Episode II",
           "air_date": "2026-12-24",
-          "overview": ""
-        },
-        {
-          "id": 7986147,
-          "season_number": 18,
-          "episode_number": 53,
-          "key": "s18e53",
-          "name": "Episode 53",
-          "air_date": "2026-12-31",
-          "overview": ""
+          "overview": "Continuing their battle through the tight confines and precarious caverns of a space hulk and beset by a xenos onslaught, can the Deathwatch stay alive long enough to send a distress signal and secure their objective?"
         }
       ]
     },
@@ -9355,517 +8508,6 @@
       ]
     },
     {
-      "id": 966,
-      "name": "Hollyoaks",
-      "original_name": "Hollyoaks",
-      "first_air_date": "1995-10-23",
-      "status": "Returning Series",
-      "overview": "The daily soap that follows the loves, lives and misdemeanours of a group of people living in the Chester village of Hollyoaks where anything could, and frequently does, happen...",
-      "poster_path": "/5sbMgcbpzZn8aKETeanrKDANzdM.jpg",
-      "backdrop_path": "/AfH4RQ8q3eTTaX2caFfzt81rLt8.jpg",
-      "original_language": "en",
-      "genres": [
-        "Soap"
-      ],
-      "networks": [
-        "Channel 4",
-        "E4"
-      ],
-      "popularity": 30.04,
-      "vote_average": 5.2,
-      "last_air_date": "2026-12-23",
-      "next_air_date": "2026-12-28",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 7731259,
-          "season_number": 32,
-          "episode_number": 103,
-          "key": "s32e103",
-          "name": "Mon 31 Aug 2026",
-          "air_date": "2026-08-31",
-          "overview": "A new friendship leads Ste to relapse. Dee Dee springs into action when Nancy's health takes a turn. And a father confronts his daughter."
-        },
-        {
-          "id": 7731260,
-          "season_number": 32,
-          "episode_number": 104,
-          "key": "s32e104",
-          "name": "Tue 01 Sep 2026",
-          "air_date": "2026-09-01",
-          "overview": "There's an emotional reunion between siblings, and Dee Dee finds herself the centre of attention in class. Elsewhere, Gemma is forced to reveal her past when a new face arrives in the village."
-        },
-        {
-          "id": 7731262,
-          "season_number": 32,
-          "episode_number": 105,
-          "key": "s32e105",
-          "name": "Wed 02 Sep 2026",
-          "air_date": "2026-09-02",
-          "overview": "Gemma's sinister plan is in motion as Mercedes, Leela and Ste head off to a spa. Elsewhere, Lucas has some explaining to do..."
-        },
-        {
-          "id": 7758683,
-          "season_number": 32,
-          "episode_number": 106,
-          "key": "s32e106",
-          "name": "Mon 07 Sep 2026",
-          "air_date": "2026-09-07",
-          "overview": "News about a resident's disappearance spreads through the village as friends and family desperately seek answers. Elsewhere, a father is troubled..."
-        },
-        {
-          "id": 7758687,
-          "season_number": 32,
-          "episode_number": 107,
-          "key": "s32e107",
-          "name": "Tue 08 Sep 2026",
-          "air_date": "2026-09-08",
-          "overview": "Sienna returns home from prison to find James alive and in her flat. Meanwhile, prying eyes discover a dangerous affair..."
-        },
-        {
-          "id": 7758689,
-          "season_number": 32,
-          "episode_number": 108,
-          "key": "s32e108",
-          "name": "Wed 09 Sep 2026",
-          "air_date": "2026-09-09",
-          "overview": "Jonah manipulates a situation as Caleb falls ill. And emotions are high as panic sets in about a resident's safety."
-        },
-        {
-          "id": 7806002,
-          "season_number": 32,
-          "episode_number": 109,
-          "key": "s32e109",
-          "name": "Mon 14 Sep 2026",
-          "air_date": "2026-09-14",
-          "overview": "Jonah takes his manipulation to the next level when he enforces a lockdown."
-        },
-        {
-          "id": 7806005,
-          "season_number": 32,
-          "episode_number": 110,
-          "key": "s32e110",
-          "name": "Tue 15 Sep 2026",
-          "air_date": "2026-09-15",
-          "overview": "A comment from Cindy makes Dee Dee suspicious as she begins to put the pieces together. Meanwhile, a pregnancy test is discovered at the McQueens'"
-        },
-        {
-          "id": 7806010,
-          "season_number": 32,
-          "episode_number": 111,
-          "key": "s32e111",
-          "name": "Wed 16 Sep 2026",
-          "air_date": "2026-09-16",
-          "overview": "Theresa is blown away by her daughter's singing talents. And a revealed secret tears a family apart."
-        },
-        {
-          "id": 7806012,
-          "season_number": 32,
-          "episode_number": 112,
-          "key": "s32e112",
-          "name": "Mon 21 Sep 2026",
-          "air_date": "2026-09-21",
-          "overview": "Dodger has a big decision on his hands. James makes a confession to Leah. And there's an intruder on the houseboat."
-        },
-        {
-          "id": 7806013,
-          "season_number": 32,
-          "episode_number": 113,
-          "key": "s32e113",
-          "name": "Tue 22 Sep 2026",
-          "air_date": "2026-09-22",
-          "overview": "With Warren watching closely, Jenson has to hide his feelings for Mercedes. Leah becomes a suspect in a break-in. And a mum worries about her son's mental health."
-        },
-        {
-          "id": 7806014,
-          "season_number": 32,
-          "episode_number": 114,
-          "key": "s32e114",
-          "name": "Wed 23 Sep 2026",
-          "air_date": "2026-09-23",
-          "overview": "James is driven mad with confusion. Jenson enlists Imran's help. And a resident is determined to do the right thing."
-        },
-        {
-          "id": 7843991,
-          "season_number": 32,
-          "episode_number": 115,
-          "key": "s32e115",
-          "name": "Mon 28 Sep 2026",
-          "air_date": "2026-09-28",
-          "overview": "Beth is desperate to make things better between her and Maddox. Gemma receives threatening messages. And a jealous resident is confronted after meddling in a relationship."
-        },
-        {
-          "id": 7843993,
-          "season_number": 32,
-          "episode_number": 116,
-          "key": "s32e116",
-          "name": "Tue 29 Sep 2026",
-          "air_date": "2026-09-29",
-          "overview": "There are tears, squabbles and shocks during Hollyoaks High parents' evening. Warren is furious with Mercedes. And a resident is encouraged to confront their problems."
-        },
-        {
-          "id": 7843997,
-          "season_number": 32,
-          "episode_number": 117,
-          "key": "s32e117",
-          "name": "Wed 30 Sep 2026",
-          "air_date": "2026-09-30",
-          "overview": "Ant worries that Kathleen-Angel doesn't see a future with him. Sienna makes a disturbing discovery. And a resident receives an ultimatum."
-        },
-        {
-          "id": 7862041,
-          "season_number": 32,
-          "episode_number": 118,
-          "key": "s32e118",
-          "name": "Mon 05 Oct 2026",
-          "air_date": "2026-10-05",
-          "overview": "James fears that he's being framed. Frankie jumps into action when Leah is found unconscious. And a resident's secret is revealed."
-        },
-        {
-          "id": 7862042,
-          "season_number": 32,
-          "episode_number": 119,
-          "key": "s32e119",
-          "name": "Tue 06 Oct 2026",
-          "air_date": "2026-10-06",
-          "overview": "Dodger has concerns about Gemma's involvement in Ste's disappearance. Lucas flees the village. And a resident admits their true feelings."
-        },
-        {
-          "id": 7862043,
-          "season_number": 32,
-          "episode_number": 120,
-          "key": "s32e120",
-          "name": "Wed 07 Oct 2026",
-          "air_date": "2026-10-07",
-          "overview": "Imran refuses to leave Leah's bedside in the hospital. A chase ensues, with Donny and Dodger hot on a resident's tail. And someone is left feeling burnt."
-        },
-        {
-          "id": 7893206,
-          "season_number": 32,
-          "episode_number": 121,
-          "key": "s32e121",
-          "name": "Mon 12 Oct 2026",
-          "air_date": "2026-10-12",
-          "overview": "Dee Dee's plan to meet her teacher after school goes awry. Dodger encourages Donny to face his problems head on."
-        },
-        {
-          "id": 7893207,
-          "season_number": 32,
-          "episode_number": 122,
-          "key": "s32e122",
-          "name": "Tue Oct 13 2026",
-          "air_date": "2026-10-13",
-          "overview": "Arguments erupt in the Hutchinson household. Gemma turns to her dad Donny for help. And Leah flees the hospital in search of answers."
-        },
-        {
-          "id": 7893208,
-          "season_number": 32,
-          "episode_number": 123,
-          "key": "s32e123",
-          "name": "Wed Oct 14 2026",
-          "air_date": "2026-10-14",
-          "overview": "Mercedes' birthday gets off to a rocky start. And a chase ensues when Imran finds Lucas in Chester, but things take a dangerous turn."
-        },
-        {
-          "id": 7950863,
-          "season_number": 32,
-          "episode_number": 124,
-          "key": "s32e124",
-          "name": "Mon 19 Oct 2026",
-          "air_date": "2026-10-19",
-          "overview": "A mystery is unravelled as we journey back in time to when a chance encounter sees two Hollyoaks residents form a love story."
-        },
-        {
-          "id": 7950866,
-          "season_number": 32,
-          "episode_number": 125,
-          "key": "s32e125",
-          "name": "Tue 20 Oct 2026",
-          "air_date": "2026-10-20",
-          "overview": "Confessions are made and secret feelings are revealed. Jenson turns sinister as he's faced with rejection. And Frankie's first day at the hospital is off to a distressing start."
-        },
-        {
-          "id": 7950868,
-          "season_number": 32,
-          "episode_number": 126,
-          "key": "s32e126",
-          "name": "Wed 21 Oct 2026",
-          "air_date": "2026-10-21",
-          "overview": "Jenson's past is quickly catching up to him, and Theresa finds herself in the middle of a dangerous mess. Elsewhere, Abigail continues to abuse her position of power..."
-        },
-        {
-          "id": 7984273,
-          "season_number": 32,
-          "episode_number": 127,
-          "key": "s32e127",
-          "name": "Mon 26 Oct 2026",
-          "air_date": "2026-10-26",
-          "overview": "There's horror in the woods for two McQueens, and tension rises when Kathleen-Angel finds herself caught between her boyfriend and her best friend. Elsewhere, can a couple move past recent events?"
-        },
-        {
-          "id": 7984274,
-          "season_number": 32,
-          "episode_number": 128,
-          "key": "s32e128",
-          "name": "Tue 27 Oct 2026",
-          "air_date": "2026-10-27",
-          "overview": "Theresa seeks help but is forced to take matters into her own hands. And with secrets and emotions bubbling close to the surface, the Hutchinson teens' sweet 16th goes up in flames."
-        },
-        {
-          "id": 7984275,
-          "season_number": 32,
-          "episode_number": 129,
-          "key": "s32e129",
-          "name": "Wed 28 Oct 2026",
-          "air_date": "2026-10-28",
-          "overview": "Theresa seeks help but is forced to take matters into her own hands. And with secrets and emotions bubbling close to the surface, the Hutchinson teens' sweet 16th goes up in flames."
-        },
-        {
-          "id": 8029262,
-          "season_number": 32,
-          "episode_number": 130,
-          "key": "s32e130",
-          "name": "Mon 02 Nov 2026",
-          "air_date": "2026-11-02",
-          "overview": "Leah hopes to reconnect with Imran, unaware of what he's hiding. An allegation shakes Abigail. And a mother tries to get her son to open up."
-        },
-        {
-          "id": 8029263,
-          "season_number": 32,
-          "episode_number": 131,
-          "key": "s32e131",
-          "name": "Tue 03 Nov 2026",
-          "air_date": "2026-11-03",
-          "overview": "As shockwaves ripple through the village, is this the end of Cindy and Imran's tragic love story? And a phone call leads a resident to make a bold decision."
-        },
-        {
-          "id": 8029264,
-          "season_number": 32,
-          "episode_number": 132,
-          "key": "s32e132",
-          "name": "Wed 04 Nov 2026",
-          "air_date": "2026-11-04",
-          "overview": "Maddox shares in his brother's excitement as his health progresses, but not everyone feels the same. Sienna overhears a conversation. And a resident faces questions."
-        },
-        {
-          "id": 8070729,
-          "season_number": 32,
-          "episode_number": 133,
-          "key": "s32e133",
-          "name": "Mon 09 Nov 2026",
-          "air_date": "2026-11-09",
-          "overview": "While the Keane family feud, Caleb's health takes a turn for the worse, and Vicky is reminded why it's important to get better. Elsewhere, a resident is threatened into silence."
-        },
-        {
-          "id": 8070730,
-          "season_number": 32,
-          "episode_number": 134,
-          "key": "s32e134",
-          "name": "Tue 10 Nov 2026",
-          "air_date": "2026-11-10",
-          "overview": "Frankie's determination to help Caleb makes accusations fly in the Keane household. Abigail pushes Dee Dee to audition for the lead role in the school play. A resident has an intense job interview."
-        },
-        {
-          "id": 8070731,
-          "season_number": 32,
-          "episode_number": 135,
-          "key": "s32e135",
-          "name": "Wed 11 Nov 2026",
-          "air_date": "2026-11-11",
-          "overview": "Jonah's claims shake his family. Dee Dee sabotages her audition. And it's full steam ahead for one couple as they plan their wedding."
-        },
-        {
-          "id": 8116218,
-          "season_number": 32,
-          "episode_number": 136,
-          "key": "s32e136",
-          "name": "Mon 16 Nov 2026",
-          "air_date": "2026-11-16",
-          "overview": "Tony snaps at Dee Dee, who continues to act up, and Abigail rushes out of a staff meeting after a worrying call. Elsewhere, a resident refuses to keep more secrets."
-        },
-        {
-          "id": 8116220,
-          "season_number": 32,
-          "episode_number": 137,
-          "key": "s32e137",
-          "name": "Tue 17 Nov 2026",
-          "air_date": "2026-11-17",
-          "overview": "Alarm bells ring when Sienna realises that Dee Dee spent the night at Abigail's. Ste arranges to meet Imran. And Jack and Pearl plan their big day."
-        },
-        {
-          "id": 8116221,
-          "season_number": 32,
-          "episode_number": 138,
-          "key": "s32e138",
-          "name": "Wed 18 Nov 2026",
-          "air_date": "2026-11-18",
-          "overview": "Abigail and Sienna's feud deepens and the Hutchinsons are in crisis. Meanwhile, there's a tense showdown between Imran and Ste, and Sienna has a proposition for her overlapping family tree."
-        },
-        {
-          "id": 8146010,
-          "season_number": 32,
-          "episode_number": 139,
-          "key": "s32e139",
-          "name": "Mon 23 Nov 2026",
-          "air_date": "2026-11-23",
-          "overview": "Kathleen-Angel suffers heartbreak alone in the woods, and Theresa is forced to confess when her lies catch up with her. Meanwhile, a father and son put their cards on the table."
-        },
-        {
-          "id": 8146012,
-          "season_number": 32,
-          "episode_number": 140,
-          "key": "s32e140",
-          "name": "Tue 24 Nov 2026",
-          "air_date": "2026-11-24",
-          "overview": "Concern grows after Kathleen-Angel fails to return home. Sienna is warned to keep things professional at work. An affair is discovered. And a couple plan to elope."
-        },
-        {
-          "id": 8146013,
-          "season_number": 32,
-          "episode_number": 141,
-          "key": "s32e141",
-          "name": "Wed 25 Nov 2026",
-          "air_date": "2026-11-25",
-          "overview": "Frankie and Darren have a heart-to-heart, and Theresa is desperate for answers. Meanwhile, Ant reaches out to Kathleen-Angel and the young couple decide to give things another go."
-        },
-        {
-          "id": 8171220,
-          "season_number": 32,
-          "episode_number": 142,
-          "key": "s32e142",
-          "name": "Mon 30 Nov 2026",
-          "air_date": "2026-11-30",
-          "overview": "Jonah panics that his son is going the fly the nest. And Vicky's ready to take the next step in her relationship with Prince, but a familiar face threatens to ruin it."
-        },
-        {
-          "id": 8171221,
-          "season_number": 32,
-          "episode_number": 143,
-          "key": "s32e143",
-          "name": "Tue 01 Dec 2026",
-          "air_date": "2026-12-01",
-          "overview": "A confession rocks Prince. Darren fears for Frankie's future. And Jonah's outburst stuns his family."
-        },
-        {
-          "id": 8171222,
-          "season_number": 32,
-          "episode_number": 144,
-          "key": "s32e144",
-          "name": "Wed 02 Dec 2026",
-          "air_date": "2026-12-02",
-          "overview": "Wedding bells are ringing, but will the day go off without a hitch? Meanwhile, with love in the air, Warren hopes to re-ignite his own relationship."
-        },
-        {
-          "id": 8212935,
-          "season_number": 32,
-          "episode_number": 145,
-          "key": "s32e145",
-          "name": "Mon 07 Dec 2026",
-          "air_date": "2026-12-07",
-          "overview": "Jonah's erratic behaviour rings alarm bells for Beth. Gemma returns to the village, determined to take back what's hers... And a resident makes a life-changing decision."
-        },
-        {
-          "id": 8212936,
-          "season_number": 32,
-          "episode_number": 146,
-          "key": "s32e146",
-          "name": "Tue 08 Dec 2026",
-          "air_date": "2026-12-08",
-          "overview": "Donny and Misbah make it their mission to reunite their family, but can their warring children come to a truce? Elsewhere, Ste throws Leela a surprise party, while Leah plays Cupid for Ste and James."
-        },
-        {
-          "id": 8212938,
-          "season_number": 32,
-          "episode_number": 147,
-          "key": "s32e147",
-          "name": "Wed 09 Dec 2026",
-          "air_date": "2026-12-09",
-          "overview": "After her surprise birthday bash, Leela is feeling the love and decides to pay Tony a visit... Elsewhere, Dodger saves the day for Cleo, while Imran prepares to confess to the police."
-        },
-        {
-          "id": 8252455,
-          "season_number": 32,
-          "episode_number": 148,
-          "key": "s32e148",
-          "name": "Mon 14 Dec 2026",
-          "air_date": "2026-12-14",
-          "overview": "Cleo fears that she's been caught out when a formal complaint is made at work. Ste and James try to get the gossip from Leela. And Dodger struggles to get through to his daughter..."
-        },
-        {
-          "id": 8252456,
-          "season_number": 32,
-          "episode_number": 149,
-          "key": "s32e149",
-          "name": "Tue 15 Dec 2026",
-          "air_date": "2026-12-15",
-          "overview": "Dee Dee needs to get something off her chest. Meanwhile, Sienna digs for dirt, and Cleo has a heartbreaking decision to make."
-        },
-        {
-          "id": 8252457,
-          "season_number": 32,
-          "episode_number": 150,
-          "key": "s32e150",
-          "name": "Wed 16 Dec 2026",
-          "air_date": "2026-12-16",
-          "overview": "A panicked Sienna tries to find a last-minute venue for the Hollyoaks High staff Christmas party. A daughter plays matchmaker for her parents. And Warren offers Dodger some advice."
-        },
-        {
-          "id": 8276750,
-          "season_number": 32,
-          "episode_number": 151,
-          "key": "s32e151",
-          "name": "Christmas Episode 1",
-          "air_date": "2026-12-21",
-          "overview": "Things look up for the Hutchinsons when Tony has a breakthrough with Dee Dee. Frankie makes plans with a gift from Jack. And Warren wants to make Sebastian's Christmas dreams come true."
-        },
-        {
-          "id": 8276751,
-          "season_number": 32,
-          "episode_number": 152,
-          "key": "s32e152",
-          "name": "Christmas Episode 2",
-          "air_date": "2026-12-22",
-          "overview": "It's Christmas Eve in Hollyoaks, and Tony's in for a shock... Meanwhile, Dee Dee's torn between her head and her heart. And Warren's hunt for a sold-out toy leads to a dead end."
-        },
-        {
-          "id": 8276752,
-          "season_number": 32,
-          "episode_number": 153,
-          "key": "s32e153",
-          "name": "Christmas Episode 3",
-          "air_date": "2026-12-23",
-          "overview": "It's Christmas Day in Hollyoaks. Love is in the air for a former couple, while a miracle happens for a hopeful dad, and tensions brew over Christmas dinner."
-        },
-        {
-          "id": 8315431,
-          "season_number": 32,
-          "episode_number": 154,
-          "key": "s32e154",
-          "name": "Christmas Episode 4",
-          "air_date": "2026-12-28",
-          "overview": "Tony hosts a party at The Hutch for his friends, but the festivities come to a halt when a secret is blurted out... Meanwhile, newly single Cleo sets her sights on a former fling."
-        },
-        {
-          "id": 8315432,
-          "season_number": 32,
-          "episode_number": 155,
-          "key": "s32e155",
-          "name": "Christmas Episode 5",
-          "air_date": "2026-12-29",
-          "overview": "Frankie is on a mission to become Caleb's primary caregiver. Dee Dee catches Leela sneaking out of Tony's room. And Darren tries to cheer up Maddox."
-        },
-        {
-          "id": 8315433,
-          "season_number": 32,
-          "episode_number": 156,
-          "key": "s32e156",
-          "name": "Christmas Episode 6",
-          "air_date": "2026-12-30",
-          "overview": "It's New Year's Eve in Hollyoaks, and Frankie ropes in Lucas on a mission to find out the truth. Meanwhile, residents ring in the new year at The Dog, and Maddox extends an olive branch."
-        }
-      ]
-    },
-    {
       "id": 107113,
       "name": "Only Murders in the Building",
       "original_name": "Only Murders in the Building",
@@ -10295,7 +8937,7 @@
         "Apple TV"
       ],
       "popularity": 71.69,
-      "vote_average": 7.6,
+      "vote_average": 7.5,
       "last_air_date": "2026-12-22",
       "next_air_date": "",
       "franchise": "",
@@ -11083,69 +9725,9 @@
           "season_number": 2,
           "episode_number": 10,
           "key": "s02e10",
-          "name": "Like Nobody’s Watching",
+          "name": "Like Nobody's Watching",
           "air_date": "2026-12-29",
           "overview": "Paired together in the final round with millions at stake, Santi and Pryce put on a show."
-        }
-      ]
-    },
-    {
-      "id": 343253,
-      "name": "TIMBERLAKE",
-      "original_name": "TIMBERLAKE",
-      "first_air_date": "2026-12-10",
-      "status": "Ended",
-      "overview": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
-      "poster_path": "/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
-      "backdrop_path": "/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
-      "original_language": "en",
-      "genres": [
-        "Documentary"
-      ],
-      "networks": [
-        "Apple TV"
-      ],
-      "popularity": 16.29,
-      "vote_average": 5.5,
-      "last_air_date": "2026-12-22",
-      "next_air_date": "",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 8166597,
-          "season_number": 1,
-          "episode_number": 1,
-          "key": "s01e01",
-          "name": "Big Justin, Little Justin",
-          "air_date": "2026-12-10",
-          "overview": "From childhood to boy band superstardom, Justin recounts the early years that started it all."
-        },
-        {
-          "id": 8166599,
-          "season_number": 1,
-          "episode_number": 2,
-          "key": "s01e02",
-          "name": "Justified",
-          "air_date": "2026-12-10",
-          "overview": "Justin reflects on the chaos of pop superstardom, his first love, and the 2004 halftime show."
-        },
-        {
-          "id": 8166600,
-          "season_number": 1,
-          "episode_number": 3,
-          "key": "s01e03",
-          "name": "King of the Jungle",
-          "air_date": "2026-12-17",
-          "overview": "Balancing a landmark career and family life, Justin and Jessica open up about challenges they've faced."
-        },
-        {
-          "id": 8166601,
-          "season_number": 1,
-          "episode_number": 4,
-          "key": "s01e04",
-          "name": "Under the Influence",
-          "air_date": "2026-12-22",
-          "overview": "As the toll of thirty years in the spotlight becomes impossible to ignore, Justin decides what's next."
         }
       ]
     },
@@ -12328,6 +10910,400 @@
       ]
     },
     {
+      "id": 57532,
+      "name": "PAW Patrol",
+      "original_name": "PAW Patrol",
+      "first_air_date": "2013-08-12",
+      "status": "Returning Series",
+      "overview": "Marshall, Rocky, Rubble, Zuma and Skye are doing their best to protect the people of their town. Led by Ryder, a tech-savvy 10-year-old boy, each of them is equipped with special equipment and together they help anyone who finds themselves in trouble. No task is too big for them and no puppy is too small.",
+      "poster_path": "/8HXkgUBO5OF8ZK9XbY69RM4S5rv.jpg",
+      "backdrop_path": "/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
+      "original_language": "en",
+      "genres": [
+        "Animation",
+        "Kids"
+      ],
+      "networks": [
+        "Nickelodeon"
+      ],
+      "popularity": 96.55,
+      "vote_average": 7.0,
+      "last_air_date": "2026-12-18",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 6921327,
+          "season_number": 13,
+          "episode_number": 1,
+          "key": "s13e01",
+          "name": "Pups Solve a Snap-N-Wrap Problem",
+          "air_date": "2026-03-09",
+          "overview": "Before Chickaletta's playdate with Baby Yukiko, Mayor Goodway baby-proofs the playground, wrapping everything in rubbery Snap-N-Wrap - and gets stuck!"
+        },
+        {
+          "id": 6921328,
+          "season_number": 13,
+          "episode_number": 2,
+          "key": "s13e02",
+          "name": "Pups Save Helga and the Dingers",
+          "air_date": "2026-03-10",
+          "overview": "When Mayor Humdinger loses his voice on the day of the Annual Adventure Bay Sing-Off, a competition to find the best singer in town, someone else steps up to replace him."
+        },
+        {
+          "id": 6921329,
+          "season_number": 13,
+          "episode_number": 3,
+          "key": "s13e03",
+          "name": "Pups Save the Orienteers",
+          "air_date": "2026-03-11",
+          "overview": "Things go wrong for Mr. Porter and Winnie Winnington at the orienteering relay in Yellowbone National Park."
+        },
+        {
+          "id": 6921330,
+          "season_number": 13,
+          "episode_number": 4,
+          "key": "s13e04",
+          "name": "Pups Save Teatime",
+          "air_date": "2026-03-12",
+          "overview": "Mayor Goodway invites her friend Helga Humdinger, and her rival Mayor Humdinger, to City Hall for afternoon tea."
+        },
+        {
+          "id": 6921331,
+          "season_number": 13,
+          "episode_number": 5,
+          "key": "s13e05",
+          "name": "Pups and the Alien Grandpa",
+          "air_date": "2026-06-05",
+          "overview": "Cap'n Turbot tells the tale of how he learned to speak fluent \"alien\" while shipwrecked with an Alien Grandpa!"
+        },
+        {
+          "id": 6921332,
+          "season_number": 13,
+          "episode_number": 6,
+          "key": "s13e06",
+          "name": "Pups Save a Lemon-Loving Duckling",
+          "air_date": "2026-06-05",
+          "overview": "A lemon-loving baby duckling from Yumi's Farm gets mixed up in a delivery to Lizzy's Lemonade Shoppe."
+        },
+        {
+          "id": 6921333,
+          "season_number": 13,
+          "episode_number": 7,
+          "key": "s13e07",
+          "name": "Pups Save a Hum-Kicker",
+          "air_date": "2026-06-12",
+          "overview": "Mayor Humdinger turns up the power on his robotic soccer cleats, the 'Hum-Kickers', and starts wrecking the town!"
+        },
+        {
+          "id": 6921335,
+          "season_number": 13,
+          "episode_number": 8,
+          "key": "s13e08",
+          "name": "Pups Save the One-Man Band",
+          "air_date": "2026-06-12",
+          "overview": "Francois causes musical mayhem, as a one-man band, when he plans a special song for Wally's birthday."
+        },
+        {
+          "id": 7090182,
+          "season_number": 13,
+          "episode_number": 9,
+          "key": "s13e09",
+          "name": "Air Rescue: Pups Save the Mother Tree",
+          "air_date": "2026-06-19",
+          "overview": "In the jungle, Tracker and Lucita Buena call on the Air Rescue Pups to help save an irreplaceable Mother Tree."
+        },
+        {
+          "id": 7090183,
+          "season_number": 13,
+          "episode_number": 10,
+          "key": "s13e10",
+          "name": "Pups Save the Ice Cream Truck",
+          "air_date": "2026-06-19",
+          "overview": "When the freezer in Mr. Porter's new Ice Cream Truck breaks, it's up to the PAW Patrol to fix the freezer before everything melts!"
+        },
+        {
+          "id": 7090184,
+          "season_number": 13,
+          "episode_number": 11,
+          "key": "s13e11",
+          "name": "Pups Save a Woodland Walrus",
+          "air_date": "2026-06-26",
+          "overview": "After stowing away on the Turbots' camping trip, Wally the walrus gets stuck in a mountain crevasse! It's up to Everest and the PAW Patrol to rescue him."
+        },
+        {
+          "id": 7090185,
+          "season_number": 13,
+          "episode_number": 12,
+          "key": "s13e12",
+          "name": "Pups Save a DJ in a Jam",
+          "air_date": "2026-06-26",
+          "overview": "Mayor Humdinger challenges Rubble for the right to deejay a dance party on Jake's Mountain."
+        },
+        {
+          "id": 7488151,
+          "season_number": 13,
+          "episode_number": 13,
+          "key": "s13e13",
+          "name": "Pups and the Digi Tal Safety Suit",
+          "air_date": "2026-07-10",
+          "overview": "After Danny's baseball accident, Digi and Tal create a bouncy safety suit for him to wear. But when Danny bounces away, the PAW Patrol have to find him."
+        },
+        {
+          "id": 7488153,
+          "season_number": 13,
+          "episode_number": 14,
+          "key": "s13e14",
+          "name": "Pups Put a Mouse on the Move",
+          "air_date": "2026-07-10",
+          "overview": "Francois' fancy fromage goes missing before the cheese competition, and with Chase's nose plagued by allergies, he enlists Squeak the mouse to lead the rescue!"
+        },
+        {
+          "id": 7488155,
+          "season_number": 13,
+          "episode_number": 15,
+          "key": "s13e15",
+          "name": "Pups Save a Solar System",
+          "air_date": "2026-07-17",
+          "overview": "Francois builds a person-sized solar system attraction to celebrate the appearance of a shooting star. But when the remote control goes haywire, it sends the attraction soaring."
+        },
+        {
+          "id": 7488157,
+          "season_number": 13,
+          "episode_number": 16,
+          "key": "s13e16",
+          "name": "Pups Save the Suitcase",
+          "air_date": "2026-07-17",
+          "overview": "Lizzy returns from Adventure City with a priceless family heirloom. But when her bag gets mixed up with Danny's stunt bag, the PAW Patrol need to find him and swap the cases before Danny gets hurt."
+        },
+        {
+          "id": 7488160,
+          "season_number": 13,
+          "episode_number": 17,
+          "key": "s13e17",
+          "name": "Fire Rescue: Pups and the Missing Water Mystery",
+          "air_date": "2026-07-24",
+          "overview": "When Mr. Park's rooftop garden accidentally catches fire, the Fire Rescue Pups make a terrible discovery: there's no water in Adventure Bay! Marshall and Skye go in search of a solution to the missing water mystery before the flam"
+        },
+        {
+          "id": 7488161,
+          "season_number": 13,
+          "episode_number": 18,
+          "key": "s13e18",
+          "name": "Pups Save a Squirrely Cabin",
+          "air_date": "2026-07-24",
+          "overview": "A trio of mischievous squirrels have concocted a plan to take over Jake's cozy mountain cabin. Now it's up to Everest and the pups to rescue Jake and find a way to get his home back."
+        },
+        {
+          "id": 6960513,
+          "season_number": 13,
+          "episode_number": 19,
+          "key": "s13e19",
+          "name": "Pups Save the Dino Chicken",
+          "air_date": "2026-09-07",
+          "overview": ""
+        },
+        {
+          "id": 7590712,
+          "season_number": 14,
+          "episode_number": 1,
+          "key": "s14e01",
+          "name": "Pups Stop the Garboni",
+          "air_date": "2026-07-31",
+          "overview": "Farmer Al's new machine, the Garboni goes haywire, and it's up to Ryder and the PAW Patrol to stop it before it gives them the slip."
+        },
+        {
+          "id": 7590717,
+          "season_number": 14,
+          "episode_number": 2,
+          "key": "s14e02",
+          "name": "Pups Save the Porcupine",
+          "air_date": "2026-07-31",
+          "overview": "The PAW Patrol have to catch a trouble making sleepy porcupine and bring it back to the woods."
+        },
+        {
+          "id": 7548679,
+          "season_number": 14,
+          "episode_number": 3,
+          "key": "s14e03",
+          "name": "Pups and the Ace of the Skies",
+          "air_date": "2026-08-07",
+          "overview": "Ace's plane gets stuck in the mountains while giving pilot lessons to Skye and it's up to the PAW Patrol to rescue the stranded pilots."
+        },
+        {
+          "id": 7548682,
+          "season_number": 14,
+          "episode_number": 4,
+          "key": "s14e04",
+          "name": "Pups Save the Babysitter",
+          "air_date": "2026-08-07",
+          "overview": "Roles are reversed when Priya has to save the PAW Patrol when animal hijinks ensue."
+        },
+        {
+          "id": 7645500,
+          "season_number": 14,
+          "episode_number": 5,
+          "key": "s14e05",
+          "name": "Pups Save a Splashy Bottom",
+          "air_date": "2026-08-14",
+          "overview": "The Pups are on the case when mechanical issues occur at the new water park, Splashy Bottom."
+        },
+        {
+          "id": 7645501,
+          "season_number": 14,
+          "episode_number": 6,
+          "key": "s14e06",
+          "name": "Pups Save a Daring Tour Guide",
+          "air_date": "2026-08-14",
+          "overview": "The Pups have to save ancient relics when hijinks ensue at Danny's new job at the Museum."
+        },
+        {
+          "id": 7688900,
+          "season_number": 14,
+          "episode_number": 7,
+          "key": "s14e07",
+          "name": "Pups Save the Farm Festival",
+          "air_date": "2026-08-21",
+          "overview": "The pups are on the hunt for a mysterious critter chewing up everything in sight at the farm."
+        },
+        {
+          "id": 7688901,
+          "season_number": 14,
+          "episode_number": 8,
+          "key": "s14e08",
+          "name": "Pups and the Bubble Bath Bay!",
+          "air_date": "2026-08-21",
+          "overview": "Rocky falls asleep while avoiding a bath at the Pet Parlor and dreams of a sudsy adventure."
+        },
+        {
+          "id": 7796078,
+          "season_number": 14,
+          "episode_number": 9,
+          "key": "s14e09",
+          "name": "Pups vs. the Dino Doubles",
+          "air_date": "2026-09-04",
+          "overview": "Humdinger wants to be mayor of Dino Island and uses a duplicator to make copies of dinosaurs. The PAW Patrol must enlist the help of the island's dinosaurs to stop Mayor Humdinger."
+        },
+        {
+          "id": 7796080,
+          "season_number": 14,
+          "episode_number": 10,
+          "key": "s14e10",
+          "name": "Pups Save Dino Digi and Tal",
+          "air_date": "2026-09-11",
+          "overview": "Digi & Tal are visiting Dino Island to help Rex with dinosaur safety. When they take safety too far, they accidentally put the island at risk."
+        },
+        {
+          "id": 7796079,
+          "season_number": 14,
+          "episode_number": 11,
+          "key": "s14e11",
+          "name": "Pups Save a Dino Daredevil",
+          "air_date": "2026-09-11",
+          "overview": "When Daring Danny X's epic dino-stunt goes awry, he winds up with a grouchy Spinosaurus on his trail!"
+        },
+        {
+          "id": 7796082,
+          "season_number": 14,
+          "episode_number": 12,
+          "key": "s14e12",
+          "name": "Pups Save a Dino Documentary",
+          "air_date": "2026-09-18",
+          "overview": "Vanessa Pressley is on Dino Island to film her new dino documentary. Her and the cameraman get carried off by a Brachiosaurus."
+        },
+        {
+          "id": 7796083,
+          "season_number": 14,
+          "episode_number": 13,
+          "key": "s14e13",
+          "name": "Pups Save a Grump-a-saurus",
+          "air_date": "2026-09-18",
+          "overview": "Humdinger and Helga visit Dino Island, and get trapped in a cave. The pups have to save everyone before hot lava spills!"
+        },
+        {
+          "id": 7848084,
+          "season_number": 14,
+          "episode_number": 14,
+          "key": "s14e14",
+          "name": "Pups vs The Velociraptors!",
+          "air_date": "2026-09-23",
+          "overview": ""
+        },
+        {
+          "id": 7848085,
+          "season_number": 14,
+          "episode_number": 15,
+          "key": "s14e15",
+          "name": "Pups Save a T-Rex in Trouble",
+          "air_date": "2026-09-23",
+          "overview": ""
+        },
+        {
+          "id": 7896052,
+          "season_number": 14,
+          "episode_number": 16,
+          "key": "s14e16",
+          "name": "Pups and the Clumsy Heroes!",
+          "air_date": "2026-09-28",
+          "overview": ""
+        },
+        {
+          "id": 7898222,
+          "season_number": 14,
+          "episode_number": 17,
+          "key": "s14e17",
+          "name": "Pups Save the Baby Brachiosaurus!",
+          "air_date": "2026-09-30",
+          "overview": ""
+        },
+        {
+          "id": 7898228,
+          "season_number": 14,
+          "episode_number": 18,
+          "key": "s14e18",
+          "name": "Pups and the Dino Racers",
+          "air_date": "2026-09-30",
+          "overview": ""
+        },
+        {
+          "id": 7911293,
+          "season_number": 14,
+          "episode_number": 19,
+          "key": "s14e19",
+          "name": "Pups Save the Dinosaur Pirates",
+          "air_date": "2026-10-02",
+          "overview": ""
+        },
+        {
+          "id": 8229399,
+          "season_number": 14,
+          "episode_number": 20,
+          "key": "s14e20",
+          "name": "Pups Save the Sleigh Team!",
+          "air_date": "2026-10-04",
+          "overview": ""
+        },
+        {
+          "id": 8304417,
+          "season_number": 14,
+          "episode_number": 21,
+          "key": "s14e21",
+          "name": "Pups Stop a Snow Queen",
+          "air_date": "2026-12-18",
+          "overview": "When Sweetie steals a magic crown that allows her to cover Adventure Bay in snow and declare herself \"Snow Queen Sweetie\", the PAW Patrol must save the day from snowy emergencies and get the crown back!"
+        },
+        {
+          "id": 8304420,
+          "season_number": 14,
+          "episode_number": 22,
+          "key": "s14e22",
+          "name": "Pups and the Supersized Snowman",
+          "air_date": "2026-12-18",
+          "overview": "Giant snowballs roll down Jake's Mountain, and the pups must stop them!"
+        }
+      ]
+    },
+    {
       "id": 291074,
       "name": "ted: the animated series",
       "original_name": "ted: the animated series",
@@ -12425,98 +11401,109 @@
       ]
     },
     {
-      "id": 289729,
-      "name": "Unaccustomed Earth",
-      "original_name": "Unaccustomed Earth",
-      "first_air_date": "2026-12-17",
+      "id": 72748,
+      "name": "Strike",
+      "original_name": "Strike",
+      "first_air_date": "2017-08-27",
       "status": "Returning Series",
-      "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-      "poster_path": "/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "backdrop_path": "/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg",
+      "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "poster_path": "/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "backdrop_path": "/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
       "original_language": "en",
       "genres": [
-        "Drama"
+        "Crime",
+        "Drama",
+        "Mystery"
       ],
       "networks": [
-        "Netflix"
+        "BBC One"
       ],
-      "popularity": 18.34,
-      "vote_average": 6.6,
-      "last_air_date": "2026-12-17",
+      "popularity": 35.43,
+      "vote_average": 7.3,
+      "last_air_date": "2026-12-15",
       "next_air_date": "",
       "franchise": "",
       "episodes": [
         {
-          "id": 6166837,
-          "season_number": 1,
+          "id": 5791472,
+          "season_number": 6,
           "episode_number": 1,
-          "key": "s01e01",
-          "name": "Once in a Lifetime",
-          "air_date": "2026-12-17",
-          "overview": "Parul Chaudhury brings her family from Mumbai to the US after learning she has cancer, moving in with friends in a close-knit Indian American community."
+          "key": "s06e01",
+          "name": "Episode 1",
+          "air_date": "2024-12-16",
+          "overview": "Edie Ledwell, the co-creator of a cult TV cartoon, The Ink Black Heart, is being harassed by an online figure, Anomie. She asks Robin to uncover Anomie's true identity."
         },
         {
-          "id": 8283369,
-          "season_number": 1,
+          "id": 5791473,
+          "season_number": 6,
           "episode_number": 2,
-          "key": "s01e02",
-          "name": "Year's End",
-          "air_date": "2026-12-17",
-          "overview": "Surprises and hang-ups complicate Hema and Kaushik's budding romance. Jai grows frustrated over Amit's renewed presence in his and Parul's lives."
+          "key": "s06e02",
+          "name": "Episode 2",
+          "air_date": "2024-12-17",
+          "overview": "Robin, Strike and Barclay all take risks to further the investigation now that they think Anomie probably killed Edie Ledwell. Strike receives an unexpected and unwelcome visitor."
         },
         {
-          "id": 8283370,
-          "season_number": 1,
+          "id": 5791476,
+          "season_number": 6,
           "episode_number": 3,
-          "key": "s01e03",
-          "name": "Only Goodness",
-          "air_date": "2026-12-17",
-          "overview": "Jai and Ruma each suspect Parul is hiding something. Amit accepts a lucrative offer. A reluctant Hema finds unexpected support during a doctor's visit."
+          "key": "s06e03",
+          "name": "Episode 3",
+          "air_date": "2024-12-23",
+          "overview": "Robin and Strike make a major breakthrough, having eliminated several suspects. Robin's cover is blown, and Strike stays the night at her new flat. Meanwhile, Anomie claims another two victims."
         },
         {
-          "id": 8283371,
-          "season_number": 1,
+          "id": 5791479,
+          "season_number": 6,
           "episode_number": 4,
-          "key": "s01e04",
-          "name": "Nobody's Business",
-          "air_date": "2026-12-17",
-          "overview": "The Chaudhury and Mukherjee families converge at the Cambridge community's garba, where burgeoning relationships and simmering tensions collide."
+          "key": "s06e04",
+          "name": "Episode 4",
+          "air_date": "2024-12-24",
+          "overview": "The agency is the target of a devastating attack. Strike figures out who killed Edie, and having secured proof, Robin puts herself in danger in order to save lives."
         },
         {
-          "id": 8283372,
-          "season_number": 1,
+          "id": 8150473,
+          "season_number": 7,
+          "episode_number": 1,
+          "key": "s07e01",
+          "name": "Episode 1",
+          "air_date": "2026-12-06",
+          "overview": "A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the case."
+        },
+        {
+          "id": 8150474,
+          "season_number": 7,
+          "episode_number": 2,
+          "key": "s07e02",
+          "name": "Episode 2",
+          "air_date": "2026-12-07",
+          "overview": "Robin goes undercover at the Universal Humanitarian Church's Norfolk HQ. Strike investigates the suspicious death of the daughter of the church's charismatic leader."
+        },
+        {
+          "id": 8172783,
+          "season_number": 7,
+          "episode_number": 3,
+          "key": "s07e03",
+          "name": "Episode 3",
+          "air_date": "2026-12-13",
+          "overview": "At Chapman Farm, Robin is able to gain useful information despite being subject to UHC indoctrination. Strike's investigations are interrupted as he processes upsetting news."
+        },
+        {
+          "id": 8172784,
+          "season_number": 7,
+          "episode_number": 4,
+          "key": "s07e04",
+          "name": "Episode 4",
+          "air_date": "2026-12-14",
+          "overview": "Strike and Robin race against time to uncover enough evidence of UHC wrongdoing. Former church members are targeted, and suspicion of Robin mounts at Chapman Farm."
+        },
+        {
+          "id": 8172785,
+          "season_number": 7,
           "episode_number": 5,
-          "key": "s01e05",
-          "name": "A Choice of Accommodations",
-          "air_date": "2026-12-17",
-          "overview": "As cracks grow in Amit and Nina's relationship, Jai moves the family into a new home to separate Kaushik from Hema — and Parul reveals a painful truth."
-        },
-        {
-          "id": 8283374,
-          "season_number": 1,
-          "episode_number": 6,
-          "key": "s01e06",
-          "name": "Hell-Heaven",
-          "air_date": "2026-12-17",
-          "overview": "Nina uncovers signs of betrayal after Amit disappears. Parul and Jai confront bitter truths within their marriage. A trip helps Ruma and Adam reconnect."
-        },
-        {
-          "id": 8283376,
-          "season_number": 1,
-          "episode_number": 7,
-          "key": "s01e07",
-          "name": "Going Ashore",
-          "air_date": "2026-12-17",
-          "overview": "As the relationship between the Chaudhury and Mukherjee families starts fracturing, Jai considers a new path forward and Amit faces his feelings."
-        },
-        {
-          "id": 8283378,
-          "season_number": 1,
-          "episode_number": 8,
-          "key": "s01e08",
-          "name": "Unaccustomed Earth",
-          "air_date": "2026-12-17",
-          "overview": "Frustration and heartache rule over a contentious Thanksgiving dinner as the families must confront their past choices and uncertain futures."
+          "key": "s07e05",
+          "name": "Episode 5",
+          "air_date": "2026-12-15",
+          "overview": "A daring escape from Chapman Farm reunites Robin and Strike. New threats emerge as they piece together the truth about UHC's past and the scale of its current crimes."
         }
       ]
     },
@@ -13508,6 +12495,103 @@
           "name": "Viral",
           "air_date": "2027-01-13",
           "overview": ""
+        }
+      ]
+    },
+    {
+      "id": 336108,
+      "name": "Grifters",
+      "original_name": "Rauls",
+      "first_air_date": "2026-12-09",
+      "status": "Returning Series",
+      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+      "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
+      "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "original_language": "pt",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "networks": [
+        "Netflix"
+      ],
+      "popularity": 33.58,
+      "vote_average": 7.0,
+      "last_air_date": "2026-12-09",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 7838503,
+          "season_number": 1,
+          "episode_number": 1,
+          "key": "s01e01",
+          "name": "No Consequences",
+          "air_date": "2026-12-09",
+          "overview": "On his twentieth birthday, Gabriel counts on a work bonus to help with the family debt, but all he gets is disappointment. Something has to change, fast."
+        },
+        {
+          "id": 8236982,
+          "season_number": 1,
+          "episode_number": 2,
+          "key": "s01e02",
+          "name": "The Economic Theory of Crime",
+          "air_date": "2026-12-09",
+          "overview": "After a close call, Biel gets pulled into Richard's bigger scam, while a sidelined cop vows to catch them."
+        },
+        {
+          "id": 8236983,
+          "season_number": 1,
+          "episode_number": 3,
+          "key": "s01e03",
+          "name": "Scammed",
+          "air_date": "2026-12-09",
+          "overview": "As Patrícia's past comes to light, Gabriel falls for her while the crew sets up a new hideout, but a close call and rising tension put the scam at risk."
+        },
+        {
+          "id": 8236984,
+          "season_number": 1,
+          "episode_number": 4,
+          "key": "s01e04",
+          "name": "The Hits Keep Coming",
+          "air_date": "2026-12-09",
+          "overview": "Haunted by memories of his father and the loan shark, Gabriel fights with Patrícia as his mother seeks a way out and a feud with Chacota boils over."
+        },
+        {
+          "id": 8236985,
+          "season_number": 1,
+          "episode_number": 5,
+          "key": "s01e05",
+          "name": "The Skilled 7",
+          "air_date": "2026-12-09",
+          "overview": "With nothing left to lose, Gabriel and his mother lean on a familiar face, while Patrícia looks for a new way to make money."
+        },
+        {
+          "id": 8236986,
+          "season_number": 1,
+          "episode_number": 6,
+          "key": "s01e06",
+          "name": "A Big Night",
+          "air_date": "2026-12-09",
+          "overview": "A luxury-building scam draws the crew into a world of rich parties, while Richard and Biel's mother find comfort in the church."
+        },
+        {
+          "id": 8236987,
+          "season_number": 1,
+          "episode_number": 7,
+          "key": "s01e07",
+          "name": "Never Enough",
+          "air_date": "2026-12-09",
+          "overview": "Biel recruits a team for his biggest scam yet, but as it starts to pay off, Botelho closes in and the pressure tears the crew apart."
+        },
+        {
+          "id": 8236988,
+          "season_number": 1,
+          "episode_number": 8,
+          "key": "s01e08",
+          "name": "Game Over",
+          "air_date": "2026-12-09",
+          "overview": "The scam pays off and the crew celebrates, but the money is dirty and Botelho is hunting them down. Gabriel must decide what he's willing to lose."
         }
       ]
     },
@@ -14655,6 +13739,122 @@
       ]
     },
     {
+      "id": 247718,
+      "name": "MobLand",
+      "original_name": "MobLand",
+      "first_air_date": "2025-03-30",
+      "status": "Returning Series",
+      "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+      "poster_path": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "backdrop_path": "/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "original_language": "en",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "networks": [
+        "Paramount+",
+        "Paramount+"
+      ],
+      "popularity": 106.18,
+      "vote_average": 8.7,
+      "last_air_date": "2026-11-20",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 7492637,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "I Wanna Be Your Dog",
+          "air_date": "2026-09-18",
+          "overview": "Maeve and Conrad go to the dogs, leaving Harry to deal with the messy fallout; Jan makes a startling confession; Kevin and Seraphina both look to the future; Tattersall puts his cards on the table."
+        },
+        {
+          "id": 7492638,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "Song 2",
+          "air_date": "2026-09-25",
+          "overview": "With Conrad’s self-control slipping, Maeve makes plans of her own while Jan hits Harry with a hard truth. Smelling blood, Frankie and Tattersall circle like sharks."
+        },
+        {
+          "id": 7492640,
+          "season_number": 2,
+          "episode_number": 3,
+          "key": "s02e03",
+          "name": "Bonzo Goes to Bitburg",
+          "air_date": "2026-10-02",
+          "overview": "Maeve probes Conrad for secrets, positioning herself against threats old and new. As Frankie forces a high‑stakes sit-down, Kevin and Harry game out their strategy."
+        },
+        {
+          "id": 7492641,
+          "season_number": 2,
+          "episode_number": 4,
+          "key": "s02e04",
+          "name": "Blank Curtain",
+          "air_date": "2026-10-09",
+          "overview": "The Harrigans reel from an unexpected turn of events, triggering Harry to do damage control before police scrutiny closes in. Maeve's unseen hand moves Eddie out of London as Seraphina makes a new alliance and Conrad re-asserts hi"
+        },
+        {
+          "id": 7492642,
+          "season_number": 2,
+          "episode_number": 5,
+          "key": "s02e05",
+          "name": "Birdland",
+          "air_date": "2026-10-16",
+          "overview": "Conrad declares war, stacking bodies and turning the Cotswolds into a fortress. Maeve plays puppet-master, sending Eddie on a mission before secrets start to spill and a hit hurtles the Harrigans into all‑out chaos."
+        },
+        {
+          "id": 7492643,
+          "season_number": 2,
+          "episode_number": 6,
+          "key": "s02e06",
+          "name": "A Different Corner",
+          "air_date": "2026-10-23",
+          "overview": "Licking wounds and turning on each other after fleeing Frankie's assault, Seraphina goes all in, pitching the Harrigans on a global power play, while Maeve and Harry square off over crossed lines."
+        },
+        {
+          "id": 7492644,
+          "season_number": 2,
+          "episode_number": 7,
+          "key": "s02e07",
+          "name": "Ace of Spades",
+          "air_date": "2026-10-30",
+          "overview": "The Harrigans lock down the Cotswolds and roll back into London to shake the tree – buying loyalty with cash, threats, and broken fingers. Maeve tightens the screws within the family, while Harry walks into a trap."
+        },
+        {
+          "id": 7492646,
+          "season_number": 2,
+          "episode_number": 8,
+          "key": "s02e08",
+          "name": "We Don't Talk Anymore",
+          "air_date": "2026-11-06",
+          "overview": "Harry's covert strike pours petrol on the escalating war. Eddie slides further off the rails under Maeve's manipulations. Bella and Seraphina plot a long game as Conrad starts to crack, and a new adversary enters the frame."
+        },
+        {
+          "id": 7492647,
+          "season_number": 2,
+          "episode_number": 9,
+          "key": "s02e09",
+          "name": "Nervous Breakdown",
+          "air_date": "2026-11-13",
+          "overview": "Frankie goes full nuclear as Maeve and Conrad chase one last mad score."
+        },
+        {
+          "id": 7492648,
+          "season_number": 2,
+          "episode_number": 10,
+          "key": "s02e10",
+          "name": "The Queen Is Dead",
+          "air_date": "2026-11-20",
+          "overview": "Coordinated raids set the Harrigans' empire on fire. With Conrad's blessing Harry cuts a savage deal. Meanwhile, Maeve turns the voltage up as Frankie takes a massive gamble and Eddie bottles it again."
+        }
+      ]
+    },
+    {
       "id": 10029,
       "name": "Great Performances",
       "original_name": "Great Performances",
@@ -15159,6 +14359,202 @@
           "name": "Forever",
           "air_date": "2026-11-10",
           "overview": "Vision's quest to embrace his true identity comes to a close."
+        }
+      ]
+    },
+    {
+      "id": 196322,
+      "name": "Dark Matter",
+      "original_name": "Dark Matter",
+      "first_air_date": "2024-05-07",
+      "status": "Canceled",
+      "overview": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself.",
+      "poster_path": "/c6MRUtPk0nEPQ9FBD9RdRKt2rIm.jpg",
+      "backdrop_path": "/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
+      "original_language": "en",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "networks": [
+        "Apple TV"
+      ],
+      "popularity": 26.56,
+      "vote_average": 7.8,
+      "last_air_date": "2026-10-29",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 3627806,
+          "season_number": 1,
+          "episode_number": 1,
+          "key": "s01e01",
+          "name": "Are You Happy in Your Life?",
+          "air_date": "2024-05-07",
+          "overview": "Physics professor and family man Jason Dessen is abducted from everything he loves."
+        },
+        {
+          "id": 4115937,
+          "season_number": 1,
+          "episode_number": 2,
+          "key": "s01e02",
+          "name": "Trip of a Lifetime",
+          "air_date": "2024-05-07",
+          "overview": "Jason wakes to a life that makes no sense—he doesn't have a family and he's created something extraordinary."
+        },
+        {
+          "id": 4115938,
+          "season_number": 1,
+          "episode_number": 3,
+          "key": "s01e03",
+          "name": "The Box",
+          "air_date": "2024-05-14",
+          "overview": "Leighton and Amanda show Jason his groundbreaking invention. Daniela and Jason2 throw a dinner party."
+        },
+        {
+          "id": 5127542,
+          "season_number": 1,
+          "episode_number": 4,
+          "key": "s01e04",
+          "name": "The Corridor",
+          "air_date": "2024-05-21",
+          "overview": "Jason and Amanda fight to stay alive in the dangerous Corridor. Jason2 makes some life changes and visits an old friend."
+        },
+        {
+          "id": 5127543,
+          "season_number": 1,
+          "episode_number": 5,
+          "key": "s01e05",
+          "name": "Worldless",
+          "air_date": "2024-05-28",
+          "overview": "As they learn more about the Box, Jason and Amanda see alternate versions of their lives. Jason2 begins training a potential investor."
+        },
+        {
+          "id": 5127544,
+          "season_number": 1,
+          "episode_number": 6,
+          "key": "s01e06",
+          "name": "Superposition",
+          "air_date": "2024-06-04",
+          "overview": "Daniela suspects something's not right with her husband. Jason and Amanda grow closer."
+        },
+        {
+          "id": 5127545,
+          "season_number": 1,
+          "episode_number": 7,
+          "key": "s01e07",
+          "name": "In the Fires of Dead Stars",
+          "air_date": "2024-06-11",
+          "overview": "Jason and Amanda visit a breathtaking world. To hide the truth from Daniela, Jason2 takes desperate action."
+        },
+        {
+          "id": 5127546,
+          "season_number": 1,
+          "episode_number": 8,
+          "key": "s01e08",
+          "name": "Jupiter",
+          "air_date": "2024-06-18",
+          "overview": "Panicked and cornered, Jason2 tells Daniela and Charlie they need to leave town immediately."
+        },
+        {
+          "id": 5127547,
+          "season_number": 1,
+          "episode_number": 9,
+          "key": "s01e09",
+          "name": "Entanglement",
+          "air_date": "2024-06-25",
+          "overview": "The Dessens' world comes crashing down."
+        },
+        {
+          "id": 7122410,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "A Quiet Life",
+          "air_date": "2026-08-27",
+          "overview": "The Dessens receive an unwelcome visitor. Ryan finds Amanda. Leighton finds himself."
+        },
+        {
+          "id": 7122411,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "A Perfect World",
+          "air_date": "2026-09-03",
+          "overview": "The search for a new home starts again. Amanda and Ryan set off on a quest."
+        },
+        {
+          "id": 7122412,
+          "season_number": 2,
+          "episode_number": 3,
+          "key": "s02e03",
+          "name": "Everything Beautiful, Everything Terrible",
+          "air_date": "2026-09-10",
+          "overview": "Jason's fixation on the Box tests his marriage. Ryan and Amanda step into a world forever changed."
+        },
+        {
+          "id": 7122413,
+          "season_number": 2,
+          "episode_number": 4,
+          "key": "s02e04",
+          "name": "Stars, Hide Your Fires",
+          "air_date": "2026-09-17",
+          "overview": "The Dessens reach their breaking point."
+        },
+        {
+          "id": 7122414,
+          "season_number": 2,
+          "episode_number": 5,
+          "key": "s02e05",
+          "name": "Love and Be Loved",
+          "air_date": "2026-09-24",
+          "overview": "The story of a Jason who lost his family."
+        },
+        {
+          "id": 7122415,
+          "season_number": 2,
+          "episode_number": 6,
+          "key": "s02e06",
+          "name": "What the Universe Is Made Of",
+          "air_date": "2026-10-01",
+          "overview": "Daniela meets someone from her past. Jason pursues his dream. Leighton unveils a new project."
+        },
+        {
+          "id": 7122416,
+          "season_number": 2,
+          "episode_number": 7,
+          "key": "s02e07",
+          "name": "The Pyramid",
+          "air_date": "2026-10-08",
+          "overview": "Charlie meets a kind stranger. Blair gives Leighton a warning. Amanda and Ryan face an unknown horror."
+        },
+        {
+          "id": 7122417,
+          "season_number": 2,
+          "episode_number": 8,
+          "key": "s02e08",
+          "name": "The Basic Oneness of Everything",
+          "air_date": "2026-10-15",
+          "overview": "Laurel discovers a new purpose after a shocking arrival shakes up her world."
+        },
+        {
+          "id": 7122418,
+          "season_number": 2,
+          "episode_number": 9,
+          "key": "s02e09",
+          "name": "How to Build the Box",
+          "air_date": "2026-10-22",
+          "overview": "As unexpected reunions unfold, Agent MacNamara sees for himself what the Box can do."
+        },
+        {
+          "id": 7122419,
+          "season_number": 2,
+          "episode_number": 10,
+          "key": "s02e10",
+          "name": "No Quiet Life",
+          "air_date": "2026-10-29",
+          "overview": "A high-stakes gambit leads to unintended consequences."
         }
       ]
     },
@@ -17067,6 +16463,104 @@
           "name": "This Land Is Our Land",
           "air_date": "2026-05-28",
           "overview": "The resilience of Mars is put to the test."
+        }
+      ]
+    },
+    {
+      "id": 220102,
+      "name": "Spider-Noir",
+      "original_name": "Spider-Noir",
+      "first_air_date": "2026-05-25",
+      "status": "Canceled",
+      "overview": "Ben Reilly, an aging and down on his luck private investigator in 1930s New York, is forced to grapple with his past life as the city's one and only superhero.",
+      "poster_path": "/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
+      "backdrop_path": "/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
+      "original_language": "en",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "networks": [
+        "MGM+"
+      ],
+      "popularity": 17.86,
+      "vote_average": 8.2,
+      "last_air_date": "2026-05-25",
+      "next_air_date": "",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 4223774,
+          "season_number": 1,
+          "episode_number": 1,
+          "key": "s01e01",
+          "name": "Step into My Office",
+          "air_date": "2026-05-25",
+          "overview": "It won't end the way you want it to."
+        },
+        {
+          "id": 5346894,
+          "season_number": 1,
+          "episode_number": 2,
+          "key": "s01e02",
+          "name": "Tread Lightly",
+          "air_date": "2026-05-25",
+          "overview": "You're an investigator. Investigate."
+        },
+        {
+          "id": 6540111,
+          "season_number": 1,
+          "episode_number": 3,
+          "key": "s01e03",
+          "name": "Double Cross",
+          "air_date": "2026-05-25",
+          "overview": "The quicker you prove it, the quicker they die."
+        },
+        {
+          "id": 6540112,
+          "season_number": 1,
+          "episode_number": 4,
+          "key": "s01e04",
+          "name": "A Mistake I'll Never Make Again",
+          "air_date": "2026-05-25",
+          "overview": "I don't know, I think he's still got it."
+        },
+        {
+          "id": 6540113,
+          "season_number": 1,
+          "episode_number": 5,
+          "key": "s01e05",
+          "name": "Betrayal",
+          "air_date": "2026-05-25",
+          "overview": "Careful is for stock tips and hot sauce."
+        },
+        {
+          "id": 6540114,
+          "season_number": 1,
+          "episode_number": 6,
+          "key": "s01e06",
+          "name": "Nightmare on a Gurney",
+          "air_date": "2026-05-25",
+          "overview": "If you haven't found the answer, it's because there isn't one."
+        },
+        {
+          "id": 6540115,
+          "season_number": 1,
+          "episode_number": 7,
+          "key": "s01e07",
+          "name": "Nobody's Hero",
+          "air_date": "2026-05-25",
+          "overview": "I can't protect you when I'm dead."
+        },
+        {
+          "id": 6540116,
+          "season_number": 1,
+          "episode_number": 8,
+          "key": "s01e08",
+          "name": "The Man in the Mask",
+          "air_date": "2026-05-25",
+          "overview": "Gee whiz, what's a down-on-his-luck private investigator to do?"
         }
       ]
     },
@@ -19240,175 +18734,6 @@
       ]
     },
     {
-      "id": 207863,
-      "name": "Mayfair Witches",
-      "original_name": "Mayfair Witches",
-      "first_air_date": "2023-01-08",
-      "status": "Returning Series",
-      "overview": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
-      "poster_path": "/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
-      "backdrop_path": "/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
-      "original_language": "en",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "networks": [
-        "AMC"
-      ],
-      "popularity": 22.22,
-      "vote_average": 7.3,
-      "last_air_date": "2025-03-02",
-      "next_air_date": "2026-12-30",
-      "franchise": "",
-      "episodes": [
-        {
-          "id": 5685173,
-          "season_number": 2,
-          "episode_number": 1,
-          "key": "s02e01",
-          "name": "Lasher",
-          "air_date": "2025-01-05",
-          "overview": "Rowan Mayfair is determined to understand what Lasher has become. Sip is hell-bent on capturing him."
-        },
-        {
-          "id": 5686743,
-          "season_number": 2,
-          "episode_number": 2,
-          "key": "s02e02",
-          "name": "Ten of Swords",
-          "air_date": "2025-01-12",
-          "overview": "Rowan must find Lasher before more people are hurt; Sip finds an ally in an angry Mayfair cousin."
-        },
-        {
-          "id": 5864123,
-          "season_number": 2,
-          "episode_number": 3,
-          "key": "s02e03",
-          "name": "Cover the Mirrors",
-          "air_date": "2025-01-19",
-          "overview": "Rowan desperately partners with Cortland to try to stop Lasher. Moira assists Sip in capturing him."
-        },
-        {
-          "id": 5864702,
-          "season_number": 2,
-          "episode_number": 4,
-          "key": "s02e04",
-          "name": "Double Helix",
-          "air_date": "2025-01-26",
-          "overview": "Rowan must find Lasher in order to right her wrongs. But even Sip doesn't know where Lasher is."
-        },
-        {
-          "id": 5875872,
-          "season_number": 2,
-          "episode_number": 5,
-          "key": "s02e05",
-          "name": "Julien's Victrola",
-          "air_date": "2025-02-02",
-          "overview": "Rowan demands Julien's help in finding Lasher. Moira probes Cortland's mind for important memories."
-        },
-        {
-          "id": 5875875,
-          "season_number": 2,
-          "episode_number": 6,
-          "key": "s02e06",
-          "name": "Michaelmas",
-          "air_date": "2025-02-16",
-          "overview": "Rowan, Moira, Cortland, and Lark search for Lasher in Scotland. Sip is questioned by the Talamasca."
-        },
-        {
-          "id": 5875876,
-          "season_number": 2,
-          "episode_number": 7,
-          "key": "s02e07",
-          "name": "A Tangled Web",
-          "air_date": "2025-02-23",
-          "overview": "Rowan seeks Lasher, who joined the Scottish Mayfairs. Sip reluctantly assists the Talamasca."
-        },
-        {
-          "id": 5875877,
-          "season_number": 2,
-          "episode_number": 8,
-          "key": "s02e08",
-          "name": "The Innocents",
-          "air_date": "2025-03-02",
-          "overview": "Rowan is determined to save Lasher. Cortland becomes an unlikely adversary."
-        },
-        {
-          "id": 7929209,
-          "season_number": 3,
-          "episode_number": 1,
-          "key": "s03e01",
-          "name": "Salem Coven: Witch City",
-          "air_date": "2026-12-30",
-          "overview": "Rowan Mayfair pushes the limits of her new powers and is magically transported to Salem, MA."
-        },
-        {
-          "id": 7930459,
-          "season_number": 3,
-          "episode_number": 2,
-          "key": "s03e02",
-          "name": "Salem Coven: The Prophecy",
-          "air_date": "2027-01-06",
-          "overview": "Rowan and Jessica find someone with answers about Salem."
-        },
-        {
-          "id": 7930461,
-          "season_number": 3,
-          "episode_number": 3,
-          "key": "s03e03",
-          "name": "Episode 3",
-          "air_date": "2027-01-13",
-          "overview": ""
-        },
-        {
-          "id": 7930463,
-          "season_number": 3,
-          "episode_number": 4,
-          "key": "s03e04",
-          "name": "Episode 4",
-          "air_date": "2027-01-20",
-          "overview": ""
-        },
-        {
-          "id": 7930465,
-          "season_number": 3,
-          "episode_number": 5,
-          "key": "s03e05",
-          "name": "Episode 5",
-          "air_date": "2027-01-27",
-          "overview": ""
-        },
-        {
-          "id": 7930466,
-          "season_number": 3,
-          "episode_number": 6,
-          "key": "s03e06",
-          "name": "Episode 6",
-          "air_date": "2027-02-03",
-          "overview": ""
-        },
-        {
-          "id": 7930467,
-          "season_number": 3,
-          "episode_number": 7,
-          "key": "s03e07",
-          "name": "Episode 7",
-          "air_date": "2027-02-10",
-          "overview": ""
-        },
-        {
-          "id": 7930468,
-          "season_number": 3,
-          "episode_number": 8,
-          "key": "s03e08",
-          "name": "Episode 8",
-          "air_date": "2027-02-17",
-          "overview": ""
-        }
-      ]
-    },
-    {
       "id": 71728,
       "name": "Young Sheldon",
       "original_name": "Young Sheldon",
@@ -19755,6 +19080,176 @@
           "name": "Memoir (2)",
           "air_date": "2024-05-16",
           "overview": "Sheldon leaves East Texas for the California Institute of Technology following the death of his father."
+        }
+      ]
+    },
+    {
+      "id": 108545,
+      "name": "3 Body Problem",
+      "original_name": "3 Body Problem",
+      "first_air_date": "2024-03-21",
+      "status": "Returning Series",
+      "overview": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
+      "poster_path": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+      "backdrop_path": "/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+      "original_language": "en",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Mystery",
+        "Drama"
+      ],
+      "networks": [
+        "Netflix"
+      ],
+      "popularity": 25.63,
+      "vote_average": 7.5,
+      "last_air_date": "2024-03-21",
+      "next_air_date": "2027-01-14",
+      "franchise": "",
+      "episodes": [
+        {
+          "id": 2411002,
+          "season_number": 1,
+          "episode_number": 1,
+          "key": "s01e01",
+          "name": "Countdown",
+          "air_date": "2024-03-21",
+          "overview": "Unsettling events put a group of brilliant friends on edge as a mystery unravels with origins tracing back to China during the Cultural Revolution."
+        },
+        {
+          "id": 5051961,
+          "season_number": 1,
+          "episode_number": 2,
+          "key": "s01e02",
+          "name": "Red Coast",
+          "air_date": "2024-03-21",
+          "overview": "Auggie's countdown jeopardizes her nanotech work. Jin becomes engrossed in an otherworldly VR game. Ye Wenjie follows through on a radical idea."
+        },
+        {
+          "id": 5051963,
+          "season_number": 1,
+          "episode_number": 3,
+          "key": "s01e03",
+          "name": "Destroyer of Worlds",
+          "air_date": "2024-03-21",
+          "overview": "Obsessed with their virtual reality quest, Jin and Jack race to solve a complex riddle — but advancing to the next level brings harrowing consequences."
+        },
+        {
+          "id": 5051964,
+          "season_number": 1,
+          "episode_number": 4,
+          "key": "s01e04",
+          "name": "Our Lord",
+          "air_date": "2024-03-21",
+          "overview": "Jin seeks justice after a death rattles the group. Investigators learn of an extremist group devoted to an otherworldly entity ahead of a major summit."
+        },
+        {
+          "id": 5051965,
+          "season_number": 1,
+          "episode_number": 5,
+          "key": "s01e05",
+          "name": "Judgment Day",
+          "air_date": "2024-03-21",
+          "overview": "As threat levels rise, a secret mission to retrieve enemy intel ventures into dangerous territory. An ominous message reaches Earth."
+        },
+        {
+          "id": 5051966,
+          "season_number": 1,
+          "episode_number": 6,
+          "key": "s01e06",
+          "name": "The Stars Our Destination",
+          "air_date": "2024-03-21",
+          "overview": "With the world in a state of panic following a momentous declaration, Wade gathers the world's greatest minds to prepare a defense plan."
+        },
+        {
+          "id": 5051967,
+          "season_number": 1,
+          "episode_number": 7,
+          "key": "s01e07",
+          "name": "Only Advance",
+          "air_date": "2024-03-21",
+          "overview": "A bold proposition for the Staircase Project puts the group at odds. Will weighs his options. Ye returns to a familiar place."
+        },
+        {
+          "id": 5051968,
+          "season_number": 1,
+          "episode_number": 8,
+          "key": "s01e08",
+          "name": "Wallfacer",
+          "air_date": "2024-03-21",
+          "overview": "A high-level operation upends Saul's life. With emotions and expectations high, the probe launches into space as humanity enters a daunting new era."
+        },
+        {
+          "id": 8138389,
+          "season_number": 2,
+          "episode_number": 1,
+          "key": "s02e01",
+          "name": "Episode 1",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8138396,
+          "season_number": 2,
+          "episode_number": 2,
+          "key": "s02e02",
+          "name": "Episode 2",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8138397,
+          "season_number": 2,
+          "episode_number": 3,
+          "key": "s02e03",
+          "name": "Episode 3",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8138398,
+          "season_number": 2,
+          "episode_number": 4,
+          "key": "s02e04",
+          "name": "Episode 4",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8138399,
+          "season_number": 2,
+          "episode_number": 5,
+          "key": "s02e05",
+          "name": "Episode 5",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8138400,
+          "season_number": 2,
+          "episode_number": 6,
+          "key": "s02e06",
+          "name": "Episode 6",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8325777,
+          "season_number": 2,
+          "episode_number": 7,
+          "key": "s02e07",
+          "name": "Episode 7",
+          "air_date": "2027-01-14",
+          "overview": ""
+        },
+        {
+          "id": 8325778,
+          "season_number": 2,
+          "episode_number": 8,
+          "key": "s02e08",
+          "name": "Episode 8",
+          "air_date": "2027-01-14",
+          "overview": ""
         }
       ]
     },
